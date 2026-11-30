@@ -1,38 +1,38 @@
 # CSC13003 HW06 API Testing
 
-Bài tập cá nhân kiểm thử ba API của eShop. Repo này lưu test cases, Postman collection, script chạy, báo cáo và bằng chứng của HW06.
+Bài cá nhân của Tống Dương Thái Hòa, MSSV 23120262. Newman kiểm eShop trên backend Node.js và SQLite tại commit de0f48f5b40939692e7029943295d44788f617ea. Bản này dành cho vòng rà soát trước PDF.
 
-- [Checklist triển khai và ma trận deliverable](TASKS.md)
-- [Nguồn tham khảo GitHub và Postman](REFERENCES.md)
-- Repo nhận báo cáo lỗi đã xác minh. [tkob-team/eshop-sut Issues](https://github.com/tkob-team/eshop-sut/issues)
-- Repo nộp bài công khai. [henry-banana/software-testing-hw06-api-testing](https://github.com/henry-banana/software-testing-hw06-api-testing)
+## Báo cáo và cách chạy
 
-## Phạm vi đề xuất
-
-| Pool | API | Yêu cầu chính |
-| --- | --- | --- |
-| A | `POST /api/login` | FR-02, đăng nhập và khóa tài khoản |
-| B | `POST /api/checkout` | FR-08, tạo đơn `pending` theo FR-10 |
-| C | `PUT /api/admin/orders/:id/status` | FR-18, state machine FR-10, quyền admin FR-12 |
-
-Xác nhận bộ ba với nhóm trước khi sinh test cases chính thức. SUT đề xuất cho cả local và CI là [tkob-team/eshop-sut tại `de0f48f5`](https://github.com/tkob-team/eshop-sut/tree/de0f48f5b40939692e7029943295d44788f617ea).
-
-## Tóm tắt kiểm thử
-
-| Chỉ số | Giá trị hiện tại |
+| Mục | Tệp |
 | --- | --- |
-| API | 3 đề xuất, chờ chốt |
-| Ca do AI sinh | Chưa sinh, mục tiêu ít nhất 35/API |
-| Ca do sinh viên bổ sung | Chưa viết, tối thiểu 5/API |
-| Executed, passed, failed | Chưa chạy |
-| Bug xác nhận | Chưa có số liệu |
+| Tổng hợp | [Báo cáo chính](23120262_Report.md), [checklist](TASKS.md), [nguồn tham khảo](REFERENCES.md) |
+| Thiết kế và chạy test | [Workbook](test-cases/23120262_HW06_Test_Cases.xlsx), [runbook](docs/test-workflow.md), [collection](postman/hw06-eshop.postman_collection.json), [data-driven](postman/hw06-login-data.postman_collection.json) |
+| Kết quả | [Newman và các lượt chạy](results/README.md), [Playwright evidence](evidence/README.md), [CI/CD](reports/ci-cd-report.md) |
+| Bug | [Ba hồ sơ lỗi](bugs/bug-reports.md), [Issue tracker](https://github.com/tkob-team/eshop-sut/issues) |
+| AI | [Audit](ai-audit/AI-Audit-Report.md), [AI Log](ai-audit/AI-LOG.md), [AI Critique dự thảo](ai-audit/AI-Critique.md), [human review](ai-audit/student-review.md) |
+| Thiết kế generator | [Pseudocode](docs/generator/pseudocode.md), [Agent Skill](.agents/skills/api-test-generator/SKILL.md) |
+| Git | [Commit log](git-commit-log.txt), [repo public](https://github.com/henry-banana/software-testing-hw06-api-testing) |
+
+## Tóm tắt trên SUT gốc
+
+| Pool | API | AI sinh | SV thêm | Executed | Pass | Fail | Blocked |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | POST /api/login | 35 | 0 | 35 | 32 | 3 | 0 |
+| B | POST /api/checkout | 35 | 0 | 35 | 34 | 1 | 0 |
+| C | PUT /api/admin/orders/:id/status | 35 | 0 | 34 | 33 | 1 | 1 |
+| Tổng | 3 API | 105 | 0 | 104 | 99 | 5 | 1 |
+
+Ba nhóm lỗi đã xác minh trong hai lượt SUT gốc. Một issue mới (#316), hai issue đã có được bổ sung bằng chứng (#280 và #219). Mọi request backend quan sát đều có X-Student-Id: 23120262. Reference trên CI đạt 104/104 và commit demo đỏ fail đúng A01.
 
 ## Tự đánh giá
 
 | Tiêu chí | Điểm tối đa | Tự đánh giá |
 | --- | ---: | --- |
-| API 1, full pipeline | 30 | Chưa chấm |
-| API 2, full pipeline | 30 | Chưa chấm |
-| API 3, full pipeline | 30 | Chưa chấm |
-| Thiết kế AI-driven API test generator | 10 | Chưa chấm |
-| Tổng | 100 | Chưa chấm |
+| API 1, full pipeline | 30 | Chờ human audit và ca sinh viên |
+| API 2, full pipeline | 30 | Chờ human audit và ca sinh viên |
+| API 3, full pipeline | 30 | Chờ human audit, ca sinh viên và oracle C15 |
+| Thiết kế AI-driven API test generator | 10 | Chờ sơ đồ tự vẽ và thiết kế cuối |
+| Tổng | 100 | Chờ sinh viên chốt |
+
+Repo chứa báo cáo nguồn, workbook và evidence để review. PDF và ZIP cuối được thực hiện sau vòng review.

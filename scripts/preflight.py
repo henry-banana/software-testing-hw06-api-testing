@@ -1,0 +1,85 @@
+from pathlib import Path
+import json
+import re
+import zipfile
+
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / "results"
+
+
+def load_run(name):
+    with (RESULTS / name / "summary.json").open(encoding="utf-8") as source:
+        report = json.load(source)
+    ids = [row["id"] for row in report["rows"]]
+    failed = sorted(row["id"] for row in report["rows"] if not row["pass"])
+    counts = report["counts"]
+    assert len(ids) == len(set(ids)) == counts["expected"] == counts["executed"], name
+    assert len(failed) == counts["failed"], name
+    assert len(ids) - len(failed) == counts["passed"], name
+    assert counts["networkErrors"] == counts["wrongHeader"] == 0, name
+    assert all(row["studentId"] == "23120262" for row in report["wireRequests"]), name
+    return report, failed
+
+
+def check_results():
+    original, fail = load_run("upstream")
+    rerun, rerun_fail = load_run("upstream-recheck")
+    reference, reference_fail = load_run("reference")
+    green, green_fail = load_run("ci-green")
+    red, red_fail = load_run("ci-red")
+    data, data_fail = load_run("data")
+    assert fail == rerun_fail and not reference_fail and not green_fail and red_fail == ["A01"]
+    assert len(data["rows"]) == 3 and not data_fail
+    full_runs = original, rerun, reference, green, red
+    assert len({run["sutSha"] for run in full_runs}) == 1
+    assert len({tuple(row["id"] for row in run["rows"]) for run in full_runs}) == 1
+    print("Execution reconciliation:", len(original["rows"]), "cases,", len(fail), "upstream failures")
+    print("CI reference:", green["counts"]["passed"], "passed; red demo:", red_fail)
+
+
+def check_markdown():
+    files = [
+        *ROOT.glob("*.md"),
+        *ROOT.glob(".agents/**/*.md"),
+        *ROOT.glob("ai-audit/**/*.md"),
+        *ROOT.glob("bugs/**/*.md"),
+        *ROOT.glob("docs/**/*.md"),
+        *ROOT.glob("evidence/**/*.md"),
+        *ROOT.glob("reports/**/*.md"),
+        RESULTS / "README.md",
+    ]
+    for path in files:
+        content = path.read_text(encoding="utf-8")
+        plain = re.sub(r"(?ms)^~~~.*?^~~~$|^\x60\x60\x60.*?^\x60\x60\x60$", "", content)
+        for target in re.findall(r"\]\(([^)]+)\)", plain):
+            local = target.split("#", 1)[0]
+            if local and "://" not in local:
+                assert (path.parent / local).exists(), (path.name, target)
+    critique = (ROOT / "ai-audit/AI-Critique.md").read_text(encoding="utf-8")
+    paragraphs = critique.split("\n\n")[2:]
+    words = len(" ".join(paragraphs).split())
+    assert 200 <= words <= 300, words
+    print("Markdown links valid;", words, "words in AI Critique body")
+
+
+def check_files():
+    images = [
+        *sorted((ROOT / "evidence/bugs").glob("*.png")),
+        *sorted((ROOT / "evidence/github-issues").glob("*.png")),
+        *sorted((ROOT / "evidence/ci").glob("*.png")),
+        *sorted((ROOT / "evidence/postman").glob("*.png")),
+    ]
+    assert len(images) >= 10
+    for image in images:
+        assert image.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"), image
+    workbook = ROOT / "test-cases/23120262_HW06_Test_Cases.xlsx"
+    with zipfile.ZipFile(workbook) as book:
+        assert book.testzip() is None
+        assert b"Test Cases" in book.read("xl/workbook.xml")
+    print(len(images), "PNG evidence files and workbook archive validated")
+
+
+if __name__ == "__main__":
+    check_results()
+    check_markdown()
+    check_files()
