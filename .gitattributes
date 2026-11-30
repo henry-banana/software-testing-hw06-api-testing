@@ -4,3 +4,5 @@
 *.js text eol=lf
 *.yml text eol=lf
 *.patch text eol=lf
+results/**/newman.html -text whitespace=-blank-at-eol
+results/**/newman.xml -text whitespace=-blank-at-eol

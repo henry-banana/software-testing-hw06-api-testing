@@ -1,0 +1,6 @@
+(node:31072) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
+{"mode":"data","expected":3,"executed":3,"passed":3,"failed":0,"blocked":0,"newmanFailures":0,"wrongHeader":0,"networkErrors":0,"wireRequests":4,"failedIds":[]}

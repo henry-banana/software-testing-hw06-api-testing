@@ -1,0 +1,125 @@
+{
+  "studentId": "23120262",
+  "mode": "data",
+  "baseUrl": "http://127.0.0.1:3000",
+  "sutSha": "de0f48f5b40939692e7029943295d44788f617ea",
+  "node": "v24.16.0",
+  "startedAt": "2026-11-30T05:58:19.097Z",
+  "finishedAt": "2026-11-30T05:58:20.020Z",
+  "counts": {
+    "expected": 3,
+    "executed": 3,
+    "passed": 3,
+    "failed": 0,
+    "blocked": 0,
+    "newmanFailures": 0,
+    "wrongHeader": 0,
+    "networkErrors": 0,
+    "wireRequests": 4
+  },
+  "requests": [
+    {
+      "item": "DATA login",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018299764,
+      "transportError": false
+    },
+    {
+      "item": "DATA login",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018299845,
+      "transportError": false
+    },
+    {
+      "item": "DATA login",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018299922,
+      "transportError": false
+    }
+  ],
+  "wireRequests": [
+    {
+      "method": "GET",
+      "path": "/api/categories",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    }
+  ],
+  "rows": [
+    {
+      "id": "D01",
+      "pool": "Data",
+      "title": "DATA login",
+      "http": 200,
+      "expected": null,
+      "defect": null,
+      "checks": [
+        {
+          "label": "DATA D01 HTTP 200",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "D02",
+      "pool": "Data",
+      "title": "DATA login",
+      "http": 200,
+      "expected": null,
+      "defect": null,
+      "checks": [
+        {
+          "label": "DATA D02 HTTP 200",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "D03",
+      "pool": "Data",
+      "title": "DATA login",
+      "http": 401,
+      "expected": null,
+      "defect": null,
+      "checks": [
+        {
+          "label": "DATA D03 HTTP 401",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    }
+  ],
+  "runnerFailures": []
+}

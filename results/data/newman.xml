@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="CSC13003 HW06 Data-driven login" tests="3" time="0.040">
+  <testsuite name="DATA login" id="f9d4bbb7-0b37-4042-aa6d-828e6f4802fc" timestamp="2026-11-30T05:58:19.668Z" tests="1" failures="0" errors="0" time="0.013">
+    <testcase name="DATA D01 HTTP 200" time="0.003" classname="DataLogin"/>
+    <testcase name="DATA D02 HTTP 200" time="0.003" classname="DataLogin"/>
+    <testcase name="DATA D03 HTTP 401" time="0.003" classname="DataLogin"/>
+  </testsuite>
+</testsuites>

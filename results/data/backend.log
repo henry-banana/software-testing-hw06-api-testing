@@ -1,0 +1,7 @@
+Database initialized and seeded (Phase 2).
+Server is running on http://localhost:3000
+Connected to database
+HW06 WIRE {"method":"GET","path":"/api/categories","studentId":"23120262"}
+HW06 WIRE {"method":"POST","path":"/api/login","studentId":"23120262"}
+HW06 WIRE {"method":"POST","path":"/api/login","studentId":"23120262"}
+HW06 WIRE {"method":"POST","path":"/api/login","studentId":"23120262"}

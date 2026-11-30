@@ -1,0 +1,6852 @@
+{
+  "studentId": "23120262",
+  "mode": "reference",
+  "baseUrl": "http://127.0.0.1:3000",
+  "sutSha": "de0f48f5b40939692e7029943295d44788f617ea",
+  "node": "v24.16.0",
+  "startedAt": "2026-11-30T05:59:34.253Z",
+  "finishedAt": "2026-11-30T05:59:38.126Z",
+  "counts": {
+    "expected": 104,
+    "executed": 104,
+    "passed": 103,
+    "failed": 1,
+    "blocked": 1,
+    "newmanFailures": 1,
+    "wrongHeader": 0,
+    "networkErrors": 0,
+    "wireRequests": 247
+  },
+  "requests": [
+    {
+      "item": "A01 Tài khoản hợp lệ",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018374896,
+      "transportError": false
+    },
+    {
+      "item": "A02 Email có plus tag",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018374968,
+      "transportError": false
+    },
+    {
+      "item": "A03 Email có dấu chấm",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018374999,
+      "transportError": false
+    },
+    {
+      "item": "A04 Email có dấu gạch",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375030,
+      "transportError": false
+    },
+    {
+      "item": "A05 Email có subdomain",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375071,
+      "transportError": false
+    },
+    {
+      "item": "A06 Password chứa Unicode",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375097,
+      "transportError": false
+    },
+    {
+      "item": "A07 Password có dấu cách giữa chuỗi",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375132,
+      "transportError": false
+    },
+    {
+      "item": "A08 Password có ký tự dấu câu",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375162,
+      "transportError": false
+    },
+    {
+      "item": "A09 Password dài hợp lệ",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375186,
+      "transportError": false
+    },
+    {
+      "item": "A10 Không có email",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375214,
+      "transportError": false
+    },
+    {
+      "item": "A11 Email null",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375240,
+      "transportError": false
+    },
+    {
+      "item": "A12 Email rỗng",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375261,
+      "transportError": false
+    },
+    {
+      "item": "A13 Email toàn khoảng trắng",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375281,
+      "transportError": false
+    },
+    {
+      "item": "A14 Email kiểu số",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375306,
+      "transportError": false
+    },
+    {
+      "item": "A15 Email kiểu boolean",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375330,
+      "transportError": false
+    },
+    {
+      "item": "A16 Email thiếu @",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375358,
+      "transportError": false
+    },
+    {
+      "item": "A17 Email thiếu local-part",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375386,
+      "transportError": false
+    },
+    {
+      "item": "A18 Email thiếu domain",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375415,
+      "transportError": false
+    },
+    {
+      "item": "A19 Email hợp lệ chưa đăng ký",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375439,
+      "transportError": false
+    },
+    {
+      "item": "A20 Không có password",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375461,
+      "transportError": false
+    },
+    {
+      "item": "A21 Password null",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375481,
+      "transportError": false
+    },
+    {
+      "item": "A22 Password rỗng",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375506,
+      "transportError": false
+    },
+    {
+      "item": "A23 Password toàn khoảng trắng",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375529,
+      "transportError": false
+    },
+    {
+      "item": "A24 Password kiểu số",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375551,
+      "transportError": false
+    },
+    {
+      "item": "A25 Password kiểu boolean",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375570,
+      "transportError": false
+    },
+    {
+      "item": "A26 Password đúng format nhưng sai",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375599,
+      "transportError": false
+    },
+    {
+      "item": "A27 Đăng nhập đúng sau một lần sai",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375620,
+      "transportError": false
+    },
+    {
+      "item": "A28 Đăng nhập đúng sau hai lần sai",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375644,
+      "transportError": false
+    },
+    {
+      "item": "A29 Đăng nhập trong thời gian khóa",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 403,
+      "timestamp": 1796018375668,
+      "transportError": false
+    },
+    {
+      "item": "A30 Đăng nhập khi thời gian khóa đã qua",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375691,
+      "transportError": false
+    },
+    {
+      "item": "A31 Lần sai đầu tiên tăng đúng một",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375720,
+      "transportError": false
+    },
+    {
+      "item": "A32 Lần sai thứ hai chưa khóa",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375741,
+      "transportError": false
+    },
+    {
+      "item": "A33 Lần sai thứ ba bắt đầu khóa 30 giây",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018375762,
+      "transportError": false
+    },
+    {
+      "item": "A34 Đăng nhập đúng đặt lại bộ đếm",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375784,
+      "transportError": false
+    },
+    {
+      "item": "A35 Đăng nhập đúng tài khoản có tên tiếng Việt",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375810,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375837,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375844,
+      "transportError": false
+    },
+    {
+      "item": "B01 Địa chỉ ASCII",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375851,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375863,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375881,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375889,
+      "transportError": false
+    },
+    {
+      "item": "B02 Địa chỉ tiếng Việt",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375904,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375915,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375930,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375937,
+      "transportError": false
+    },
+    {
+      "item": "B03 Địa chỉ có số nhà lẻ",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375952,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375963,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375980,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375987,
+      "transportError": false
+    },
+    {
+      "item": "B04 Địa chỉ có hẻm",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018375996,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376017,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376028,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376034,
+      "transportError": false
+    },
+    {
+      "item": "B05 Địa chỉ có tầng và căn hộ",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376045,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376053,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376064,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376070,
+      "transportError": false
+    },
+    {
+      "item": "B06 Địa chỉ có nhiều thành phần",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376080,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376090,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376105,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376109,
+      "transportError": false
+    },
+    {
+      "item": "B07 Địa chỉ có ký tự ghép Unicode",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376118,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376133,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376145,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376150,
+      "transportError": false
+    },
+    {
+      "item": "B08 Địa chỉ có dấu nháy trong tên đường",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376161,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376171,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376184,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376190,
+      "transportError": false
+    },
+    {
+      "item": "B09 Địa chỉ có dấu gạch ngang",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376198,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376209,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376221,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376225,
+      "transportError": false
+    },
+    {
+      "item": "B10 Địa chỉ có ký hiệu căn hộ",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376235,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376247,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376262,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376267,
+      "transportError": false
+    },
+    {
+      "item": "B11 Địa chỉ quốc tế viết Latin",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376275,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376284,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376301,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376305,
+      "transportError": false
+    },
+    {
+      "item": "B12 Địa chỉ quốc tế nhiều bảng chữ",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376311,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376321,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376334,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376339,
+      "transportError": false
+    },
+    {
+      "item": "B13 Địa chỉ chỉ gồm tên điểm nhận và số",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376349,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376358,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376369,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376372,
+      "transportError": false
+    },
+    {
+      "item": "B14 Địa chỉ dài nhiều thành phần",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376379,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376390,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376403,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376407,
+      "transportError": false
+    },
+    {
+      "item": "B15 Số nhà có khoảng trắng nội bộ",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376433,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376445,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376457,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376461,
+      "transportError": false
+    },
+    {
+      "item": "B16 Một sản phẩm giá thấp",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376472,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376484,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376497,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376502,
+      "transportError": false
+    },
+    {
+      "item": "B17 Một sản phẩm giá cao",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376514,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376529,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376545,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376549,
+      "transportError": false
+    },
+    {
+      "item": "B18 Số lượng hai của một sản phẩm",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376560,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376572,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376585,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376589,
+      "transportError": false
+    },
+    {
+      "item": "B19 Số lượng năm của một sản phẩm",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376599,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376608,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376621,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376627,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376632,
+      "transportError": false
+    },
+    {
+      "item": "B20 Hai SKU, mỗi SKU một đơn vị",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376643,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376652,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376662,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376667,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376671,
+      "transportError": false
+    },
+    {
+      "item": "B21 Hai SKU có số lượng khác nhau",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376678,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376686,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376701,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376703,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376707,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376712,
+      "transportError": false
+    },
+    {
+      "item": "B22 Ba SKU, mỗi SKU một đơn vị",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376720,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376735,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376756,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376759,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376762,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376767,
+      "transportError": false
+    },
+    {
+      "item": "B23 Ba SKU có số lượng khác nhau",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376784,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376795,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376806,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376810,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376814,
+      "transportError": false
+    },
+    {
+      "item": "B24 Hai dòng giỏ cùng SKU",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376821,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376831,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376842,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376846,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376849,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376854,
+      "transportError": false
+    },
+    {
+      "item": "B25 Thứ tự SKU trong giỏ đảo ngược",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376866,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376876,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376890,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376895,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376899,
+      "transportError": false
+    },
+    {
+      "item": "B26 Giỏ hỗn hợp gồm SKU thứ tư",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376910,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376927,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376938,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376941,
+      "transportError": false
+    },
+    {
+      "item": "B27 Một SKU khác danh mục đầu tiên",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376947,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018376955,
+      "transportError": false
+    },
+    {
+      "item": "B28 Checkout thiếu Authorization",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018376969,
+      "transportError": false
+    },
+    {
+      "item": "B29 Checkout gửi Bearer rỗng",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018376987,
+      "transportError": false
+    },
+    {
+      "item": "B30 Checkout gửi token không hợp lệ",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 403,
+      "timestamp": 1796018377009,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377025,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377029,
+      "transportError": false
+    },
+    {
+      "item": "B31 Checkout mang credential thông thường",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377036,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377046,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377058,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377062,
+      "transportError": false
+    },
+    {
+      "item": "B32 Lịch sử có đúng một order sau checkout",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377073,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377082,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377094,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377104,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377107,
+      "transportError": false
+    },
+    {
+      "item": "B33 Phản hồi checkout có orderId JSON",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377118,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377128,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377140,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377146,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377149,
+      "transportError": false
+    },
+    {
+      "item": "B34 Giỏ hàng rỗng sau checkout thành công",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377156,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377166,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377171,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377189,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377193,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377197,
+      "transportError": false
+    },
+    {
+      "item": "B35 Mỗi đơn liên kết đúng tài khoản đặt hàng",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377203,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377211,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377222,
+      "transportError": false
+    },
+    {
+      "item": "C01 pending → pending",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/1/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377229,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377249,
+      "transportError": false
+    },
+    {
+      "item": "C02 pending → confirmed",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/2/status",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377262,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377281,
+      "transportError": false
+    },
+    {
+      "item": "C03 pending → shipping",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/3/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377287,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377310,
+      "transportError": false
+    },
+    {
+      "item": "C04 pending → delivered",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/4/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377316,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377331,
+      "transportError": false
+    },
+    {
+      "item": "C05 pending → canceled",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/5/status",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377337,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377352,
+      "transportError": false
+    },
+    {
+      "item": "C06 confirmed → pending",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/6/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377360,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377376,
+      "transportError": false
+    },
+    {
+      "item": "C07 confirmed → confirmed",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/7/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377382,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377398,
+      "transportError": false
+    },
+    {
+      "item": "C08 confirmed → shipping",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/8/status",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377404,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377419,
+      "transportError": false
+    },
+    {
+      "item": "C09 confirmed → delivered",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/9/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377433,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377448,
+      "transportError": false
+    },
+    {
+      "item": "C10 confirmed → canceled",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/10/status",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377456,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377473,
+      "transportError": false
+    },
+    {
+      "item": "C11 shipping → pending",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/11/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377479,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377498,
+      "transportError": false
+    },
+    {
+      "item": "C12 shipping → confirmed",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/12/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377505,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377526,
+      "transportError": false
+    },
+    {
+      "item": "C13 shipping → shipping",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/13/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377532,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377554,
+      "transportError": false
+    },
+    {
+      "item": "C14 shipping → delivered",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/14/status",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377571,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377591,
+      "transportError": false
+    },
+    {
+      "item": "C16 delivered → pending",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/15/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377606,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377627,
+      "transportError": false
+    },
+    {
+      "item": "C17 delivered → confirmed",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/16/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377633,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377653,
+      "transportError": false
+    },
+    {
+      "item": "C18 delivered → shipping",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/17/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377663,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377683,
+      "transportError": false
+    },
+    {
+      "item": "C19 delivered → delivered",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/18/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377689,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377704,
+      "transportError": false
+    },
+    {
+      "item": "C20 delivered → canceled",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/19/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377709,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377724,
+      "transportError": false
+    },
+    {
+      "item": "C21 canceled → pending",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/20/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377729,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377744,
+      "transportError": false
+    },
+    {
+      "item": "C22 canceled → confirmed",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/21/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377750,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377768,
+      "transportError": false
+    },
+    {
+      "item": "C23 canceled → shipping",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/22/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377780,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377796,
+      "transportError": false
+    },
+    {
+      "item": "C24 canceled → delivered",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/23/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377803,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377819,
+      "transportError": false
+    },
+    {
+      "item": "C25 canceled → canceled",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/24/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377824,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377838,
+      "transportError": false
+    },
+    {
+      "item": "C26 Status không thuộc enum",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/25/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377845,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377862,
+      "transportError": false
+    },
+    {
+      "item": "C27 Status sai kiểu chữ",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/26/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377869,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377888,
+      "transportError": false
+    },
+    {
+      "item": "C28 Status chuỗi rỗng",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/27/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377893,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377906,
+      "transportError": false
+    },
+    {
+      "item": "C29 Status null",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/28/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377912,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377925,
+      "transportError": false
+    },
+    {
+      "item": "C30 Status kiểu số",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/29/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377934,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377952,
+      "transportError": false
+    },
+    {
+      "item": "C31 Status vắng mặt",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/30/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796018377957,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377972,
+      "transportError": false
+    },
+    {
+      "item": "C32 Order ID không tồn tại",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/999999/status",
+      "studentId": "23120262",
+      "status": 404,
+      "timestamp": 1796018377980,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796018377996,
+      "transportError": false
+    },
+    {
+      "item": "C33 Order ID không phải số",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/unknown-order/status",
+      "studentId": "23120262",
+      "status": 404,
+      "timestamp": 1796018378001,
+      "transportError": false
+    },
+    {
+      "item": "C34 Request admin thiếu Authorization",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/33/status",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796018378016,
+      "transportError": false
+    },
+    {
+      "item": "C35 Request admin có bearer không hợp lệ",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/34/status",
+      "studentId": "23120262",
+      "status": 403,
+      "timestamp": 1796018378035,
+      "transportError": false
+    }
+  ],
+  "wireRequests": [
+    {
+      "method": "GET",
+      "path": "/api/categories",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/1/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/2/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/3/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/4/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/5/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/6/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/7/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/8/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/9/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/10/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/11/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/12/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/13/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/14/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/15/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/16/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/17/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/18/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/19/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/20/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/21/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/22/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/23/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/24/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/25/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/26/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/27/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/28/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/29/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/30/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/999999/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/unknown-order/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/33/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/34/status",
+      "studentId": "23120262"
+    }
+  ],
+  "rows": [
+    {
+      "id": "A01",
+      "pool": "A",
+      "title": "A01 Tài khoản hợp lệ",
+      "http": 200,
+      "expected": "Cả hai tham số hợp lệ, trả JWT và thông tin user",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A01 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A01 HTTP status",
+          "pass": false,
+          "actual": "expected 200 to equal 201"
+        },
+        {
+          "label": "A01 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A01 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": false
+    },
+    {
+      "id": "A02",
+      "pool": "A",
+      "title": "A02 Email có plus tag",
+      "http": 200,
+      "expected": "Tài khoản đã đăng ký có plus tag đăng nhập được",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A02 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A02 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A02 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A02 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A03",
+      "pool": "A",
+      "title": "A03 Email có dấu chấm",
+      "http": 200,
+      "expected": "Tài khoản đã đăng ký có dấu chấm đăng nhập được",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A03 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A03 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A03 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A03 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A04",
+      "pool": "A",
+      "title": "A04 Email có dấu gạch",
+      "http": 200,
+      "expected": "Tài khoản đã đăng ký có dấu gạch đăng nhập được",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A04 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A04 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A04 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A04 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A05",
+      "pool": "A",
+      "title": "A05 Email có subdomain",
+      "http": 200,
+      "expected": "Tài khoản tại subdomain đăng nhập được",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A05 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A05 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A05 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A05 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A06",
+      "pool": "A",
+      "title": "A06 Password chứa Unicode",
+      "http": 200,
+      "expected": "Password hợp lệ khớp đúng dữ liệu đã đăng ký",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A06 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A06 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A06 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A06 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A07",
+      "pool": "A",
+      "title": "A07 Password có dấu cách giữa chuỗi",
+      "http": 200,
+      "expected": "So sánh chính xác password có dấu cách trong fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A07 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A07 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A07 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A07 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A08",
+      "pool": "A",
+      "title": "A08 Password có ký tự dấu câu",
+      "http": 200,
+      "expected": "Pass hợp lệ chứa dấu câu được đọc đúng",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A08 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A08 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A08 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A08 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A09",
+      "pool": "A",
+      "title": "A09 Password dài hợp lệ",
+      "http": 200,
+      "expected": "Password dài của tài khoản fixture được đọc đúng",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A09 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A09 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A09 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A09 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A10",
+      "pool": "A",
+      "title": "A10 Không có email",
+      "http": 401,
+      "expected": "Từ chối request thiếu email",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A10 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A10 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A10 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A11",
+      "pool": "A",
+      "title": "A11 Email null",
+      "http": 401,
+      "expected": "Từ chối email null",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A11 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A11 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A11 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A12",
+      "pool": "A",
+      "title": "A12 Email rỗng",
+      "http": 401,
+      "expected": "Từ chối email chuỗi rỗng",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A12 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A12 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A12 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A13",
+      "pool": "A",
+      "title": "A13 Email toàn khoảng trắng",
+      "http": 401,
+      "expected": "Từ chối email không có nội dung",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A13 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A13 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A13 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A14",
+      "pool": "A",
+      "title": "A14 Email kiểu số",
+      "http": 401,
+      "expected": "Từ chối email sai kiểu",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A14 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A14 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A14 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A15",
+      "pool": "A",
+      "title": "A15 Email kiểu boolean",
+      "http": 401,
+      "expected": "Từ chối email boolean",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A15 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A15 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A15 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A16",
+      "pool": "A",
+      "title": "A16 Email thiếu @",
+      "http": 401,
+      "expected": "Từ chối chuỗi không tương ứng tài khoản",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A16 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A16 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A16 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A17",
+      "pool": "A",
+      "title": "A17 Email thiếu local-part",
+      "http": 401,
+      "expected": "Từ chối chuỗi email không tương ứng tài khoản",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A17 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A17 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A17 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A18",
+      "pool": "A",
+      "title": "A18 Email thiếu domain",
+      "http": 401,
+      "expected": "Từ chối chuỗi email không tương ứng tài khoản",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A18 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A18 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A18 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A19",
+      "pool": "A",
+      "title": "A19 Email hợp lệ chưa đăng ký",
+      "http": 401,
+      "expected": "Từ chối thông tin sai, thông báo chung",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A19 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A19 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A19 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A19 Generic credential error",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A20",
+      "pool": "A",
+      "title": "A20 Không có password",
+      "http": 401,
+      "expected": "Từ chối request thiếu password",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A20 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A20 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A20 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A21",
+      "pool": "A",
+      "title": "A21 Password null",
+      "http": 401,
+      "expected": "Từ chối password null",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A21 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A21 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A21 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A22",
+      "pool": "A",
+      "title": "A22 Password rỗng",
+      "http": 401,
+      "expected": "Từ chối password chuỗi rỗng",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A22 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A22 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A22 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A23",
+      "pool": "A",
+      "title": "A23 Password toàn khoảng trắng",
+      "http": 401,
+      "expected": "Từ chối password không khớp",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A23 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A23 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A23 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A24",
+      "pool": "A",
+      "title": "A24 Password kiểu số",
+      "http": 401,
+      "expected": "Từ chối password sai kiểu",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A24 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A24 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A24 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A25",
+      "pool": "A",
+      "title": "A25 Password kiểu boolean",
+      "http": 401,
+      "expected": "Từ chối password boolean",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A25 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A25 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A25 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A26",
+      "pool": "A",
+      "title": "A26 Password đúng format nhưng sai",
+      "http": 401,
+      "expected": "Từ chối thông tin sai, thông báo chung",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A26 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A26 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A26 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A26 Generic credential error",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A27",
+      "pool": "A",
+      "title": "A27 Đăng nhập đúng sau một lần sai",
+      "http": 200,
+      "expected": "Đăng nhập thành công trước ngưỡng khóa",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A27 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A27 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A27 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A27 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A28",
+      "pool": "A",
+      "title": "A28 Đăng nhập đúng sau hai lần sai",
+      "http": 200,
+      "expected": "Đăng nhập thành công trước ngưỡng khóa",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A28 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A28 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A28 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A28 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A29",
+      "pool": "A",
+      "title": "A29 Đăng nhập trong thời gian khóa",
+      "http": 403,
+      "expected": "Từ chối đăng nhập khi thời gian khóa còn hiệu lực",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A29 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A29 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A29 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A30",
+      "pool": "A",
+      "title": "A30 Đăng nhập khi thời gian khóa đã qua",
+      "http": 200,
+      "expected": "Đăng nhập lại được và xóa bộ đếm",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A30 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A30 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A30 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A30 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Bộ đếm đăng nhập sau request",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "A31",
+      "pool": "A",
+      "title": "A31 Lần sai đầu tiên tăng đúng một",
+      "http": 401,
+      "expected": "Một lần sai làm bộ đếm từ 0 lên 1",
+      "defect": "HW06-A01",
+      "checks": [
+        {
+          "label": "A31 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A31 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A31 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Bộ đếm đăng nhập sau request",
+          "expected": 1,
+          "actual": 1,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "A32",
+      "pool": "A",
+      "title": "A32 Lần sai thứ hai chưa khóa",
+      "http": 401,
+      "expected": "Bộ đếm từ 1 lên 2, thời gian khóa chưa có",
+      "defect": "HW06-A01",
+      "checks": [
+        {
+          "label": "A32 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A32 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A32 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Bộ đếm đăng nhập sau request",
+          "expected": 2,
+          "actual": 2,
+          "pass": true
+        },
+        {
+          "label": "Thời điểm khóa",
+          "expected": null,
+          "actual": null,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "A33",
+      "pool": "A",
+      "title": "A33 Lần sai thứ ba bắt đầu khóa 30 giây",
+      "http": 401,
+      "expected": "Từ 2 lên 3, khóa khoảng 30 giây theo FR-02",
+      "defect": "HW06-A01",
+      "checks": [
+        {
+          "label": "A33 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A33 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A33 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Bộ đếm đăng nhập sau request",
+          "expected": 3,
+          "actual": 3,
+          "pass": true
+        },
+        {
+          "label": "Thời hạn khóa từ mốc response",
+          "expected": "29 đến 31 giây",
+          "actual": "30 giây",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "A34",
+      "pool": "A",
+      "title": "A34 Đăng nhập đúng đặt lại bộ đếm",
+      "http": 200,
+      "expected": "Đăng nhập thành công, bộ đếm về 0 và xóa thời gian khóa",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A34 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A34 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A34 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A34 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Bộ đếm đăng nhập sau request",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "label": "Thời điểm khóa",
+          "expected": null,
+          "actual": null,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "A35",
+      "pool": "A",
+      "title": "A35 Đăng nhập đúng tài khoản có tên tiếng Việt",
+      "http": 200,
+      "expected": "Response JSON giữ đúng tên tài khoản có Unicode",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A35 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A35 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A35 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A35 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B01",
+      "pool": "B",
+      "title": "B01 Địa chỉ ASCII",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B01 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B01 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B01 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B01 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B02",
+      "pool": "B",
+      "title": "B02 Địa chỉ tiếng Việt",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B02 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B02 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B02 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B02 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B03",
+      "pool": "B",
+      "title": "B03 Địa chỉ có số nhà lẻ",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B03 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B03 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B03 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B03 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B04",
+      "pool": "B",
+      "title": "B04 Địa chỉ có hẻm",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B04 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B04 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B04 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B04 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B05",
+      "pool": "B",
+      "title": "B05 Địa chỉ có tầng và căn hộ",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B05 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B05 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B05 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B05 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B06",
+      "pool": "B",
+      "title": "B06 Địa chỉ có nhiều thành phần",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B06 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B06 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B06 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B06 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B07",
+      "pool": "B",
+      "title": "B07 Địa chỉ có ký tự ghép Unicode",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B07 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B07 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B07 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B07 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B08",
+      "pool": "B",
+      "title": "B08 Địa chỉ có dấu nháy trong tên đường",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B08 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B08 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B08 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B08 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B09",
+      "pool": "B",
+      "title": "B09 Địa chỉ có dấu gạch ngang",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B09 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B09 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B09 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B09 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B10",
+      "pool": "B",
+      "title": "B10 Địa chỉ có ký hiệu căn hộ",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B10 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B10 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B10 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B10 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B11",
+      "pool": "B",
+      "title": "B11 Địa chỉ quốc tế viết Latin",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B11 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B11 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B11 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B11 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B12",
+      "pool": "B",
+      "title": "B12 Địa chỉ quốc tế nhiều bảng chữ",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B12 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B12 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B12 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B12 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B13",
+      "pool": "B",
+      "title": "B13 Địa chỉ chỉ gồm tên điểm nhận và số",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B13 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B13 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B13 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B13 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B14",
+      "pool": "B",
+      "title": "B14 Địa chỉ dài nhiều thành phần",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B14 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B14 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B14 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B14 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B15",
+      "pool": "B",
+      "title": "B15 Số nhà có khoảng trắng nội bộ",
+      "http": 200,
+      "expected": "2xx, order mới pending, giữ đúng địa chỉ từ request",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B15 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B15 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B15 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B15 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B16",
+      "pool": "B",
+      "title": "B16 Một sản phẩm giá thấp",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B16 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B16 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B16 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B16 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B17",
+      "pool": "B",
+      "title": "B17 Một sản phẩm giá cao",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B17 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B17 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B17 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B17 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B18",
+      "pool": "B",
+      "title": "B18 Số lượng hai của một sản phẩm",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B18 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B18 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B18 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B18 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B19",
+      "pool": "B",
+      "title": "B19 Số lượng năm của một sản phẩm",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B19 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B19 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B19 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B19 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B20",
+      "pool": "B",
+      "title": "B20 Hai SKU, mỗi SKU một đơn vị",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B20 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B20 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B20 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B20 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B21",
+      "pool": "B",
+      "title": "B21 Hai SKU có số lượng khác nhau",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B21 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B21 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B21 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B21 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B22",
+      "pool": "B",
+      "title": "B22 Ba SKU, mỗi SKU một đơn vị",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B22 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B22 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B22 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B22 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B23",
+      "pool": "B",
+      "title": "B23 Ba SKU có số lượng khác nhau",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B23 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B23 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B23 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B23 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B24",
+      "pool": "B",
+      "title": "B24 Hai dòng giỏ cùng SKU",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B24 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B24 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B24 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B24 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B25",
+      "pool": "B",
+      "title": "B25 Thứ tự SKU trong giỏ đảo ngược",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B25 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B25 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B25 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B25 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B26",
+      "pool": "B",
+      "title": "B26 Giỏ hỗn hợp gồm SKU thứ tư",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B26 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B26 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B26 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B26 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B27",
+      "pool": "B",
+      "title": "B27 Một SKU khác danh mục đầu tiên",
+      "http": 200,
+      "expected": "2xx, order pending và tổng của các SKU theo giá fixture",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B27 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B27 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B27 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B27 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B28",
+      "pool": "B",
+      "title": "B28 Checkout thiếu Authorization",
+      "http": 401,
+      "expected": "401 hoặc 403 và không tạo đơn",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B28 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B28 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B28 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Đơn mới trên tài khoản fixture",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "B29",
+      "pool": "B",
+      "title": "B29 Checkout gửi Bearer rỗng",
+      "http": 401,
+      "expected": "401 hoặc 403 và không tạo đơn",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B29 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B29 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B29 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Đơn mới trên tài khoản fixture",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "B30",
+      "pool": "B",
+      "title": "B30 Checkout gửi token không hợp lệ",
+      "http": 403,
+      "expected": "401 hoặc 403 và không tạo đơn",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B30 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B30 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B30 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Đơn mới trên tài khoản fixture",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "B31",
+      "pool": "B",
+      "title": "B31 Checkout mang credential thông thường",
+      "http": 200,
+      "expected": "Bearer hợp lệ, checkout tạo đơn pending",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B31 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B31 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B31 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B31 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B32",
+      "pool": "B",
+      "title": "B32 Lịch sử có đúng một order sau checkout",
+      "http": 200,
+      "expected": "Lịch sử của tài khoản fixture tăng đúng một đơn",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B32 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B32 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B32 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B32 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B32 Exactly one order",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B33",
+      "pool": "B",
+      "title": "B33 Phản hồi checkout có orderId JSON",
+      "http": 200,
+      "expected": "2xx JSON có orderId nguyên dương",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B33 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B33 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B33 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B33 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B34",
+      "pool": "B",
+      "title": "B34 Giỏ hàng rỗng sau checkout thành công",
+      "http": 200,
+      "expected": "Sau checkout thành công, GET giỏ hàng trả mảng rỗng",
+      "defect": "HW06-B01",
+      "checks": [
+        {
+          "label": "B34 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B34 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B34 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B34 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B34 Cart emptied",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "B35",
+      "pool": "B",
+      "title": "B35 Mỗi đơn liên kết đúng tài khoản đặt hàng",
+      "http": 200,
+      "expected": "Order mới xuất hiện trong lịch sử của tài khoản fixture đã đặt",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B35 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B35 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B35 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B35 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "C01",
+      "pool": "C",
+      "title": "C01 pending → pending",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C01 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C01 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C01 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C02",
+      "pool": "C",
+      "title": "C02 pending → confirmed",
+      "http": 200,
+      "expected": "2xx JSON, order lưu trạng thái đích",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C02 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C02 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C02 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "confirmed",
+          "actual": "confirmed",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C03",
+      "pool": "C",
+      "title": "C03 pending → shipping",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C03 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C03 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C03 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C04",
+      "pool": "C",
+      "title": "C04 pending → delivered",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C04 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C04 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C04 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C05",
+      "pool": "C",
+      "title": "C05 pending → canceled",
+      "http": 200,
+      "expected": "2xx JSON, order lưu trạng thái đích",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C05 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C05 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C05 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "canceled",
+          "actual": "canceled",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C06",
+      "pool": "C",
+      "title": "C06 confirmed → pending",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C06 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C06 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C06 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "confirmed",
+          "actual": "confirmed",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C07",
+      "pool": "C",
+      "title": "C07 confirmed → confirmed",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C07 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C07 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C07 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "confirmed",
+          "actual": "confirmed",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C08",
+      "pool": "C",
+      "title": "C08 confirmed → shipping",
+      "http": 200,
+      "expected": "2xx JSON, order lưu trạng thái đích",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C08 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C08 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C08 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "shipping",
+          "actual": "shipping",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C09",
+      "pool": "C",
+      "title": "C09 confirmed → delivered",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C09 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C09 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C09 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "confirmed",
+          "actual": "confirmed",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C10",
+      "pool": "C",
+      "title": "C10 confirmed → canceled",
+      "http": 200,
+      "expected": "2xx JSON, order lưu trạng thái đích",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C10 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C10 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C10 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "canceled",
+          "actual": "canceled",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C11",
+      "pool": "C",
+      "title": "C11 shipping → pending",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C11 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C11 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C11 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "shipping",
+          "actual": "shipping",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C12",
+      "pool": "C",
+      "title": "C12 shipping → confirmed",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C12 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C12 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C12 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "shipping",
+          "actual": "shipping",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C13",
+      "pool": "C",
+      "title": "C13 shipping → shipping",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C13 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C13 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C13 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "shipping",
+          "actual": "shipping",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C14",
+      "pool": "C",
+      "title": "C14 shipping → delivered",
+      "http": 200,
+      "expected": "2xx JSON, order lưu trạng thái đích",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C14 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C14 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C14 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "delivered",
+          "actual": "delivered",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C16",
+      "pool": "C",
+      "title": "C16 delivered → pending",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C16 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C16 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C16 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "delivered",
+          "actual": "delivered",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C17",
+      "pool": "C",
+      "title": "C17 delivered → confirmed",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C17 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C17 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C17 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "delivered",
+          "actual": "delivered",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C18",
+      "pool": "C",
+      "title": "C18 delivered → shipping",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C18 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C18 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C18 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "delivered",
+          "actual": "delivered",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C19",
+      "pool": "C",
+      "title": "C19 delivered → delivered",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C19 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C19 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C19 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "delivered",
+          "actual": "delivered",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C20",
+      "pool": "C",
+      "title": "C20 delivered → canceled",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C20 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C20 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C20 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "delivered",
+          "actual": "delivered",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C21",
+      "pool": "C",
+      "title": "C21 canceled → pending",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C21 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C21 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C21 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "canceled",
+          "actual": "canceled",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C22",
+      "pool": "C",
+      "title": "C22 canceled → confirmed",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C22 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C22 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C22 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "canceled",
+          "actual": "canceled",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C23",
+      "pool": "C",
+      "title": "C23 canceled → shipping",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C23 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C23 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C23 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "canceled",
+          "actual": "canceled",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C24",
+      "pool": "C",
+      "title": "C24 canceled → delivered",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": "HW06-C01",
+      "checks": [
+        {
+          "label": "C24 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C24 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C24 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "canceled",
+          "actual": "canceled",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C25",
+      "pool": "C",
+      "title": "C25 canceled → canceled",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C25 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C25 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C25 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "canceled",
+          "actual": "canceled",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C26",
+      "pool": "C",
+      "title": "C26 Status không thuộc enum",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C26 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C26 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C26 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C27",
+      "pool": "C",
+      "title": "C27 Status sai kiểu chữ",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C27 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C27 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C27 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C28",
+      "pool": "C",
+      "title": "C28 Status chuỗi rỗng",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C28 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C28 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C28 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C29",
+      "pool": "C",
+      "title": "C29 Status null",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C29 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C29 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C29 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C30",
+      "pool": "C",
+      "title": "C30 Status kiểu số",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C30 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C30 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C30 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C31",
+      "pool": "C",
+      "title": "C31 Status vắng mặt",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C31 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C31 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C31 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C32",
+      "pool": "C",
+      "title": "C32 Order ID không tồn tại",
+      "http": 404,
+      "expected": "404, fixture gốc giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C32 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C32 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C32 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C33",
+      "pool": "C",
+      "title": "C33 Order ID không phải số",
+      "http": 404,
+      "expected": "404, fixture gốc giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C33 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C33 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C33 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C34",
+      "pool": "C",
+      "title": "C34 Request admin thiếu Authorization",
+      "http": 401,
+      "expected": "401 hoặc 403, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C34 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C34 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C34 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C35",
+      "pool": "C",
+      "title": "C35 Request admin có bearer không hợp lệ",
+      "http": 403,
+      "expected": "401 hoặc 403, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C35 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C35 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C35 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "runnerFailures": [
+    {
+      "reason": "expected 200 to equal 201",
+      "location": "assertion:1 in test-script",
+      "item": "A01 Tài khoản hợp lệ"
+    }
+  ]
+}
