@@ -1,0 +1,69 @@
+{
+  "info": {
+    "name": "CSC13003 HW06 Data-driven login",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "const student = pm.environment.get(\"studentId\");",
+          "if (!student) throw new Error(\"Configure studentId before running this collection.\");",
+          "const url = pm.variables.replaceIn(pm.request.url.toString());",
+          "if (!url.startsWith(\"http://127.0.0.1:3000/\")) throw new Error(\"Run this assignment on the isolated loopback SUT.\");",
+          "pm.request.headers.upsert({key: \"X-Student-Id\", value: student});",
+          "console.log(\"HW06 PRE \" + pm.request.method + \" \" + url + \" X-Student-Id: \" + student);"
+        ]
+      }
+    }
+  ],
+  "item": [
+    {
+      "name": "DATA login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{{caseBody}}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const fixture = JSON.parse(pm.environment.get(\"labFixture\") || \"{}\");",
+              "const password = fixture.password + (pm.iterationData.get(\"valid\") ? \"\" : \"-wrong\");",
+              "pm.variables.set(\"caseBody\", JSON.stringify({email: pm.iterationData.get(\"email\"), password}));"
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const expected = pm.iterationData.get(\"status\");",
+              "pm.test(\"DATA \" + pm.iterationData.get(\"id\") + \" HTTP \" + expected, () => pm.expect(pm.response.code).to.equal(expected));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

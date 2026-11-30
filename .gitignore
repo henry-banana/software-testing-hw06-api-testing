@@ -1,0 +1,8 @@
+/node_modules/
+/sut-source/
+/results/local/
+/results/ci/
+/.playwright-cli/
+/.env
+/postman/*.private.json
+__pycache__/

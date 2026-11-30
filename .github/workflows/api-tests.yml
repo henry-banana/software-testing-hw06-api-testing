@@ -1,0 +1,66 @@
+name: HW06 API tests
+
+on:
+  push:
+    branches: [main, test/hw06-ci-red]
+    paths:
+      - '.github/workflows/api-tests.yml'
+      - '.node-version'
+      - 'package*.json'
+      - 'data/**'
+      - 'postman/**'
+      - 'scripts/**'
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: SUT mode
+        default: reference
+        type: choice
+        options: [reference, upstream]
+
+permissions:
+  contents: read
+
+jobs:
+  newman:
+    name: Newman API suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout HW06
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Checkout pinned EShop
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: tkob-team/eshop-sut
+          ref: de0f48f5b40939692e7029943295d44788f617ea
+          path: sut-source
+          persist-credentials: false
+      - name: Set Node.js
+        uses: actions/setup-node@v7.1.0
+        with:
+          node-version-file: .node-version
+      - name: Install HW06 tools and SUT dependencies
+        run: |
+          npm ci --no-audit --no-fund
+          npm --prefix sut-source/backend ci --no-audit --no-fund
+          node -e "require('./sut-source/backend/node_modules/sqlite3')" || npm --prefix sut-source/backend/node_modules/sqlite3 run install
+      - name: Verify collection and case definitions
+        run: npm run check
+      - name: Run API suite
+        env:
+          HW06_MODE: ${{ inputs.mode || 'reference' }}
+          HW06_TEMP: ${{ runner.temp }}
+        run: node scripts/run-suite.mjs --mode "$HW06_MODE" --out results/ci
+      - name: Upload Newman and backend results
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: newman-evidence
+          path: results/ci/
+          if-no-files-found: warn
+          retention-days: 30

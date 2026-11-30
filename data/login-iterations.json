@@ -1,0 +1,20 @@
+[
+  {
+    "id": "D01",
+    "email": "hw06-a01@example.test",
+    "valid": true,
+    "status": 200
+  },
+  {
+    "id": "D02",
+    "email": "tag+a02@example.test",
+    "valid": true,
+    "status": 200
+  },
+  {
+    "id": "D03",
+    "email": "unregistered-data@example.test",
+    "valid": false,
+    "status": 401
+  }
+]

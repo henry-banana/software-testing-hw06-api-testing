@@ -1,0 +1,17 @@
+{
+  "name": "software-testing-hw06-api-testing",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build-collection.mjs",
+    "test": "node scripts/run-suite.mjs",
+    "check": "node scripts/check-artifacts.mjs"
+  },
+  "devDependencies": {
+    "newman": "6.2.3",
+    "newman-reporter-htmlextra": "1.23.1"
+  }
+}
