@@ -1,4 +1,5 @@
 from pathlib import Path
+from urllib.parse import unquote
 import json
 import re
 import zipfile
@@ -28,6 +29,7 @@ def check_results():
     green, green_fail = load_run("ci-green")
     red, red_fail = load_run("ci-red")
     data, data_fail = load_run("data")
+    assert original["counts"]["executed"] == 120
     assert fail == rerun_fail and not reference_fail and not green_fail and red_fail == ["A01"]
     assert len(data["rows"]) == 3 and not data_fail
     full_runs = original, rerun, reference, green, red
@@ -48,35 +50,61 @@ def check_markdown():
         *ROOT.glob("reports/**/*.md"),
         RESULTS / "README.md",
     ]
+    forbidden = [
+        "student-review",
+        "chờ sinh viên",
+        "cần sinh viên",
+        "Student pending",
+        "Audit dự thảo",
+        "AI Critique dự thảo",
+        "Bản nháp do Codex",
+        "Bản rà soát trước PDF",
+        "Ô vàng dành cho sinh viên",
+    ]
     for path in files:
         content = path.read_text(encoding="utf-8")
+        lowered = content.lower()
+        for term in forbidden:
+            assert term.lower() not in lowered, (path.name, term)
         plain = re.sub(r"(?ms)^~~~.*?^~~~$|^\x60\x60\x60.*?^\x60\x60\x60$", "", content)
-        for target in re.findall(r"\]\(([^)]+)\)", plain):
-            local = target.split("#", 1)[0]
+        for target in re.findall(r"\]\((<[^>]+>|[^)]+)\)", plain):
+            local = unquote(target.strip("<>").split("#", 1)[0])
             if local and "://" not in local:
                 assert (path.parent / local).exists(), (path.name, target)
     critique = (ROOT / "ai-audit/AI-Critique.md").read_text(encoding="utf-8")
-    paragraphs = critique.split("\n\n")[2:]
+    paragraphs = [p.strip() for p in critique.split("\n\n") if p.strip() and not p.strip().startswith("#")]
     words = len(" ".join(paragraphs).split())
     assert 200 <= words <= 300, words
-    print("Markdown links valid;", words, "words in AI Critique body")
+    print("Markdown links & hygiene valid;", words, "words in AI Critique body")
 
 
 def check_files():
+    required_audit = [
+        ROOT / "ai-audit/AI-LOG.md",
+        ROOT / "ai-audit/AI-Audit-Report.md",
+        ROOT / "ai-audit/AI-Critique.md",
+        ROOT / "ai-audit/[AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.md",
+        ROOT / "ai-audit/[AI-04] - FIT@HCMUS - AI Reflective Statement_Vn.md",
+        ROOT / "ai-audit/[AI-05] - FIT@HCMUS - AI Privacy Checklist_Vn.md",
+        ROOT / "ai-audit/signature.png",
+    ]
+    for f in required_audit:
+        assert f.exists(), f"Missing {f}"
+    assert not (ROOT / "ai-audit/student-review.md").exists(), "student-review.md must be removed"
     images = [
         *sorted((ROOT / "evidence/bugs").glob("*.png")),
         *sorted((ROOT / "evidence/github-issues").glob("*.png")),
         *sorted((ROOT / "evidence/ci").glob("*.png")),
         *sorted((ROOT / "evidence/postman").glob("*.png")),
     ]
-    assert len(images) >= 10
+    assert len(images) >= 20, len(images)
     for image in images:
         assert image.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"), image
     workbook = ROOT / "test-cases/23120262_HW06_Test_Cases.xlsx"
     with zipfile.ZipFile(workbook) as book:
         assert book.testzip() is None
         assert b"Test Cases" in book.read("xl/workbook.xml")
-    print(len(images), "PNG evidence files and workbook archive validated")
+    print(len(images), "PNG evidence files, 7 ai-audit files, and workbook archive validated")
 
 
 if __name__ == "__main__":

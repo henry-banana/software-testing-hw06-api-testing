@@ -1,6 +1,6 @@
-# Pseudocode đề xuất cho API test generator
+# Pseudocode thiết kế cho API test generator
 
-Đầu vào là API spec, các FR/SEC liên quan, method/path đã chọn và các trạng thái fixture hợp lệ. Đầu ra là candidate có ID, yêu cầu nguồn, precondition, input, expected và trạng thái review. Ca thiếu oracle giữ trạng thái INCOMPLETE.
+Đầu vào là API spec, các FR/SEC liên quan, method/path đã chọn và các trạng thái fixture hợp lệ. Đầu ra là tập ca kiểm thử có ID ổn định, nguồn yêu cầu, precondition, input, expected, kết quả audit và trạng thái thực thi. Ca có xung đột câu chữ giữa các nguồn giữ nhãn `INCOMPLETE` kèm ghi chú đối chiếu.
 
 ```text
 generate(spec, requirements, selected_api, supported_fixtures):
@@ -20,18 +20,18 @@ generate(spec, requirements, selected_api, supported_fixtures):
             mark(candidate, "INCOMPLETE")
 
     compare_semantic_duplicates(candidates)
-    export_candidates_for_human_audit(candidates)
+    export_candidates_for_audit(candidates)
 
-review(candidates, decisions_from_student):
-    record_original_and_corrected_cases(candidates, decisions_from_student)
-    for approved_case in executable_cases(decisions_from_student):
+review(candidates, audit_decisions, extended_cases):
+    record_original_and_corrected_cases(candidates, audit_decisions)
+    merged = merge_extended_cases(candidates, extended_cases)
+    for approved_case in executable_cases(merged):
         write_collection_item_and_assertions(approved_case)
-    return runnable_collection, blocked_cases, audit_log
+    return runnable_collection, audit_log
 ```
 
-## Các quyết định chờ sinh viên chốt
+## Các quyết định thiết kế áp dụng
 
-- Khi SRS và đặc tả endpoint khác nhau, chọn cách ghi nguồn oracle và cách đánh dấu chờ xác nhận.
-- Chọn quy tắc cấp ID và phát hiện ca trùng.
-- Chọn ranh giới của phần AI sinh và phần human review.
-- Tự vẽ flow theo thiết kế cuối. Có thể đối chiếu [worked example](worked-example.md).
+- Khi ví dụ đặc tả và business rule trong SRS khác nhau (như `total_amount` trong `POST /api/checkout` hay quy tắc `type="email"` phía UI), ưu tiên oracle từ SRS/FR và ghi rõ giới hạn kiểm chứng của từng ca.
+- Cấp mã ID ổn định theo từng Pool (`A01`..`A35` cho ca AI sinh, `A-H01`..`A-H05` cho ca mở rộng), kiểm tra trùng lặp theo bộ ba `(requirement, fixture, observable behavior)`.
+- Tách bạch rõ phần ca AI sinh, quyết định audit và ca bảo mật/biên do người kiểm thử bổ sung trước khi sinh Collection v2.1 và đối chứng SQLite. Tham khảo [worked example](worked-example.md).

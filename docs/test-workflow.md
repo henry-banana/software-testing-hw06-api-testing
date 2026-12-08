@@ -29,10 +29,10 @@ node scripts/run-suite.mjs --sut $sut --mode data --out results/local/data
 | Mode | Mục đích |
 | --- | --- |
 | upstream | Đối chiếu hành vi SUT gốc |
-| reference | CI chạy cùng bộ ca với ba sửa đổi nghiệp vụ trong bản sao tạm |
-| data | Một request login lặp theo ba dòng JSON, đếm riêng với 104 ca |
+| reference | CI chạy cùng bộ 120 ca với các bản vá nghiệp vụ và bảo mật trong bản sao tạm |
+| data | Một request login lặp theo ba dòng JSON, đếm riêng với 120 ca |
 
-Runner thoát khác 0 nếu API assertion, SQLite assertion, header hoặc kiểm đếm sai. Trên mốc hiện tại, upstream thoát 1 vì 5 ca fail đã xác minh. HTML ẩn request/response body và header. JSON lưu case ID, HTTP status, expected, kết quả assertion và header MSSV. JUnit phản ánh assertion trong collection. Các assertion đọc SQLite xuất hiện trong JSON của runner.
+Runner thoát khác 0 nếu API assertion, SQLite assertion, header hoặc kiểm đếm sai. Trên mốc hiện tại, `upstream` thoát 1 vì 12 ca fail thuộc 8 nhóm lỗi đã xác minh. HTML ẩn request/response body và header. JSON lưu Case ID, HTTP status, expected, kết quả assertion và header MSSV. JUnit phản ánh assertion trong collection. Các assertion đọc SQLite xuất hiện trong JSON của runner.
 
 ## Postman Collection Runner
 

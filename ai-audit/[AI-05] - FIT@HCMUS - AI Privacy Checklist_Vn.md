@@ -1,0 +1,86 @@
+**Khoa Công nghệ Thông tin (FIT) – Trường Đại học Khoa học Tự nhiên (HCMUS)**
+
+**CS423 / CSC13003 – Kiểm chứng Phần mềm (AI-augmented · 2026)**
+
+**CHÍNH SÁCH AI · BIỂU MẪU — 2026 v1.0**
+
+# Bảng Kiểm Quyền Riêng tư & Sử dụng AI Có Trách nhiệm
+
+*Thực hiện bảng kiểm này TRƯỚC KHI nộp bất kỳ bài tập có dùng AI.*
+
+*Tài liệu được biên soạn lại từ Med Kharbach, PhD (2026) — Mẫu Chính sách Sử dụng AI cho Giáo dục Đại học. Giấy phép CC BY-NC-SA 4.0. Phiên bản này được FIT@HCMUS điều chỉnh cho môn CS423 / CSC13003 Kiểm chứng Phần mềm.*
+
+## 1. Trước khi dùng AI
+
+- [x] Đã xác nhận Cấp độ AI cho bài tập này.
+
+- [ ] Dùng tài khoản Claude Pro tự chọn (không phải tài khoản cá nhân).
+
+- [x] Đã đọc Thoả thuận AI của môn học.
+
+- [x] Hiểu rõ artifact nào KHÔNG được sinh bằng AI.
+
+AI-03 khai báo Cấp 4 theo thỏa thuận sử dụng AI của môn. HW06 sử dụng OpenAI Codex và Antigravity; riêng phần sơ đồ kiến trúc AI test generator tuân thủ quy định Anti-AI-Cheat (tác giả tự thiết kế và vẽ, không dùng AI sinh trực tiếp). Toàn bộ kết quả thực thi đều chạy trên Newman thật và đối chứng SQLite. [AI-03](<[AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.md>), [AI Audit Report](AI-Audit-Report.md)
+
+## 2. Trong khi dùng AI
+
+- [x] Không nhập dữ liệu cá nhân của bạn, khách hàng, bệnh nhân.
+
+- [x] Không paste nguyên si tài liệu có bản quyền lên AI.
+
+- [x] Không paste code công ty / code open-source giới hạn license.
+
+- [x] Đã ghi mọi prompt + phản hồi AI vào prompt_log.md có timestamp.
+
+Tất cả tài khoản, mật khẩu và địa chỉ dùng trong test fixture đều là dữ liệu tổng hợp chạy cục bộ trên `127.0.0.1:3000`. Newman HTML tắt body/header nhạy cảm (`skipSensitiveData: true`). Toàn bộ các lượt tương tác được ghi nhận có mốc thời gian chuẩn UTC+07:00 trong `AI-LOG.md`. [Thiết lập fixture](../docs/test-workflow.md), [AI Log](AI-LOG.md)
+
+## 3. Trước khi nộp bài
+
+- [x] Mọi artifact AI sinh đã được gắn tag trong AI Audit Report.
+
+- [x] Mọi trích dẫn AI đã được xác minh (nguồn thực sự tồn tại).
+
+- [x] Mọi code AI sinh đã được thực thi và test.
+
+- [x] AI Critique 200–300 chữ đã có trong báo cáo.
+
+- [x] Đoạn Mandatory Disclosure ở cuối báo cáo.
+
+- [x] Đính kèm AI Use Disclosure Form.
+
+- [x] Sẵn sàng cho vấn đáp ngẫu nhiên 5–7 phút tuần kế nộp bài.
+
+Toàn bộ script tạo collection, runner Newman, reference fixes và GitHub Actions workflow đã được chạy kiểm chứng qua 120 test case. Báo cáo chính dẫn đầy đủ đến AI Critique (nằm trong ngưỡng 200–300 từ), đoạn khai báo bắt buộc và các biểu mẫu AI. [Kết quả chạy](../results/README.md), [AI Critique](AI-Critique.md), [báo cáo chính](../23120262_Report.md)
+
+## 4. Cam đoan Cuối cùng
+
+*Trách nhiệm cuối cùng về độ chính xác, tính nguyên bản, và liêm chính của bài nộp này thuộc về tôi. Mọi việc dùng AI không khai báo đều bị coi là vi phạm liêm chính học thuật.*
+
+## Chữ ký
+
+| Họ tên sinh viên (in hoa): | TỐNG DƯƠNG THÁI HÒA |
+|----------------------------|----------------------------------------|
+| MSSV:                      | 23120262 |
+| Lớp / Khoá:                | Software Testing - CQ2023/3 |
+| Môn học:                   | CS423 / CSC13003 – Kiểm chứng Phần mềm |
+| Giảng viên:                | Lam Quang Vu, Tran Duy Hoang, Tran Thi Bich Hanh, Truong Phuoc Loc và Ho Tuan Thanh |
+| Ngày:                      | 08/12/2026 |
+| Chữ ký:                    | ![Chữ ký sinh viên][image1] |
+
+## Tham khảo
+
+- Kharbach, M. (2026). AI Use Policy Templates for Higher Education. CC BY-NC-SA 4.0.
+
+- ISTQB Foundation Level Syllabus (latest version).
+
+- Hardman, P. (2025). A Post-AI Learning Taxonomy.
+
+- Fuster Rabella, M. (2025). OECD Education Working Paper No. 338.
+
+- Perkins, M., Roe, J., & Furze, L. (2025). AI Assessment Scale.
+
+- Anthropic (2025). Building reliable AI test agents — engineering blog.
+
+- DeepEval & Promptfoo documentation — testing frameworks for LLM systems.
+
+[image1]: signature.png
