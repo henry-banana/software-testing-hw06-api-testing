@@ -1,9 +1,14 @@
+62a358c 2026-12-08T16:49:59+07:00 docs(hw06): rewrite ai-audit in HW05 style and finalize reports
+e452b1d 2026-12-08T16:49:58+07:00 docs(hw06): record 8 bug reports, 5 new GitHub issues, and 120-case CI runs
+5fe5004 2026-12-08T16:47:05+07:00 test(hw06): demonstrate one intentional A01 assertion failure on 120-case suite
+ce31ffb 2026-12-08T16:46:24+07:00 test(hw06): update Newman runs, workbook, and Playwright evidence for 120 cases
+9ab2008 2026-12-08T16:46:24+07:00 test(hw06): resolve C15 oracle and add 15 extended security and state test cases
+5c68151 2026-11-30T13:16:54+07:00 docs(hw06): export Git history including the CI demo
 735dce8 2026-11-30T13:16:54+07:00 docs(hw06): prepare report, workbook, and review checklist before PDF
 e9c7c04 2026-11-30T13:06:59+07:00 test(hw06): record Newman runs, CI outcomes, and Playwright evidence
 a4b2790 2026-11-30T13:06:42+07:00 docs(hw06): record the technical audit draft for Pool C
 d864c62 2026-11-30T13:06:42+07:00 docs(hw06): record the technical audit draft for Pool B
 40b255e 2026-11-30T13:06:41+07:00 docs(hw06): record the technical audit draft for Pool A
-abe82be 2026-11-30T12:59:10+07:00 test(hw06): demonstrate one intentional A01 assertion failure
 c3a1112 2026-11-30T12:58:42+07:00 ci(hw06): run isolated Postman suites against the pinned EShop
 d18b88e 2026-11-30T12:52:49+07:00 test(hw06): generate Pool C AI case candidates
 f34a5e3 2026-11-30T12:52:49+07:00 test(hw06): generate Pool B AI case candidates
