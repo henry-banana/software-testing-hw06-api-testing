@@ -1,3 +1,5 @@
+9a83b3e 2026-12-08T17:25:18+07:00 docs(hw06): add Archify workflow diagram and PNG/Mermaid exports for test generator
+329bab6 2026-12-08T16:49:59+07:00 docs(hw06): update git commit log for 120-case suite and ai-audit
 62a358c 2026-12-08T16:49:59+07:00 docs(hw06): rewrite ai-audit in HW05 style and finalize reports
 e452b1d 2026-12-08T16:49:58+07:00 docs(hw06): record 8 bug reports, 5 new GitHub issues, and 120-case CI runs
 5fe5004 2026-12-08T16:47:05+07:00 test(hw06): demonstrate one intentional A01 assertion failure on 120-case suite
