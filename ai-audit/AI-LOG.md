@@ -14,7 +14,7 @@ Nhật ký ghi lại mười một lượt làm việc với OpenAI Codex và An
 
 ### Kết quả
 
-Codex phân rã các tiêu chí chấm điểm của HW06, chốt bộ ba `POST /api/login` (Pool A), `POST /api/checkout` (Pool B), `PUT /api/admin/orders/:id/status` (Pool C) trên phiên bản SUT `de0f48f5b40939692e7029943295d44788f617ea`, và thiết lập `TASKS.md`, `REFERENCES.md`, `README.md`. [Phạm vi bài làm](../README.md), [nguồn tham khảo](../REFERENCES.md)
+Codex phân rã các tiêu chí chấm điểm của HW06, chốt bộ ba `POST /api/login` (Pool A), `POST /api/checkout` (Pool B), `PUT /api/admin/orders/:id/status` (Pool C) trên phiên bản SUT `de0f48f5b40939692e7029943295d44788f617ea`, và thiết lập `README.md`. [Phạm vi bài làm](../README.md)
 
 ## Lượt 02. Phân tích đặc tả và sinh 105 test case ban đầu
 
@@ -140,7 +140,7 @@ Viết lại toàn bộ tài liệu trong `ai-audit/` theo chuẩn cấu trúc c
 
 ### Kết quả
 
-Hoàn thiện `AI-LOG.md`, `AI-Audit-Report.md`, `AI-Critique.md` và ba biểu mẫu khai báo/suy ngẫm/kiểm quyền riêng tư; đồng bộ `23120262_Report.md`, `README.md`, `TASKS.md` và chạy `npm run check` cùng `preflight.py` kiểm chứng toàn bộ liên kết, số liệu và độ dài văn bản. [AI Audit Report](AI-Audit-Report.md), [AI Critique](AI-Critique.md), [báo cáo chính](../23120262_Report.md)
+Hoàn thiện `AI-LOG.md`, `AI-Audit-Report.md`, `AI-Critique.md` và ba biểu mẫu khai báo/suy ngẫm/kiểm quyền riêng tư; đồng bộ `23120262_Report.md`, `README.md` và chạy `npm run check` cùng `preflight.py` kiểm chứng toàn bộ liên kết, số liệu và độ dài văn bản. [AI Audit Report](AI-Audit-Report.md), [AI Critique](AI-Critique.md), [báo cáo chính](../23120262_Report.md)
 
 ## Lượt 11. Thiết kế sơ đồ kiến trúc AI-driven API Test Generator bằng Archify
 

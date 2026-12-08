@@ -6,7 +6,7 @@ Bài cá nhân của Tống Dương Thái Hòa, MSSV 23120262. Bộ kiểm thử
 
 | Mục | Tệp |
 | --- | --- |
-| Tổng hợp | [Báo cáo chính](23120262_Report.md), [checklist](TASKS.md), [nguồn tham khảo](REFERENCES.md) |
+| Tổng hợp | [Báo cáo chính](23120262_Report.md), [báo cáo PDF](23120262_Report.pdf) |
 | Thiết kế và chạy test | [Workbook](test-cases/23120262_HW06_Test_Cases.xlsx), [runbook](docs/test-workflow.md), [collection](postman/hw06-eshop.postman_collection.json), [data-driven](postman/hw06-login-data.postman_collection.json) |
 | Kết quả | [Newman và các lượt chạy](results/README.md), [Playwright evidence](evidence/README.md), [CI/CD](reports/ci-cd-report.md) |
 | Bug | [Tám hồ sơ lỗi](bugs/bug-reports.md), [Issue tracker](https://github.com/tkob-team/eshop-sut/issues) |

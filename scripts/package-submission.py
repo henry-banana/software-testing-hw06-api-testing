@@ -21,8 +21,6 @@ ROOT_FILES = (
     "23120262_Report.md",
     "23120262_Report.pdf",
     "README.md",
-    "REFERENCES.md",
-    "TASKS.md",
     "git-commit-log.txt",
     "package-lock.json",
     "package.json",
@@ -43,13 +41,24 @@ FOLDERS = (
     "test-cases",
 )
 
+EXCLUDED_PATHS = {
+    "docs/generator/api-test-generator.workflow.json",
+    "scripts/export-pdfs.py",
+    "scripts/package-submission.py",
+    "scripts/build-review.mjs",
+    "scripts/build-workbook.py",
+    "scripts/evidence-view.mjs",
+}
+
 
 def collect():
     files = {name: ROOT / name for name in ROOT_FILES}
     for folder in FOLDERS:
         for source in (ROOT / folder).rglob("*"):
             if source.is_file() and "__pycache__" not in source.parts:
-                files[source.relative_to(ROOT).as_posix()] = source
+                rel = source.relative_to(ROOT).as_posix()
+                if rel not in EXCLUDED_PATHS:
+                    files[rel] = source
     missing = [name for name, source in files.items() if not source.is_file()]
     if missing:
         raise FileNotFoundError(f"Missing files for submission ZIP: {missing}")
@@ -78,6 +87,8 @@ def main():
         if corrupt:
             raise RuntimeError(f"Corrupt ZIP entry: {corrupt}")
         names = set(archive.namelist())
+        for forbidden in ["TASKS.md", "REFERENCES.md", *EXCLUDED_PATHS]:
+            assert forbidden not in names, f"Unexpected internal file in ZIP: {forbidden}"
         for required in [
             *REQUIRED_PDFS,
             "README.md",

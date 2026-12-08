@@ -4,7 +4,7 @@
 
 ![Sơ đồ thiết kế AI-driven API Test Generator](api-test-generator-diagram.png)
 
-Tài liệu đính kèm: [Sơ đồ HTML tương tác](api-test-generator-diagram.html), [nguồn Mermaid](diagram.mmd), [đặc tả Archify JSON](api-test-generator.workflow.json), [worked example](worked-example.md).
+Tài liệu đính kèm: [Sơ đồ HTML tương tác](api-test-generator-diagram.html), [nguồn Mermaid](diagram.mmd), [worked example](worked-example.md).
 
 ## Pseudocode thiết kế
 
