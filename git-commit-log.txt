@@ -1,3 +1,5 @@
+aecb4e8 2026-12-08T17:32:21+07:00 docs(hw06): clean wording, export PDFs, and add submission packager
+2d88bbd 2026-12-08T17:25:18+07:00 docs(hw06): update git commit log after generator diagram
 9a83b3e 2026-12-08T17:25:18+07:00 docs(hw06): add Archify workflow diagram and PNG/Mermaid exports for test generator
 329bab6 2026-12-08T16:49:59+07:00 docs(hw06): update git commit log for 120-case suite and ai-audit
 62a358c 2026-12-08T16:49:59+07:00 docs(hw06): rewrite ai-audit in HW05 style and finalize reports
