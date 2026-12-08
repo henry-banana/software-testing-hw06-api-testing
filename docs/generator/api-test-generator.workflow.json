@@ -1,0 +1,140 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "AI-Driven API Test Generator (HW06 EShop)",
+    "quality_profile": "showcase"
+  },
+  "lanes": [
+    { "id": "generator", "label": "Đặc tả & Sinh ca" },
+    { "id": "audit", "label": "Audit & Bảo mật" },
+    { "id": "execution", "label": "Thực thi & Báo cáo" },
+    { "id": "exceptions", "label": "Thiếu Oracle", "variant": "exception" }
+  ],
+  "phases": [
+    { "id": "extract", "label": "1. Phân tích đặc tả", "fromCol": 0, "toCol": 1 },
+    { "id": "design", "label": "2. Sinh & Kiểm duyệt", "fromCol": 2, "toCol": 3, "variant": "emphasis" },
+    { "id": "verify", "label": "3. Thực thi & Báo cáo", "fromCol": 4, "toCol": 5, "variant": "dashed" }
+  ],
+  "mainPath": [
+    "spec_input",
+    "contract_parse",
+    "draft_candidates",
+    "audit_gate",
+    "extend_security",
+    "run_newman",
+    "deliver_evidence"
+  ],
+  "nodes": [
+    {
+      "id": "spec_input",
+      "lane": "generator",
+      "col": 0,
+      "width": 124,
+      "type": "external",
+      "label": "API Spec + SRS",
+      "sublabel": "endpoint + FR/SEC"
+    },
+    {
+      "id": "contract_parse",
+      "lane": "generator",
+      "col": 1,
+      "width": 138,
+      "type": "backend",
+      "label": "Phân vùng & State",
+      "sublabel": "tham số + transition"
+    },
+    {
+      "id": "draft_candidates",
+      "lane": "generator",
+      "col": 2,
+      "width": 138,
+      "type": "backend",
+      "label": "Sinh & Lọc Trùng",
+      "sublabel": ">= 35 ca/API + ID"
+    },
+    {
+      "id": "audit_gate",
+      "lane": "audit",
+      "col": 3,
+      "width": 140,
+      "type": "security",
+      "label": "Audit Nhãn Ca",
+      "sublabel": "VALID / INCOMPLETE",
+      "tag": "cổng kiểm soát"
+    },
+    {
+      "id": "extend_security",
+      "lane": "audit",
+      "col": 4,
+      "width": 138,
+      "type": "security",
+      "label": "Mở rộng Bảo mật",
+      "sublabel": "SEC-01/03 + FR-08",
+      "tag": ">= 5 ca/API"
+    },
+    {
+      "id": "run_newman",
+      "lane": "execution",
+      "col": 4,
+      "width": 146,
+      "type": "cloud",
+      "label": "Postman + Newman",
+      "sublabel": "X-Student-Id + SQLite"
+    },
+    {
+      "id": "deliver_evidence",
+      "lane": "execution",
+      "col": 5,
+      "width": 138,
+      "type": "database",
+      "label": "Báo cáo & Bug",
+      "sublabel": "HTML + Excel + Issue"
+    },
+    {
+      "id": "flag_incomplete",
+      "lane": "exceptions",
+      "col": 2,
+      "width": 142,
+      "type": "security",
+      "label": "Nhãn INCOMPLETE",
+      "sublabel": "thiếu oracle/fixture"
+    }
+  ],
+  "edges": [
+    { "from": "spec_input", "to": "contract_parse", "label": "trích hợp đồng" },
+    { "from": "contract_parse", "to": "draft_candidates", "label": "tạo ứng viên" },
+    { "from": "draft_candidates", "to": "audit_gate", "label": "105 ca AI" },
+    { "from": "audit_gate", "to": "extend_security", "label": "chốt oracle" },
+    { "from": "extend_security", "to": "run_newman", "label": "gộp 120 ca" },
+    { "from": "run_newman", "to": "deliver_evidence", "label": "tổng hợp" },
+    { "from": "draft_candidates", "to": "flag_incomplete", "role": "error", "variant": "security", "label": "thiếu oracle" },
+    { "from": "flag_incomplete", "to": "audit_gate", "role": "return", "variant": "dashed", "label": "chốt quy tắc" }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "Luồng chính 3 giai đoạn",
+      "items": [
+        "Trích hợp đồng từ API spec + FR/SEC thành phân vùng và ma trận trạng thái",
+        "Đánh mã ổn định A01–C35, khử trùng theo yêu cầu và hành vi quan sát"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Kiểm duyệt & Bảo mật",
+      "items": [
+        "Gắn nhãn INCOMPLETE khi mâu thuẫn tài liệu cho tới khi chốt oracle (C15)",
+        "Mở rộng >= 5 ca/API cho SEC-01, SEC-03, SEC-05 và FR-08"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Thực thi & Truy vết",
+      "items": [
+        "Pre-request gắn X-Student-Id: 23120262 trên toàn bộ request loopback",
+        "Tổng hợp 120 ca ra Newman HTML, Excel, CI xanh/đỏ và GitHub Issues"
+      ]
+    }
+  ]
+}

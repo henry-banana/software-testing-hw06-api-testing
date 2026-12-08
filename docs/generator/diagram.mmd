@@ -1,0 +1,17 @@
+flowchart LR
+    subgraph P1["1. Phân tích & Sinh ca"]
+        A["API Spec + SRS<br/>endpoint + FR/SEC"] -->|trích hợp đồng| B["Phân vùng & State<br/>tham số + transition"]
+        B -->|tạo ứng viên| C["Sinh & Lọc Trùng<br/>>= 35 ca/API + ID"]
+    end
+
+    subgraph P2["2. Kiểm duyệt & Bảo mật"]
+        C -->|105 ca AI| D{"Audit Nhãn Ca<br/>VALID / INCOMPLETE"}
+        C -.->|thiếu oracle| X["Nhãn INCOMPLETE<br/>thiếu oracle/fixture"]
+        X -.->|chốt quy tắc| D
+        D -->|chốt oracle| E["Mở rộng Bảo mật<br/>SEC-01/03 + FR-08 (>= 5 ca/API)"]
+    end
+
+    subgraph P3["3. Thực thi & Báo cáo"]
+        E -->|gộp 120 ca| F["Postman + Newman<br/>X-Student-Id + SQLite"]
+        F -->|tổng hợp| G["Báo cáo & Bug<br/>HTML + Excel + Issue"]
+    end

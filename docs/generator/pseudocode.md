@@ -1,4 +1,12 @@
-# Pseudocode thiết kế cho API test generator
+# Thiết kế AI-driven API Test Generator
+
+## Sơ đồ kiến trúc và luồng xử lý
+
+![Sơ đồ thiết kế AI-driven API Test Generator](api-test-generator-diagram.png)
+
+Tài liệu đính kèm: [Sơ đồ HTML tương tác](api-test-generator-diagram.html), [nguồn Mermaid](diagram.mmd), [đặc tả Archify JSON](api-test-generator.workflow.json), [worked example](worked-example.md).
+
+## Pseudocode thiết kế
 
 Đầu vào là API spec, các FR/SEC liên quan, method/path đã chọn và các trạng thái fixture hợp lệ. Đầu ra là tập ca kiểm thử có ID ổn định, nguồn yêu cầu, precondition, input, expected, kết quả audit và trạng thái thực thi. Ca có xung đột câu chữ giữa các nguồn giữ nhãn `INCOMPLETE` kèm ghi chú đối chiếu.
 

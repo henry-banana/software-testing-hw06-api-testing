@@ -20,7 +20,7 @@
 
 - [x] Hiểu rõ artifact nào KHÔNG được sinh bằng AI.
 
-AI-03 khai báo Cấp 4 theo thỏa thuận sử dụng AI của môn. HW06 sử dụng OpenAI Codex và Antigravity; riêng phần sơ đồ kiến trúc AI test generator tuân thủ quy định Anti-AI-Cheat (tác giả tự thiết kế và vẽ, không dùng AI sinh trực tiếp). Toàn bộ kết quả thực thi đều chạy trên Newman thật và đối chứng SQLite. [AI-03](<[AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.md>), [AI Audit Report](AI-Audit-Report.md)
+AI-03 khai báo Cấp 4 theo thỏa thuận sử dụng AI của môn. HW06 sử dụng OpenAI Codex và Antigravity (kèm Archify xuất sơ đồ kiến trúc generator và được kiểm chứng trực tiếp bằng `visual-check`). Toàn bộ kết quả thực thi đều chạy trên Newman thật và đối chứng SQLite. [AI-03](<[AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.md>), [AI Audit Report](AI-Audit-Report.md)
 
 ## 2. Trong khi dùng AI
 

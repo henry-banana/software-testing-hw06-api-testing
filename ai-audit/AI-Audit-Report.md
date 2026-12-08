@@ -17,7 +17,7 @@ OpenAI Codex và Antigravity hỗ trợ đọc đặc tả API và SRS, thiết 
 
 ## Tương tác và sản phẩm
 
-AI Log ghi lại mười lượt làm việc theo trình tự thời gian (giờ Việt Nam UTC+07:00) cùng công cụ, yêu cầu và kết quả gắn liên kết đến hiện vật cụ thể trong repository.
+AI Log ghi lại mười một lượt làm việc theo trình tự thời gian (giờ Việt Nam UTC+07:00) cùng công cụ, yêu cầu và kết quả gắn liên kết đến hiện vật cụ thể trong repository.
 
 | Đầu ra | Nguồn tạo | Căn cứ |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ AI Log ghi lại mười lượt làm việc theo trình tự thời gian (giờ
 | Kết quả chạy Newman và Excel Workbook | Thực thi thực tế trên SUT gốc (120 ca), reference (120 ca) và data-driven (3 ca) | [Kết quả chạy](../results/README.md), [Workbook](../test-cases/23120262_HW06_Test_Cases.xlsx) |
 | Bằng chứng Playwright và GitHub Issues | Ảnh log pre-request, HTML report, 8 nhóm lỗi và 8 trang issue trên `tkob-team/eshop-sut` | [Chỉ mục evidence](../evidence/README.md), [báo cáo lỗi](../bugs/bug-reports.md) |
 | Pipeline CI/CD xanh/đỏ | GitHub Actions chạy `reference` (120/120 pass) và nhánh demo đỏ (`A01` fail) | [Workflow](../.github/workflows/api-tests.yml), [báo cáo CI/CD](../reports/ci-cd-report.md) |
-| Thiết kế Generator và Agent Skill | Kiến trúc AI-driven API test generator, pseudocode và worked example cho login | [Agent Skill](../.agents/skills/api-test-generator/SKILL.md), [pseudocode](../docs/generator/pseudocode.md) |
+| Thiết kế Generator và Agent Skill | Kiến trúc AI-driven API test generator, sơ đồ Archify (HTML, PNG, Mermaid), pseudocode và worked example cho login | [Agent Skill](../.agents/skills/api-test-generator/SKILL.md), [sơ đồ PNG](../docs/generator/api-test-generator-diagram.png), [pseudocode](../docs/generator/pseudocode.md) |
 | Hồ sơ AI Audit | Tổng hợp log, critique, các sai lệch đã sửa và ba biểu mẫu FIT@HCMUS | [AI Log](AI-LOG.md), [AI Critique](AI-Critique.md), [Git log](../git-commit-log.txt) |
 
 ## Sai lệch đã phát hiện và cách sửa

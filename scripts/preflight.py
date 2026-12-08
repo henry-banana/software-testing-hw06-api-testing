@@ -96,15 +96,18 @@ def check_files():
         *sorted((ROOT / "evidence/github-issues").glob("*.png")),
         *sorted((ROOT / "evidence/ci").glob("*.png")),
         *sorted((ROOT / "evidence/postman").glob("*.png")),
+        ROOT / "docs/generator/api-test-generator-diagram.png",
     ]
-    assert len(images) >= 20, len(images)
+    assert (ROOT / "docs/generator/api-test-generator-diagram.html").exists(), "Missing generator HTML diagram"
+    assert (ROOT / "docs/generator/diagram.mmd").exists(), "Missing generator Mermaid diagram"
+    assert len(images) >= 21, len(images)
     for image in images:
         assert image.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"), image
     workbook = ROOT / "test-cases/23120262_HW06_Test_Cases.xlsx"
     with zipfile.ZipFile(workbook) as book:
         assert book.testzip() is None
         assert b"Test Cases" in book.read("xl/workbook.xml")
-    print(len(images), "PNG evidence files, 7 ai-audit files, and workbook archive validated")
+    print(len(images), "PNG files (including generator diagram), 7 ai-audit files, and workbook archive validated")
 
 
 if __name__ == "__main__":

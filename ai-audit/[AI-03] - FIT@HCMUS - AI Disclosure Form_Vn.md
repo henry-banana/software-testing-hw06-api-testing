@@ -28,13 +28,13 @@
 
 *Liệt kê mọi công cụ AI dùng cho bài tập này (ví dụ AI Tool (e.g., ChatGPT, Claude, Gemini), ChatGPT, GitHub Copilot, Cursor, Gemini).*
 
-OpenAI Codex và Antigravity hỗ trợ đọc đặc tả API, thiết kế phân vùng/ma trận trạng thái, sinh test case ban đầu, viết Postman Collection v2.1 và runner Newman, cấu hình GitHub Actions và biên tập hồ sơ. Newman chạy bộ test API và xuất HTML/JUnit/JSON; Playwright chụp ảnh log console, báo cáo và GitHub Issues; Python `openpyxl` tạo workbook. [AI Audit Report](AI-Audit-Report.md)
+OpenAI Codex và Antigravity hỗ trợ đọc đặc tả API, thiết kế phân vùng/ma trận trạng thái, sinh test case ban đầu, viết Postman Collection v2.1 và runner Newman, cấu hình GitHub Actions, dựng sơ đồ kiến trúc bằng Archify và biên tập hồ sơ. Newman chạy bộ test API và xuất HTML/JUnit/JSON; Playwright chụp ảnh log console, báo cáo, sơ đồ và GitHub Issues; Python `openpyxl` tạo workbook. [AI Audit Report](AI-Audit-Report.md)
 
 ### 2. Giai đoạn nào của bài tập có dùng AI:
 
 *Tick tất cả: [ ] brainstorm [ ] outline [ ] viết nháp [ ] phản hồi [ ] sửa chữa [ ] code [ ] phân tích dữ liệu [ ] thiết kế đồ hoạ [ ] khác (ghi rõ).*
 
-[x] brainstorm [x] outline [x] viết nháp [x] phản hồi [x] sửa chữa [x] code [x] phân tích dữ liệu [ ] thiết kế đồ hoạ [x] khác. Phần tự vẽ sơ đồ thiết kế generator do sinh viên tự thực hiện theo quy định Anti-AI-Cheat; AI hỗ trợ điều phối thực thi Newman CLI, GitHub Actions và kịch bản chụp bằng chứng Playwright.
+[x] brainstorm [x] outline [x] viết nháp [x] phản hồi [x] sửa chữa [x] code [x] phân tích dữ liệu [x] thiết kế đồ hoạ [x] khác. AI hỗ trợ điều phối thực thi Newman CLI, GitHub Actions, kịch bản chụp bằng chứng Playwright và dựng sơ đồ kiến trúc generator qua đặc tả JSON của Archify.
 
 ### 3. Prompt / nhiệm vụ chính cho AI:
 
@@ -48,13 +48,13 @@ Trích các yêu cầu trọng tâm trong quá trình phối hợp thực hiện
 
 > Kiểm tra lại toàn bộ hiện trạng hw06, bổ sung các ca kiểm thử mở rộng còn thiếu, mở issues lên tkob-team/eshop-sut và viết lại hồ sơ AI Log/Audit theo chuẩn của các HW trước.
 
-Nhật ký ghi đầy đủ mười lượt làm việc kèm thời điểm và liên kết hiện vật tại [AI Log](AI-LOG.md).
+Nhật ký ghi đầy đủ mười một lượt làm việc kèm thời điểm và liên kết hiện vật tại [AI Log](AI-LOG.md).
 
 ### 4. Phần cụ thể AI đóng góp:
 
 *Càng cụ thể càng tốt. Ví dụ: 'AI sinh TC01–TC15 ở Mục 3.2; tôi viết lại TC04 và TC11; AI KHÔNG đóng góp vào Mục 1, 2, 4, hoặc AI Critique.'*
 
-AI sinh 105 ứng viên ban đầu (`A01`–`A35`, `B01`–`B35`, `C01`–`C35`), viết script tạo Postman Collection, runner cô lập kết hợp kiểm tra SQLite, workflow GitHub Actions, script xuất workbook và soạn thảo các tài liệu báo cáo. Tác giả trực tiếp quyết định bộ ba API, rà soát lại các nhãn audit và chốt oracle `C15`, bổ sung 15 ca kiểm thử mở rộng (`A-H01`–`A-H05`, `B-H01`–`B-H05`, `C-H01`–`C-H05`), kiểm chứng mã nguồn backend phát hiện các lỗ hổng bảo mật (`SEC-01`, `SEC-03`, `FR-08`) và thực hiện toàn bộ phần sơ đồ tự vẽ của generator. [Bảng đóng góp](AI-Audit-Report.md#tương-tác-và-sản-phẩm)
+AI sinh 105 ứng viên ban đầu (`A01`–`A35`, `B01`–`B35`, `C01`–`C35`), viết script tạo Postman Collection, runner cô lập kết hợp kiểm tra SQLite, workflow GitHub Actions, script xuất workbook, dựng sơ đồ luồng generator bằng Archify và soạn thảo các tài liệu báo cáo. Tác giả trực tiếp quyết định bộ ba API, rà soát lại các nhãn audit và chốt oracle `C15`, bổ sung 15 ca kiểm thử mở rộng (`A-H01`–`A-H05`, `B-H01`–`B-H05`, `C-H01`–`C-H05`), kiểm chứng mã nguồn backend phát hiện các lỗ hổng bảo mật (`SEC-01`, `SEC-03`, `FR-08`) và phê duyệt cấu trúc sơ đồ generator. [Bảng đóng góp](AI-Audit-Report.md#tương-tác-và-sản-phẩm)
 
 ### 5. Cách tôi rà soát / chỉnh sửa / xác minh đầu ra AI:
 

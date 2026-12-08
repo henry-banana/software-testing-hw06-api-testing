@@ -1,6 +1,6 @@
 # Nhật ký sử dụng AI trong HW06 API Testing
 
-Nhật ký ghi lại mười lượt làm việc với OpenAI Codex và Antigravity trong quá trình thực hiện HW06. Thời điểm là mốc bắt đầu lượt theo giờ Việt Nam (UTC+07:00). Các yêu cầu được diễn đạt lại từ lời nhắc thực tế. Kết quả được tóm tắt và liên kết trực tiếp đến hiện vật của HW06.
+Nhật ký ghi lại mười một lượt làm việc với OpenAI Codex và Antigravity trong quá trình thực hiện HW06. Thời điểm là mốc bắt đầu lượt theo giờ Việt Nam (UTC+07:00). Các yêu cầu được diễn đạt lại từ lời nhắc thực tế. Kết quả được tóm tắt và liên kết trực tiếp đến hiện vật của HW06.
 
 ## Lượt 01. Khảo sát đề bài, chọn bộ ba API và chuẩn bị cấu trúc bài làm
 
@@ -141,3 +141,17 @@ Viết lại toàn bộ tài liệu trong `ai-audit/` theo chuẩn cấu trúc c
 ### Kết quả
 
 Hoàn thiện `AI-LOG.md`, `AI-Audit-Report.md`, `AI-Critique.md` và ba biểu mẫu khai báo/suy ngẫm/kiểm quyền riêng tư; đồng bộ `23120262_Report.md`, `README.md`, `TASKS.md` và chạy `npm run check` cùng `preflight.py` kiểm chứng toàn bộ liên kết, số liệu và độ dài văn bản. [AI Audit Report](AI-Audit-Report.md), [AI Critique](AI-Critique.md), [báo cáo chính](../23120262_Report.md)
+
+## Lượt 11. Thiết kế sơ đồ kiến trúc AI-driven API Test Generator bằng Archify
+
+**Thời điểm** `2026-12-08T17:21:53+07:00`
+
+**Công cụ** Antigravity (kèm kỹ năng Archify)
+
+### Yêu cầu
+
+Sử dụng bộ công cụ tạo sơ đồ kiến trúc để dựng sơ đồ luồng xử lý của AI-driven API Test Generator khớp với pseudocode và quy trình thực tế của HW06, xuất bản HTML tương tác, ảnh PNG độ phân giải cao và tệp nguồn Mermaid.
+
+### Kết quả
+
+Hoàn thiện đặc tả workflow 4 swimlane, kiểm định đạt 9/9 tiêu chí showcase và vượt qua `visual-check` trên bốn kích thước màn hình desktop (`1440×900` đến `2048×1320`, light/dark) không tràn khung hình; xuất ảnh PNG `2x` và mã Mermaid gắn vào báo cáo chính và tài liệu generator. [Sơ đồ PNG](../docs/generator/api-test-generator-diagram.png), [HTML tương tác](../docs/generator/api-test-generator-diagram.html), [Mermaid](../docs/generator/diagram.mmd)

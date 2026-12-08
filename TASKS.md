@@ -31,9 +31,9 @@
 
 - [x] GitHub Actions có hai commit và hai run thực tế cho 120 ca: xanh `120/120` và đỏ fail đúng `A01`. [Báo cáo CI/CD](reports/ci-cd-report.md)
 - [x] Hoàn thiện báo cáo chính, AI Audit Report, AI Log, AI Critique 200–300 từ và bộ biểu mẫu AI-03/04/05. [AI Audit](ai-audit/AI-Audit-Report.md)
-- [x] Có pseudocode, Agent Skill và worked example cho `POST /api/login`. [Generator](docs/generator/pseudocode.md)
+- [x] Có pseudocode, Agent Skill, worked example cho `POST /api/login` và sơ đồ thiết kế generator (HTML, PNG, Mermaid). [Generator](docs/generator/pseudocode.md)
 
 ## Đóng gói nộp bài
 
-- [ ] Đính kèm ảnh sơ đồ generator tự vẽ và xuất PDF cho báo cáo chính, AI Audit Report, AI Critique và các biểu mẫu.
+- [ ] Xuất PDF cho báo cáo chính, AI Audit Report, AI Critique và các biểu mẫu.
 - [ ] Kiểm tra gói ZIP cuối `23120262_HW06_AI_API_100.zip` và nộp lên Moodle.
