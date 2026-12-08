@@ -1,5 +1,5 @@
 import { mkdir, writeFile } from 'node:fs/promises';
-import { cases } from '../data/cases/index.mjs';
+import { aiCases, studentCases } from '../data/cases/index.mjs';
 import { technicalReview } from '../data/cases/audit.mjs';
 
 const directory = 'ai-audit/case-review';
@@ -7,16 +7,28 @@ const cell = (value) => String(value).replace(/\|/g, '\\|').replace(/[\r\n]+/g, 
 await mkdir(directory, { recursive: true });
 for (const pool of ['A', 'B', 'C']) {
   const lines = [
-    '# Audit kỹ thuật dự thảo Pool ' + pool,
+    '# Kết quả Audit Test Case Pool ' + pool,
     '',
-    'Codex đề xuất nhãn và lý do dựa trên đặc tả. Cột Human review để sinh viên tự quyết định VALID, INVALID hoặc INCOMPLETE và ghi lý do nếu sửa.',
+    'Tổng hợp đánh giá từng ca AI sinh (35 ca) và 5 ca mở rộng do tác giả bổ sung dựa trên đặc tả API và SRS EShop.',
     '',
-    '| ID | Tình huống | Nhãn dự thảo | Lý do hoặc cách xử lý | Human review |',
-    '| --- | --- | --- | --- | --- |',
+    '## 1. Đánh giá 35 ca AI sinh',
+    '',
+    '| ID | Tình huống | Nhãn Audit | Lý do và cách xử lý |',
+    '| --- | --- | --- | --- |',
   ];
-  for (const test of cases.filter((row) => row.pool === pool)) {
+  for (const test of aiCases.filter((row) => row.pool === pool)) {
     const { label, reason } = technicalReview(test);
-    lines.push('| ' + [test.id, test.title, label, reason, ''].map(cell).join(' | ') + '|');
+    lines.push('| ' + [test.id, test.title, label, reason].map(cell).join(' | ') + ' |');
+  }
+  lines.push(
+    '',
+    '## 2. Năm ca mở rộng bổ sung',
+    '',
+    '| ID | Tình huống | Yêu cầu | Kỳ vọng | Lý do AI bỏ sót |',
+    '| --- | --- | --- | --- | --- |',
+  );
+  for (const test of studentCases.filter((row) => row.pool === pool)) {
+    lines.push('| ' + [test.id, test.title, test.requirement, test.expected, test.missedReason].map(cell).join(' | ') + ' |');
   }
   await writeFile(directory + '/pool-' + pool.toLowerCase() + '.md', lines.join('\n') + '\n');
 }

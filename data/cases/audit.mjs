@@ -14,7 +14,7 @@ const overrides = {
   B14: ['INCOMPLETE', 'Đặc tả không có ngưỡng dài. Chỉ kiểm địa chỉ dài thông thường được giữ nguyên.'],
   B33: ['INCOMPLETE', 'Đặc tả không mô tả toàn bộ response checkout. orderId nguyên dương là oracle kỹ thuật từ luồng quan sát đã ghi.'],
   B34: ['VALID', 'FR-08 yêu cầu xóa giỏ sau thành công. GET giỏ với cùng fixture xác định kết quả.'],
-  C15: ['INCOMPLETE', 'Sơ đồ và ghi chú về admin hủy khi shipping chưa cho expected rõ ràng. Giữ ca trong audit và chờ xác nhận.'],
+  C15: ['INCOMPLETE', 'Sơ đồ trạng thái FR-10 chỉ cho phép hủy từ pending và confirmed; câu diễn giải dòng 161 ghi chung cho admin thao tác. Chốt đối chiếu theo sơ đồ trạng thái (từ chối 4xx khi chuyển từ shipping sang canceled) và ghi nhận điểm mâu thuẫn tài liệu.'],
   C24: ['VALID', 'FR-10 đặt canceled là trạng thái kết thúc. Kiểm cả phản hồi và trạng thái persisted.'],
   C29: ['INCOMPLETE', 'Ca null kiểm enum. Đặc tả chưa quy định một mã lỗi riêng cho null.'],
   C30: ['INCOMPLETE', 'Dùng phân vùng sai kiểu số. Mã lỗi cụ thể với status sai kiểu chưa được quy định.'],

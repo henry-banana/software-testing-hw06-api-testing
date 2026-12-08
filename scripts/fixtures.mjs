@@ -71,7 +71,7 @@ export function verifyState(databasePath, testResults, fixtures) {
             pass: seconds !== null && seconds >= 29 && seconds <= 31,
           });
         }
-      } else if (test.pool === 'B' && test.check === 'auth-reject') {
+      } else if (test.pool === 'B' && (test.check === 'auth-reject' || test.check === 'checkout-reject')) {
         assertions.push(expected('Đơn mới trên tài khoản fixture', 0, countOrders.get(memberEmail(test.id)).count));
       } else if (test.pool === 'C') {
         const target = test.check === 'transition' ? test.to : test.from;

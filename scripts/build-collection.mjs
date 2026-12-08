@@ -46,7 +46,9 @@ function preRequest(test) {
     email: test.pool === 'A' ? loginEmail(test) : memberEmail(test.id),
     address: test.address ?? defaultAddress,
     pool: test.pool,
+    otherMemberEmail: memberEmail('B01'),
     ...(test.cart ? { cart: test.cart } : {}),
+    ...(Object.hasOwn(test, 'overrideTotal') ? { overrideTotal: test.overrideTotal } : {}),
     ...(test.orderInput ? { orderInput: test.orderInput } : {}),
     ...(Object.hasOwn(test, 'to') ? { to: test.to } : {}),
     ...(Object.hasOwn(test, 'emailInput') ? { emailInput: test.emailInput } : {}),
@@ -67,14 +69,14 @@ function preRequest(test) {
     '  setBody(body);',
     '} else {',
     '  if (test.pool === "C") {',
-    '    pm.variables.set("orderId", String(test.orderInput || fixture.orderIds[test.id]));',
+    '    pm.variables.set("orderId", encodeURIComponent(String(test.orderInput || fixture.orderIds[test.id])));',
     '    setBody(Object.hasOwn(test, "to") ? {status: test.to} : {});',
     '  }',
-    '  if (test.auth) {',
+    '  if (["none", "empty", "invalid"].includes(test.auth)) {',
     '    setAuth({none: "", empty: "Bearer", invalid: "Bearer invalid-test-token"}[test.auth]);',
     '    if (test.pool === "B") setBody({total_amount: 0, shipping_address: test.address});',
     '  } else {',
-    '    const account = test.pool === "C" ? ' + JSON.stringify(adminEmail) + ' : test.email;',
+    '    const account = test.auth === "member" ? test.email : test.auth === "other-member" ? test.otherMemberEmail : test.pool === "C" ? ' + JSON.stringify(adminEmail) + ' : test.email;',
     '    const auth = await call("POST", "/api/login", {email: account, password: fixture.password});',
     '    setAuth("Bearer " + auth.token);',
     '    if (test.pool === "B") {',
@@ -86,7 +88,7 @@ function preRequest(test) {
     '        total += price * quantity;',
     '      }',
     '      pm.variables.set("expectedTotal", total);',
-    '      setBody({total_amount: total, shipping_address: test.address});',
+    '      setBody({total_amount: Object.hasOwn(test, "overrideTotal") ? test.overrideTotal : total, shipping_address: test.address});',
     '    }',
     '  }',
     '}',
@@ -122,13 +124,22 @@ function validateResponse(test) {
   ];
   const status = {
     login: 'pm.expect(pm.response.code).to.equal(' + (test.id === 'A01' ? a01ExpectedStatus : 200) + ')',
+    'login-no-secret': 'pm.expect(pm.response.code).to.equal(200)',
+    'login-jwt': 'pm.expect(pm.response.code).to.equal(200)',
     locked: 'pm.expect(pm.response.code).to.equal(403)',
     reject: 'pm.expect(pm.response.code).to.be.within(400, 499)',
+    'checkout-reject': 'pm.expect(pm.response.code).to.be.within(400, 499)',
     'auth-reject': 'pm.expect([401, 403]).to.include(pm.response.code)',
+    'role-reject': 'pm.expect(pm.response.code).to.equal(403)',
     'transition-reject': 'pm.expect(pm.response.code).to.be.within(400, 499)',
     'order-missing': 'pm.expect(pm.response.code).to.equal(404)',
   };
-  const rejected = Object.hasOwn(status, test.check) && test.check !== 'login';
+  const positiveChecks = new Set([
+    'login', 'login-no-secret', 'login-jwt',
+    'checkout', 'checkout-total', 'checkout-authenticated', 'checkout-added',
+    'checkout-schema', 'checkout-clear', 'checkout-owner', 'transition',
+  ]);
+  const rejected = !positiveChecks.has(test.check);
   tests.push('check("HTTP status", () => ' + (status[test.check] ?? 'pm.expect(pm.response.code).to.be.within(200, 299)') + ');');
   const contract = rejected
     ? errorSchema
@@ -136,9 +147,28 @@ function validateResponse(test) {
       type: 'object', required: ['message'], properties: { message: { type: 'string', minLength: 1 } },
     };
   tests.push('check("Response schema", () => pm.response.to.have.jsonSchema(' + JSON.stringify(contract) + '));');
-  if (test.check === 'login') {
+  if (['login', 'login-no-secret', 'login-jwt'].includes(test.check)) {
     tests.push('check("Account matches fixture", () => { const user = pm.response.json().user; pm.expect(user.email).to.equal(' +
       JSON.stringify(loginEmail(test)) + '); pm.expect(user.name).to.equal(' + JSON.stringify(displayName(test)) + '); });');
+  }
+  if (test.check === 'login-no-secret') {
+    tests.push(
+      'check("No sensitive user fields exposed", () => { const user = pm.response.json().user; pm.expect(user).to.not.have.property("password"); pm.expect(user).to.not.have.property("reset_token"); });',
+    );
+  }
+  if (test.check === 'login-jwt') {
+    tests.push(
+      'check("JWT 3-part format and claims", () => {',
+      '  const data = pm.response.json();',
+      '  const parts = data.token.split(".");',
+      '  pm.expect(parts).to.have.lengthOf(3);',
+      '  const b64 = parts[1].replace(/-/g, "+").replace(/_/g, "/");',
+      '  const padded = b64 + "=".repeat((4 - (b64.length % 4)) % 4);',
+      '  const payload = JSON.parse(atob(padded));',
+      '  pm.expect(payload.id).to.equal(data.user.id);',
+      '  pm.expect(payload.role).to.equal("user");',
+      '});',
+    );
   }
   if (test.generic) {
     tests.push('check("Generic credential error", () => pm.expect(pm.response.json().error).to.equal("Invalid email or password"));');

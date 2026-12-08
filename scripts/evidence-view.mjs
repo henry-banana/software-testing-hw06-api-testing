@@ -23,8 +23,13 @@ const layout = (title, body) => [
 await mkdir(output, { recursive: true });
 for (const [defect, title] of Object.entries({
   'HW06-A01': 'FR-02: Sai bộ đếm và thời hạn khóa',
+  'HW06-A02': 'FR-02 / SEC-01: Response login lộ mật khẩu plaintext và reset_token',
   'HW06-B01': 'FR-08: Checkout thành công vẫn còn giỏ hàng',
+  'HW06-B02': 'FR-08: Checkout chấp nhận total_amount giả mạo từ client',
+  'HW06-B03': 'FR-08: Checkout cho phép tạo đơn khi giỏ hàng rỗng',
+  'HW06-B04': 'FR-08: Checkout chấp nhận shipping_address chuỗi rỗng',
   'HW06-C01': 'FR-10: Đơn đã hủy chuyển sang đã giao',
+  'HW06-C02': 'FR-12 / SEC-03: User thường cập nhật được trạng thái đơn hàng admin',
 })) {
   const rows = run.rows.filter((row) => row.defect === defect);
   if (!rows.length || rows.every((row) => row.pass)) throw new Error('Missing observed failure: ' + defect);

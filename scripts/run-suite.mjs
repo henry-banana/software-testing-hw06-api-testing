@@ -136,7 +136,7 @@ try {
       });
       run.on('assertion', (error, args) => {
         const label = args?.assertion ?? '';
-        const id = label.match(/^(?:DATA )?([ABCD]\d{2})(?= )/)?.[1];
+        const id = label.match(/^(?:DATA )?([ABCD](?:-H)?\d{2})(?= )/)?.[1];
         if (!id) return;
         const checks = checksByCase.get(id) ?? [];
         checks.push({
@@ -161,7 +161,7 @@ try {
         requestLog.push(entry);
         const id = mode === 'data'
           ? 'D' + String((args.cursor?.iteration ?? 0) + 1).padStart(2, '0')
-          : entry.item.match(/^[ABC]\d{2}(?= )/)?.[0];
+          : entry.item.match(/^[ABC](?:-H)?\d{2}(?= )/)?.[0];
         if (id && primary(id, entry.method, url)) responseByCase.set(id, entry);
       });
     });

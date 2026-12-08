@@ -3,6 +3,8 @@ import { checkoutCases } from './b-checkout.mjs';
 import { orderCases } from './c-admin-order.mjs';
 
 export const cases = [...loginCases, ...checkoutCases, ...orderCases];
+export const aiCases = cases.filter((test) => test.source === 'AI');
+export const studentCases = cases.filter((test) => test.source === 'Student');
 export const activeCases = cases.filter((test) => !test.blocked);
 export const studentId = '23120262';
 export const sutSha = 'de0f48f5b40939692e7029943295d44788f617ea';
