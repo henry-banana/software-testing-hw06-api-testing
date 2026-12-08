@@ -117,7 +117,7 @@
                   "(async () => {",
                   "  const check = (name, fn) => pm.test(\"A01\" + \" \" + name, fn);",
                   "  check(\"Content-Type JSON\", () => pm.expect(pm.response.headers.get(\"Content-Type\")).to.match(/^application\\/json\\b/i));",
-                  "  check(\"HTTP status\", () => pm.expect(pm.response.code).to.equal(200));",
+                  "  check(\"HTTP status\", () => pm.expect(pm.response.code).to.equal(201));",
                   "  check(\"Response schema\", () => pm.response.to.have.jsonSchema({\"type\":\"object\",\"required\":[\"token\",\"user\"],\"properties\":{\"token\":{\"type\":\"string\",\"minLength\":1},\"user\":{\"type\":\"object\",\"required\":[\"id\",\"name\",\"email\"],\"properties\":{\"id\":{\"type\":\"integer\",\"minimum\":1},\"name\":{\"type\":\"string\"},\"email\":{\"type\":\"string\"}}}}}));",
                   "  check(\"Account matches fixture\", () => { const user = pm.response.json().user; pm.expect(user.email).to.equal(\"hw06-a01@example.test\"); pm.expect(user.name).to.equal(\"HW06 fixture A01\"); });",
                   "})().catch((error) => pm.test(\"Harness script completed\", () => { throw error; }));"
