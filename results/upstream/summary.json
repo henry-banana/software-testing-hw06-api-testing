@@ -4,18 +4,18 @@
   "baseUrl": "http://127.0.0.1:3000",
   "sutSha": "de0f48f5b40939692e7029943295d44788f617ea",
   "node": "v24.16.0",
-  "startedAt": "2026-11-30T05:57:50.835Z",
-  "finishedAt": "2026-11-30T05:58:04.032Z",
+  "startedAt": "2026-12-08T09:44:37.466Z",
+  "finishedAt": "2026-12-08T09:44:58.295Z",
   "counts": {
-    "expected": 104,
-    "executed": 104,
-    "passed": 99,
-    "failed": 5,
-    "blocked": 1,
-    "newmanFailures": 3,
+    "expected": 120,
+    "executed": 120,
+    "passed": 108,
+    "failed": 12,
+    "blocked": 0,
+    "newmanFailures": 14,
     "wrongHeader": 0,
     "networkErrors": 0,
-    "wireRequests": 247
+    "wireRequests": 280
   },
   "requests": [
     {
@@ -24,7 +24,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018271992,
+      "timestamp": 1796723083884,
       "transportError": false
     },
     {
@@ -33,7 +33,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018272128,
+      "timestamp": 1796723084042,
       "transportError": false
     },
     {
@@ -42,7 +42,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018272219,
+      "timestamp": 1796723084150,
       "transportError": false
     },
     {
@@ -51,7 +51,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018272296,
+      "timestamp": 1796723084259,
       "transportError": false
     },
     {
@@ -60,7 +60,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018272392,
+      "timestamp": 1796723084352,
       "transportError": false
     },
     {
@@ -69,7 +69,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018272487,
+      "timestamp": 1796723084445,
       "transportError": false
     },
     {
@@ -78,7 +78,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018272598,
+      "timestamp": 1796723084524,
       "transportError": false
     },
     {
@@ -87,7 +87,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018272678,
+      "timestamp": 1796723084605,
       "transportError": false
     },
     {
@@ -96,7 +96,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018272787,
+      "timestamp": 1796723084681,
       "transportError": false
     },
     {
@@ -105,7 +105,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018272897,
+      "timestamp": 1796723084775,
       "transportError": false
     },
     {
@@ -114,7 +114,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018272991,
+      "timestamp": 1796723084880,
       "transportError": false
     },
     {
@@ -123,7 +123,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018273100,
+      "timestamp": 1796723084973,
       "transportError": false
     },
     {
@@ -132,7 +132,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018273193,
+      "timestamp": 1796723085100,
       "transportError": false
     },
     {
@@ -141,7 +141,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018273289,
+      "timestamp": 1796723085177,
       "transportError": false
     },
     {
@@ -150,7 +150,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018273398,
+      "timestamp": 1796723085286,
       "transportError": false
     },
     {
@@ -159,7 +159,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018273477,
+      "timestamp": 1796723085368,
       "transportError": false
     },
     {
@@ -168,7 +168,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018273571,
+      "timestamp": 1796723085456,
       "transportError": false
     },
     {
@@ -177,7 +177,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018273681,
+      "timestamp": 1796723085547,
       "transportError": false
     },
     {
@@ -186,7 +186,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018273791,
+      "timestamp": 1796723085643,
       "transportError": false
     },
     {
@@ -195,7 +195,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018273900,
+      "timestamp": 1796723085737,
       "transportError": false
     },
     {
@@ -204,7 +204,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018273994,
+      "timestamp": 1796723085828,
       "transportError": false
     },
     {
@@ -213,7 +213,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018274086,
+      "timestamp": 1796723085923,
       "transportError": false
     },
     {
@@ -222,7 +222,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018274194,
+      "timestamp": 1796723086015,
       "transportError": false
     },
     {
@@ -231,7 +231,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018274273,
+      "timestamp": 1796723086093,
       "transportError": false
     },
     {
@@ -240,7 +240,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018274355,
+      "timestamp": 1796723086187,
       "transportError": false
     },
     {
@@ -249,7 +249,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018274463,
+      "timestamp": 1796723086280,
       "transportError": false
     },
     {
@@ -258,7 +258,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018274556,
+      "timestamp": 1796723086376,
       "transportError": false
     },
     {
@@ -267,7 +267,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018274661,
+      "timestamp": 1796723086470,
       "transportError": false
     },
     {
@@ -276,7 +276,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 403,
-      "timestamp": 1796018274754,
+      "timestamp": 1796723086577,
       "transportError": false
     },
     {
@@ -285,7 +285,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018274864,
+      "timestamp": 1796723086685,
       "transportError": false
     },
     {
@@ -294,7 +294,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018274972,
+      "timestamp": 1796723086768,
       "transportError": false
     },
     {
@@ -303,7 +303,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018275066,
+      "timestamp": 1796723086855,
       "transportError": false
     },
     {
@@ -312,7 +312,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018275160,
+      "timestamp": 1796723086964,
       "transportError": false
     },
     {
@@ -321,7 +321,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275237,
+      "timestamp": 1796723087061,
       "transportError": false
     },
     {
@@ -330,7 +330,52 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275334,
+      "timestamp": 1796723087151,
+      "transportError": false
+    },
+    {
+      "item": "A-H01 Response đăng nhập không lộ trường password và reset_token",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723087259,
+      "transportError": false
+    },
+    {
+      "item": "A-H02 Payload SQL Injection ở trường email",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796723087369,
+      "transportError": false
+    },
+    {
+      "item": "A-H03 Payload SQL Injection ở trường password với email hợp lệ",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796723087477,
+      "transportError": false
+    },
+    {
+      "item": "A-H04 Sai mật khẩu khi tài khoản đang khóa không tăng thêm bộ đếm",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 403,
+      "timestamp": 1796723087585,
+      "transportError": false
+    },
+    {
+      "item": "A-H05 JWT trả về đúng cấu trúc 3 phần và khớp claims id, role",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723087677,
       "transportError": false
     },
     {
@@ -339,7 +384,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275427,
+      "timestamp": 1796723087756,
       "transportError": false
     },
     {
@@ -348,7 +393,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275449,
+      "timestamp": 1796723087772,
       "transportError": false
     },
     {
@@ -357,7 +402,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275497,
+      "timestamp": 1796723087810,
       "transportError": false
     },
     {
@@ -366,7 +411,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275520,
+      "timestamp": 1796723087833,
       "transportError": false
     },
     {
@@ -375,7 +420,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275583,
+      "timestamp": 1796723087897,
       "transportError": false
     },
     {
@@ -384,7 +429,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275597,
+      "timestamp": 1796723087912,
       "transportError": false
     },
     {
@@ -393,7 +438,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275619,
+      "timestamp": 1796723087947,
       "transportError": false
     },
     {
@@ -402,7 +447,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275644,
+      "timestamp": 1796723087991,
       "transportError": false
     },
     {
@@ -411,7 +456,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275702,
+      "timestamp": 1796723088051,
       "transportError": false
     },
     {
@@ -420,7 +465,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275721,
+      "timestamp": 1796723088067,
       "transportError": false
     },
     {
@@ -429,7 +474,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275759,
+      "timestamp": 1796723088106,
       "transportError": false
     },
     {
@@ -438,7 +483,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275798,
+      "timestamp": 1796723088128,
       "transportError": false
     },
     {
@@ -447,7 +492,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275856,
+      "timestamp": 1796723088190,
       "transportError": false
     },
     {
@@ -456,7 +501,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275878,
+      "timestamp": 1796723088213,
       "transportError": false
     },
     {
@@ -465,7 +510,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275915,
+      "timestamp": 1796723088246,
       "transportError": false
     },
     {
@@ -474,7 +519,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018275940,
+      "timestamp": 1796723088273,
       "transportError": false
     },
     {
@@ -483,7 +528,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276002,
+      "timestamp": 1796723088332,
       "transportError": false
     },
     {
@@ -492,7 +537,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276018,
+      "timestamp": 1796723088346,
       "transportError": false
     },
     {
@@ -501,7 +546,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276057,
+      "timestamp": 1796723088385,
       "transportError": false
     },
     {
@@ -510,7 +555,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276077,
+      "timestamp": 1796723088406,
       "transportError": false
     },
     {
@@ -519,7 +564,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276142,
+      "timestamp": 1796723088471,
       "transportError": false
     },
     {
@@ -528,7 +573,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276156,
+      "timestamp": 1796723088486,
       "transportError": false
     },
     {
@@ -537,7 +582,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276193,
+      "timestamp": 1796723088511,
       "transportError": false
     },
     {
@@ -546,7 +591,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276219,
+      "timestamp": 1796723088537,
       "transportError": false
     },
     {
@@ -555,7 +600,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276281,
+      "timestamp": 1796723088612,
       "transportError": false
     },
     {
@@ -564,7 +609,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276289,
+      "timestamp": 1796723088627,
       "transportError": false
     },
     {
@@ -573,7 +618,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276318,
+      "timestamp": 1796723088650,
       "transportError": false
     },
     {
@@ -582,7 +627,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276339,
+      "timestamp": 1796723088671,
       "transportError": false
     },
     {
@@ -591,7 +636,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276393,
+      "timestamp": 1796723088732,
       "transportError": false
     },
     {
@@ -600,7 +645,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276402,
+      "timestamp": 1796723088751,
       "transportError": false
     },
     {
@@ -609,7 +654,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276443,
+      "timestamp": 1796723088788,
       "transportError": false
     },
     {
@@ -618,7 +663,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276461,
+      "timestamp": 1796723088831,
       "transportError": false
     },
     {
@@ -627,7 +672,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276525,
+      "timestamp": 1796723088877,
       "transportError": false
     },
     {
@@ -636,7 +681,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276545,
+      "timestamp": 1796723088892,
       "transportError": false
     },
     {
@@ -645,7 +690,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276583,
+      "timestamp": 1796723088929,
       "transportError": false
     },
     {
@@ -654,7 +699,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276602,
+      "timestamp": 1796723088948,
       "transportError": false
     },
     {
@@ -663,7 +708,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276670,
+      "timestamp": 1796723088993,
       "transportError": false
     },
     {
@@ -672,7 +717,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276685,
+      "timestamp": 1796723089015,
       "transportError": false
     },
     {
@@ -681,7 +726,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276724,
+      "timestamp": 1796723089052,
       "transportError": false
     },
     {
@@ -690,7 +735,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276750,
+      "timestamp": 1796723089078,
       "transportError": false
     },
     {
@@ -699,7 +744,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276804,
+      "timestamp": 1796723089139,
       "transportError": false
     },
     {
@@ -708,7 +753,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276811,
+      "timestamp": 1796723089154,
       "transportError": false
     },
     {
@@ -717,7 +762,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276834,
+      "timestamp": 1796723089197,
       "transportError": false
     },
     {
@@ -726,7 +771,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276852,
+      "timestamp": 1796723089217,
       "transportError": false
     },
     {
@@ -735,7 +780,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276919,
+      "timestamp": 1796723089266,
       "transportError": false
     },
     {
@@ -744,7 +789,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276935,
+      "timestamp": 1796723089278,
       "transportError": false
     },
     {
@@ -753,7 +798,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276970,
+      "timestamp": 1796723089316,
       "transportError": false
     },
     {
@@ -762,7 +807,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018276993,
+      "timestamp": 1796723089343,
       "transportError": false
     },
     {
@@ -771,7 +816,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277060,
+      "timestamp": 1796723089406,
       "transportError": false
     },
     {
@@ -780,7 +825,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277074,
+      "timestamp": 1796723089420,
       "transportError": false
     },
     {
@@ -789,7 +834,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277115,
+      "timestamp": 1796723089461,
       "transportError": false
     },
     {
@@ -798,7 +843,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277154,
+      "timestamp": 1796723089481,
       "transportError": false
     },
     {
@@ -807,7 +852,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277215,
+      "timestamp": 1796723089532,
       "transportError": false
     },
     {
@@ -816,7 +861,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277230,
+      "timestamp": 1796723089546,
       "transportError": false
     },
     {
@@ -825,7 +870,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277269,
+      "timestamp": 1796723089585,
       "transportError": false
     },
     {
@@ -834,7 +879,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277294,
+      "timestamp": 1796723089629,
       "transportError": false
     },
     {
@@ -843,7 +888,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277348,
+      "timestamp": 1796723089704,
       "transportError": false
     },
     {
@@ -852,7 +897,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277369,
+      "timestamp": 1796723089718,
       "transportError": false
     },
     {
@@ -861,7 +906,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277408,
+      "timestamp": 1796723089758,
       "transportError": false
     },
     {
@@ -870,7 +915,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277434,
+      "timestamp": 1796723089781,
       "transportError": false
     },
     {
@@ -879,7 +924,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277498,
+      "timestamp": 1796723089828,
       "transportError": false
     },
     {
@@ -888,7 +933,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277511,
+      "timestamp": 1796723089843,
       "transportError": false
     },
     {
@@ -897,7 +942,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277550,
+      "timestamp": 1796723089884,
       "transportError": false
     },
     {
@@ -906,7 +951,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277573,
+      "timestamp": 1796723089904,
       "transportError": false
     },
     {
@@ -915,7 +960,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277625,
+      "timestamp": 1796723089967,
       "transportError": false
     },
     {
@@ -924,7 +969,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277635,
+      "timestamp": 1796723089980,
       "transportError": false
     },
     {
@@ -933,7 +978,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277674,
+      "timestamp": 1796723090004,
       "transportError": false
     },
     {
@@ -942,7 +987,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277697,
+      "timestamp": 1796723090028,
       "transportError": false
     },
     {
@@ -951,7 +996,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277759,
+      "timestamp": 1796723090089,
       "transportError": false
     },
     {
@@ -960,7 +1005,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277775,
+      "timestamp": 1796723090105,
       "transportError": false
     },
     {
@@ -969,7 +1014,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277815,
+      "timestamp": 1796723090144,
       "transportError": false
     },
     {
@@ -978,7 +1023,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277832,
+      "timestamp": 1796723090170,
       "transportError": false
     },
     {
@@ -987,7 +1032,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277901,
+      "timestamp": 1796723090230,
       "transportError": false
     },
     {
@@ -996,7 +1041,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277917,
+      "timestamp": 1796723090245,
       "transportError": false
     },
     {
@@ -1005,7 +1050,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277954,
+      "timestamp": 1796723090285,
       "transportError": false
     },
     {
@@ -1014,7 +1059,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018277978,
+      "timestamp": 1796723090323,
       "transportError": false
     },
     {
@@ -1023,7 +1068,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278042,
+      "timestamp": 1796723090387,
       "transportError": false
     },
     {
@@ -1032,7 +1077,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278057,
+      "timestamp": 1796723090402,
       "transportError": false
     },
     {
@@ -1041,7 +1086,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278072,
+      "timestamp": 1796723090417,
       "transportError": false
     },
     {
@@ -1050,7 +1095,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278111,
+      "timestamp": 1796723090455,
       "transportError": false
     },
     {
@@ -1059,7 +1104,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278135,
+      "timestamp": 1796723090478,
       "transportError": false
     },
     {
@@ -1068,7 +1113,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278188,
+      "timestamp": 1796723090542,
       "transportError": false
     },
     {
@@ -1077,7 +1122,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278196,
+      "timestamp": 1796723090557,
       "transportError": false
     },
     {
@@ -1086,7 +1131,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278211,
+      "timestamp": 1796723090572,
       "transportError": false
     },
     {
@@ -1095,7 +1140,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278250,
+      "timestamp": 1796723090611,
       "transportError": false
     },
     {
@@ -1104,7 +1149,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278274,
+      "timestamp": 1796723090636,
       "transportError": false
     },
     {
@@ -1113,7 +1158,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278336,
+      "timestamp": 1796723090698,
       "transportError": false
     },
     {
@@ -1122,7 +1167,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278352,
+      "timestamp": 1796723090706,
       "transportError": false
     },
     {
@@ -1131,7 +1176,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278366,
+      "timestamp": 1796723090730,
       "transportError": false
     },
     {
@@ -1140,7 +1185,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278376,
+      "timestamp": 1796723090745,
       "transportError": false
     },
     {
@@ -1149,7 +1194,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278420,
+      "timestamp": 1796723090786,
       "transportError": false
     },
     {
@@ -1158,7 +1203,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278440,
+      "timestamp": 1796723090808,
       "transportError": false
     },
     {
@@ -1167,7 +1212,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278500,
+      "timestamp": 1796723090869,
       "transportError": false
     },
     {
@@ -1176,7 +1221,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278521,
+      "timestamp": 1796723090879,
       "transportError": false
     },
     {
@@ -1185,7 +1230,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278537,
+      "timestamp": 1796723090888,
       "transportError": false
     },
     {
@@ -1194,7 +1239,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278553,
+      "timestamp": 1796723090902,
       "transportError": false
     },
     {
@@ -1203,7 +1248,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278592,
+      "timestamp": 1796723090941,
       "transportError": false
     },
     {
@@ -1212,7 +1257,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278618,
+      "timestamp": 1796723090965,
       "transportError": false
     },
     {
@@ -1221,7 +1266,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278680,
+      "timestamp": 1796723091027,
       "transportError": false
     },
     {
@@ -1230,7 +1275,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278694,
+      "timestamp": 1796723091041,
       "transportError": false
     },
     {
@@ -1239,7 +1284,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278710,
+      "timestamp": 1796723091058,
       "transportError": false
     },
     {
@@ -1248,7 +1293,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278748,
+      "timestamp": 1796723091096,
       "transportError": false
     },
     {
@@ -1257,7 +1302,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278773,
+      "timestamp": 1796723091120,
       "transportError": false
     },
     {
@@ -1266,7 +1311,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278821,
+      "timestamp": 1796723091181,
       "transportError": false
     },
     {
@@ -1275,7 +1320,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278836,
+      "timestamp": 1796723091196,
       "transportError": false
     },
     {
@@ -1284,7 +1329,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278851,
+      "timestamp": 1796723091212,
       "transportError": false
     },
     {
@@ -1293,7 +1338,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278867,
+      "timestamp": 1796723091228,
       "transportError": false
     },
     {
@@ -1302,7 +1347,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278903,
+      "timestamp": 1796723091278,
       "transportError": false
     },
     {
@@ -1311,7 +1356,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278931,
+      "timestamp": 1796723091323,
       "transportError": false
     },
     {
@@ -1320,7 +1365,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018278990,
+      "timestamp": 1796723091412,
       "transportError": false
     },
     {
@@ -1329,7 +1374,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279006,
+      "timestamp": 1796723091431,
       "transportError": false
     },
     {
@@ -1338,7 +1383,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279021,
+      "timestamp": 1796723091446,
       "transportError": false
     },
     {
@@ -1347,7 +1392,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279060,
+      "timestamp": 1796723091501,
       "transportError": false
     },
     {
@@ -1356,7 +1401,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279081,
+      "timestamp": 1796723091524,
       "transportError": false
     },
     {
@@ -1365,7 +1410,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279144,
+      "timestamp": 1796723091582,
       "transportError": false
     },
     {
@@ -1374,7 +1419,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279163,
+      "timestamp": 1796723091602,
       "transportError": false
     },
     {
@@ -1383,7 +1428,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279202,
+      "timestamp": 1796723091649,
       "transportError": false
     },
     {
@@ -1392,7 +1437,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279243,
+      "timestamp": 1796723091684,
       "transportError": false
     },
     {
@@ -1401,7 +1446,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018279321,
+      "timestamp": 1796723091742,
       "transportError": false
     },
     {
@@ -1410,7 +1455,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018279412,
+      "timestamp": 1796723091852,
       "transportError": false
     },
     {
@@ -1419,7 +1464,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 403,
-      "timestamp": 1796018279521,
+      "timestamp": 1796723091945,
       "transportError": false
     },
     {
@@ -1428,7 +1473,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279593,
+      "timestamp": 1796723092023,
       "transportError": false
     },
     {
@@ -1437,7 +1482,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279601,
+      "timestamp": 1796723092037,
       "transportError": false
     },
     {
@@ -1446,7 +1491,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279639,
+      "timestamp": 1796723092073,
       "transportError": false
     },
     {
@@ -1455,7 +1500,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279662,
+      "timestamp": 1796723092093,
       "transportError": false
     },
     {
@@ -1464,7 +1509,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279725,
+      "timestamp": 1796723092160,
       "transportError": false
     },
     {
@@ -1473,7 +1518,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279740,
+      "timestamp": 1796723092177,
       "transportError": false
     },
     {
@@ -1482,7 +1527,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279777,
+      "timestamp": 1796723092226,
       "transportError": false
     },
     {
@@ -1491,7 +1536,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279804,
+      "timestamp": 1796723092256,
       "transportError": false
     },
     {
@@ -1500,7 +1545,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279842,
+      "timestamp": 1796723092318,
       "transportError": false
     },
     {
@@ -1509,7 +1554,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279868,
+      "timestamp": 1796723092333,
       "transportError": false
     },
     {
@@ -1518,7 +1563,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279881,
+      "timestamp": 1796723092351,
       "transportError": false
     },
     {
@@ -1527,7 +1572,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279921,
+      "timestamp": 1796723092404,
       "transportError": false
     },
     {
@@ -1536,7 +1581,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018279944,
+      "timestamp": 1796723092423,
       "transportError": false
     },
     {
@@ -1545,7 +1590,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280008,
+      "timestamp": 1796723092486,
       "transportError": false
     },
     {
@@ -1554,7 +1599,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280022,
+      "timestamp": 1796723092506,
       "transportError": false
     },
     {
@@ -1563,7 +1608,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280037,
+      "timestamp": 1796723092520,
       "transportError": false
     },
     {
@@ -1572,7 +1617,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280075,
+      "timestamp": 1796723092576,
       "transportError": false
     },
     {
@@ -1581,7 +1626,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280097,
+      "timestamp": 1796723092595,
       "transportError": false
     },
     {
@@ -1590,7 +1635,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280113,
+      "timestamp": 1796723092614,
       "transportError": false
     },
     {
@@ -1599,7 +1644,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280193,
+      "timestamp": 1796723092676,
       "transportError": false
     },
     {
@@ -1608,7 +1653,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280207,
+      "timestamp": 1796723092690,
       "transportError": false
     },
     {
@@ -1617,7 +1662,7 @@
       "url": "http://127.0.0.1:3000/api/cart",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280222,
+      "timestamp": 1796723092706,
       "transportError": false
     },
     {
@@ -1626,7 +1671,7 @@
       "url": "http://127.0.0.1:3000/api/checkout",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280260,
+      "timestamp": 1796723092758,
       "transportError": false
     },
     {
@@ -1635,7 +1680,7 @@
       "url": "http://127.0.0.1:3000/api/orders/my-orders",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280281,
+      "timestamp": 1796723092785,
       "transportError": false
     },
     {
@@ -1644,7 +1689,160 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280341,
+      "timestamp": 1796723092845,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723092859,
+      "transportError": false
+    },
+    {
+      "item": "B-H01 Giả mạo total_amount = 1 nhỏ hơn giá trị giỏ hàng",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723092911,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723092937,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093000,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093010,
+      "transportError": false
+    },
+    {
+      "item": "B-H02 Giả mạo total_amount là số âm (-50000)",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093064,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093093,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093150,
+      "transportError": false
+    },
+    {
+      "item": "B-H03 Checkout khi giỏ hàng rỗng",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093196,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093267,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093281,
+      "transportError": false
+    },
+    {
+      "item": "B-H04 Checkout với shipping_address chuỗi rỗng",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093337,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093407,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/cart",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093414,
+      "transportError": false
+    },
+    {
+      "item": "B-H05 Payload SQL Injection trong shipping_address",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/checkout",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093446,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "GET",
+      "url": "http://127.0.0.1:3000/api/orders/my-orders",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093462,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723093531,
       "transportError": false
     },
     {
@@ -1653,7 +1851,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/1/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018280382,
+      "timestamp": 1796723093563,
       "transportError": false
     },
     {
@@ -1662,7 +1860,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280469,
+      "timestamp": 1796723093641,
       "transportError": false
     },
     {
@@ -1671,7 +1869,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/2/status",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280512,
+      "timestamp": 1796723093691,
       "transportError": false
     },
     {
@@ -1680,7 +1878,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280598,
+      "timestamp": 1796723093758,
       "transportError": false
     },
     {
@@ -1689,7 +1887,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/3/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018280629,
+      "timestamp": 1796723093795,
       "transportError": false
     },
     {
@@ -1698,7 +1896,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280707,
+      "timestamp": 1796723093869,
       "transportError": false
     },
     {
@@ -1707,7 +1905,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/4/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018280739,
+      "timestamp": 1796723093903,
       "transportError": false
     },
     {
@@ -1716,7 +1914,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280819,
+      "timestamp": 1796723093977,
       "transportError": false
     },
     {
@@ -1725,7 +1923,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/5/status",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280858,
+      "timestamp": 1796723094038,
       "transportError": false
     },
     {
@@ -1734,7 +1932,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018280916,
+      "timestamp": 1796723094105,
       "transportError": false
     },
     {
@@ -1743,7 +1941,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/6/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018280943,
+      "timestamp": 1796723094135,
       "transportError": false
     },
     {
@@ -1752,7 +1950,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281020,
+      "timestamp": 1796723094206,
       "transportError": false
     },
     {
@@ -1761,7 +1959,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/7/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018281051,
+      "timestamp": 1796723094245,
       "transportError": false
     },
     {
@@ -1770,7 +1968,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281130,
+      "timestamp": 1796723094318,
       "transportError": false
     },
     {
@@ -1779,7 +1977,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/8/status",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281165,
+      "timestamp": 1796723094375,
       "transportError": false
     },
     {
@@ -1788,7 +1986,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281237,
+      "timestamp": 1796723094449,
       "transportError": false
     },
     {
@@ -1797,7 +1995,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/9/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018281267,
+      "timestamp": 1796723094480,
       "transportError": false
     },
     {
@@ -1806,7 +2004,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281345,
+      "timestamp": 1796723094605,
       "transportError": false
     },
     {
@@ -1815,7 +2013,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/10/status",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281381,
+      "timestamp": 1796723094660,
       "transportError": false
     },
     {
@@ -1824,7 +2022,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281456,
+      "timestamp": 1796723094729,
       "transportError": false
     },
     {
@@ -1833,7 +2031,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/11/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018281489,
+      "timestamp": 1796723094763,
       "transportError": false
     },
     {
@@ -1842,7 +2040,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281565,
+      "timestamp": 1796723094838,
       "transportError": false
     },
     {
@@ -1851,7 +2049,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/12/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018281596,
+      "timestamp": 1796723094873,
       "transportError": false
     },
     {
@@ -1860,7 +2058,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281658,
+      "timestamp": 1796723094944,
       "transportError": false
     },
     {
@@ -1869,7 +2067,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/13/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018281690,
+      "timestamp": 1796723094966,
       "transportError": false
     },
     {
@@ -1878,7 +2076,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281765,
+      "timestamp": 1796723095060,
       "transportError": false
     },
     {
@@ -1887,7 +2085,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/14/status",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281801,
+      "timestamp": 1796723095104,
       "transportError": false
     },
     {
@@ -1896,16 +2094,34 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281873,
+      "timestamp": 1796723095183,
+      "transportError": false
+    },
+    {
+      "item": "C15 shipping → canceled",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/15/status",
+      "studentId": "23120262",
+      "status": 400,
+      "timestamp": 1796723095216,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723095294,
       "transportError": false
     },
     {
       "item": "C16 delivered → pending",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/15/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/16/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018281907,
+      "timestamp": 1796723095329,
       "transportError": false
     },
     {
@@ -1914,16 +2130,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018281968,
+      "timestamp": 1796723095406,
       "transportError": false
     },
     {
       "item": "C17 delivered → confirmed",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/16/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/17/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018282000,
+      "timestamp": 1796723095436,
       "transportError": false
     },
     {
@@ -1932,16 +2148,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018282070,
+      "timestamp": 1796723095513,
       "transportError": false
     },
     {
       "item": "C18 delivered → shipping",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/17/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/18/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018282111,
+      "timestamp": 1796723095544,
       "transportError": false
     },
     {
@@ -1950,16 +2166,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018282179,
+      "timestamp": 1796723095617,
       "transportError": false
     },
     {
       "item": "C19 delivered → delivered",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/18/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/19/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018282218,
+      "timestamp": 1796723095656,
       "transportError": false
     },
     {
@@ -1968,16 +2184,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018282298,
+      "timestamp": 1796723095734,
       "transportError": false
     },
     {
       "item": "C20 delivered → canceled",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/19/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/20/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018282327,
+      "timestamp": 1796723095765,
       "transportError": false
     },
     {
@@ -1986,16 +2202,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018282400,
+      "timestamp": 1796723095836,
       "transportError": false
     },
     {
       "item": "C21 canceled → pending",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/20/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/21/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018282439,
+      "timestamp": 1796723095873,
       "transportError": false
     },
     {
@@ -2004,16 +2220,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018282516,
+      "timestamp": 1796723095941,
       "transportError": false
     },
     {
       "item": "C22 canceled → confirmed",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/21/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/22/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018282547,
+      "timestamp": 1796723095968,
       "transportError": false
     },
     {
@@ -2022,16 +2238,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018282619,
+      "timestamp": 1796723096021,
       "transportError": false
     },
     {
       "item": "C23 canceled → shipping",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/22/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/23/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018282656,
+      "timestamp": 1796723096063,
       "transportError": false
     },
     {
@@ -2040,16 +2256,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018282733,
+      "timestamp": 1796723096137,
       "transportError": false
     },
     {
       "item": "C24 canceled → delivered",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/23/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/24/status",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018282770,
+      "timestamp": 1796723096177,
       "transportError": false
     },
     {
@@ -2058,16 +2274,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018282844,
+      "timestamp": 1796723096244,
       "transportError": false
     },
     {
       "item": "C25 canceled → canceled",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/24/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/25/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018282875,
+      "timestamp": 1796723096259,
       "transportError": false
     },
     {
@@ -2076,16 +2292,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018282928,
+      "timestamp": 1796723096330,
       "transportError": false
     },
     {
       "item": "C26 Status không thuộc enum",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/25/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/26/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018282951,
+      "timestamp": 1796723096368,
       "transportError": false
     },
     {
@@ -2094,16 +2310,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018283030,
+      "timestamp": 1796723096431,
       "transportError": false
     },
     {
       "item": "C27 Status sai kiểu chữ",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/26/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/27/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018283046,
+      "timestamp": 1796723096472,
       "transportError": false
     },
     {
@@ -2112,16 +2328,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018283124,
+      "timestamp": 1796723096541,
       "transportError": false
     },
     {
       "item": "C28 Status chuỗi rỗng",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/27/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/28/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018283154,
+      "timestamp": 1796723096565,
       "transportError": false
     },
     {
@@ -2130,16 +2346,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018283236,
+      "timestamp": 1796723096638,
       "transportError": false
     },
     {
       "item": "C29 Status null",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/28/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/29/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018283266,
+      "timestamp": 1796723096672,
       "transportError": false
     },
     {
@@ -2148,16 +2364,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018283333,
+      "timestamp": 1796723096746,
       "transportError": false
     },
     {
       "item": "C30 Status kiểu số",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/29/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/30/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018283358,
+      "timestamp": 1796723096783,
       "transportError": false
     },
     {
@@ -2166,16 +2382,16 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018283419,
+      "timestamp": 1796723096855,
       "transportError": false
     },
     {
       "item": "C31 Status vắng mặt",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/30/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/31/status",
       "studentId": "23120262",
       "status": 400,
-      "timestamp": 1796018283452,
+      "timestamp": 1796723096894,
       "transportError": false
     },
     {
@@ -2184,7 +2400,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018283530,
+      "timestamp": 1796723096972,
       "transportError": false
     },
     {
@@ -2193,7 +2409,7 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/999999/status",
       "studentId": "23120262",
       "status": 404,
-      "timestamp": 1796018283546,
+      "timestamp": 1796723097004,
       "transportError": false
     },
     {
@@ -2202,7 +2418,7 @@
       "url": "http://127.0.0.1:3000/api/login",
       "studentId": "23120262",
       "status": 200,
-      "timestamp": 1796018283622,
+      "timestamp": 1796723097080,
       "transportError": false
     },
     {
@@ -2211,25 +2427,106 @@
       "url": "http://127.0.0.1:3000/api/admin/orders/unknown-order/status",
       "studentId": "23120262",
       "status": 404,
-      "timestamp": 1796018283653,
+      "timestamp": 1796723097112,
       "transportError": false
     },
     {
       "item": "C34 Request admin thiếu Authorization",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/33/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/34/status",
       "studentId": "23120262",
       "status": 401,
-      "timestamp": 1796018283746,
+      "timestamp": 1796723097205,
       "transportError": false
     },
     {
       "item": "C35 Request admin có bearer không hợp lệ",
       "method": "PUT",
-      "url": "http://127.0.0.1:3000/api/admin/orders/34/status",
+      "url": "http://127.0.0.1:3000/api/admin/orders/35/status",
       "studentId": "23120262",
       "status": 403,
-      "timestamp": 1796018283840,
+      "timestamp": 1796723097296,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723097370,
+      "transportError": false
+    },
+    {
+      "item": "C-H01 Tài khoản user thường gọi API admin xác nhận đơn hàng",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/36/status",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723097406,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723097481,
+      "transportError": false
+    },
+    {
+      "item": "C-H02 Tài khoản user khác gọi API admin hủy đơn không thuộc sở hữu",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/37/status",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723097498,
+      "transportError": false
+    },
+    {
+      "item": "C-H03 Request admin gửi header Bearer rỗng",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/38/status",
+      "studentId": "23120262",
+      "status": 401,
+      "timestamp": 1796723097587,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723097677,
+      "transportError": false
+    },
+    {
+      "item": "C-H04 Order ID bằng 0 trên đường dẫn",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/0/status",
+      "studentId": "23120262",
+      "status": 404,
+      "timestamp": 1796723097715,
+      "transportError": false
+    },
+    {
+      "item": "",
+      "method": "POST",
+      "url": "http://127.0.0.1:3000/api/login",
+      "studentId": "23120262",
+      "status": 200,
+      "timestamp": 1796723097792,
+      "transportError": false
+    },
+    {
+      "item": "C-H05 Payload SQL Injection trong tham số đường dẫn order ID",
+      "method": "PUT",
+      "url": "http://127.0.0.1:3000/api/admin/orders/1'%20OR%20'1'%3D'1/status",
+      "studentId": "23120262",
+      "status": 404,
+      "timestamp": 1796723097824,
       "transportError": false
     }
   ],
@@ -2421,17 +2718,22 @@
     },
     {
       "method": "POST",
-      "path": "/api/cart",
+      "path": "/api/login",
       "studentId": "23120262"
     },
     {
       "method": "POST",
-      "path": "/api/checkout",
+      "path": "/api/login",
       "studentId": "23120262"
     },
     {
-      "method": "GET",
-      "path": "/api/orders/my-orders",
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
       "studentId": "23120262"
     },
     {
@@ -2806,11 +3108,6 @@
     },
     {
       "method": "POST",
-      "path": "/api/cart",
-      "studentId": "23120262"
-    },
-    {
-      "method": "POST",
       "path": "/api/checkout",
       "studentId": "23120262"
     },
@@ -2822,66 +3119,6 @@
     {
       "method": "POST",
       "path": "/api/login",
-      "studentId": "23120262"
-    },
-    {
-      "method": "POST",
-      "path": "/api/cart",
-      "studentId": "23120262"
-    },
-    {
-      "method": "POST",
-      "path": "/api/cart",
-      "studentId": "23120262"
-    },
-    {
-      "method": "POST",
-      "path": "/api/checkout",
-      "studentId": "23120262"
-    },
-    {
-      "method": "GET",
-      "path": "/api/orders/my-orders",
-      "studentId": "23120262"
-    },
-    {
-      "method": "POST",
-      "path": "/api/login",
-      "studentId": "23120262"
-    },
-    {
-      "method": "POST",
-      "path": "/api/cart",
-      "studentId": "23120262"
-    },
-    {
-      "method": "POST",
-      "path": "/api/cart",
-      "studentId": "23120262"
-    },
-    {
-      "method": "POST",
-      "path": "/api/cart",
-      "studentId": "23120262"
-    },
-    {
-      "method": "POST",
-      "path": "/api/checkout",
-      "studentId": "23120262"
-    },
-    {
-      "method": "GET",
-      "path": "/api/orders/my-orders",
-      "studentId": "23120262"
-    },
-    {
-      "method": "POST",
-      "path": "/api/login",
-      "studentId": "23120262"
-    },
-    {
-      "method": "POST",
-      "path": "/api/cart",
       "studentId": "23120262"
     },
     {
@@ -2976,6 +3213,91 @@
     },
     {
       "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
       "path": "/api/checkout",
       "studentId": "23120262"
     },
@@ -3122,6 +3444,91 @@
     {
       "method": "POST",
       "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/my-orders",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/cart",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
       "studentId": "23120262"
     },
     {
@@ -3446,6 +3853,16 @@
     },
     {
       "method": "PUT",
+      "path": "/api/admin/orders/31/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
       "path": "/api/admin/orders/999999/status",
       "studentId": "23120262"
     },
@@ -3461,12 +3878,57 @@
     },
     {
       "method": "PUT",
-      "path": "/api/admin/orders/33/status",
+      "path": "/api/admin/orders/34/status",
       "studentId": "23120262"
     },
     {
       "method": "PUT",
-      "path": "/api/admin/orders/34/status",
+      "path": "/api/admin/orders/35/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/36/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/37/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/38/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/0/status",
+      "studentId": "23120262"
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "studentId": "23120262"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/1'%20OR%20'1'%3D'1/status",
       "studentId": "23120262"
     }
   ],
@@ -4426,7 +4888,7 @@
         {
           "label": "Thời điểm khóa",
           "expected": null,
-          "actual": "2026-11-30T06:00:55.065Z",
+          "actual": "2026-12-08T09:47:46.854Z",
           "pass": false
         }
       ],
@@ -4542,6 +5004,168 @@
         },
         {
           "label": "A35 Account matches fixture",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A-H01",
+      "pool": "A",
+      "title": "A-H01 Response đăng nhập không lộ trường password và reset_token",
+      "http": 200,
+      "expected": "HTTP 200, user JSON không chứa trường password hoặc reset_token",
+      "defect": "HW06-A02",
+      "checks": [
+        {
+          "label": "A-H01 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H01 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H01 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H01 Account matches fixture",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H01 No sensitive user fields exposed",
+          "pass": false,
+          "actual": "expected { id: 39, …(9) } to not have property 'password'"
+        }
+      ],
+      "stateChecks": [],
+      "pass": false
+    },
+    {
+      "id": "A-H02",
+      "pool": "A",
+      "title": "A-H02 Payload SQL Injection ở trường email",
+      "http": 401,
+      "expected": "HTTP 4xx, trả error JSON, không cấp JWT",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A-H02 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H02 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H02 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A-H03",
+      "pool": "A",
+      "title": "A-H03 Payload SQL Injection ở trường password với email hợp lệ",
+      "http": 401,
+      "expected": "HTTP 4xx, trả error JSON, không bypass xác thực",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A-H03 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H03 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H03 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
+      "id": "A-H04",
+      "pool": "A",
+      "title": "A-H04 Sai mật khẩu khi tài khoản đang khóa không tăng thêm bộ đếm",
+      "http": 403,
+      "expected": "HTTP 403, bộ đếm login_attempts trong SQLite giữ nguyên 3",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A-H04 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H04 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H04 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Bộ đếm đăng nhập sau request",
+          "expected": 3,
+          "actual": 3,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "A-H05",
+      "pool": "A",
+      "title": "A-H05 JWT trả về đúng cấu trúc 3 phần và khớp claims id, role",
+      "http": 200,
+      "expected": "HTTP 200, JWT có 3 phần Base64URL, payload khớp user.id và role='user'",
+      "defect": null,
+      "checks": [
+        {
+          "label": "A-H05 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H05 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H05 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H05 Account matches fixture",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "A-H05 JWT 3-part format and claims",
           "pass": true,
           "actual": null
         }
@@ -5686,6 +6310,170 @@
       "pass": true
     },
     {
+      "id": "B-H01",
+      "pool": "B",
+      "title": "B-H01 Giả mạo total_amount = 1 nhỏ hơn giá trị giỏ hàng",
+      "http": 200,
+      "expected": "Backend tự tính tổng từ giỏ hàng; đơn lưu giữ đúng tổng catalog thay vì 1",
+      "defect": "HW06-B02",
+      "checks": [
+        {
+          "label": "B-H01 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B-H01 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B-H01 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B-H01 Order persists for member, pending",
+          "pass": false,
+          "actual": "expected 1 to equal 30000000"
+        }
+      ],
+      "stateChecks": [],
+      "pass": false
+    },
+    {
+      "id": "B-H02",
+      "pool": "B",
+      "title": "B-H02 Giả mạo total_amount là số âm (-50000)",
+      "http": 200,
+      "expected": "Backend không chấp nhận tổng âm từ client; đơn lưu phải khớp tổng giá trị giỏ",
+      "defect": "HW06-B02",
+      "checks": [
+        {
+          "label": "B-H02 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B-H02 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B-H02 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B-H02 Order persists for member, pending",
+          "pass": false,
+          "actual": "expected -50000 to equal 28000000"
+        }
+      ],
+      "stateChecks": [],
+      "pass": false
+    },
+    {
+      "id": "B-H03",
+      "pool": "B",
+      "title": "B-H03 Checkout khi giỏ hàng rỗng",
+      "http": 200,
+      "expected": "HTTP 400 error JSON và không tạo đơn mới trong SQLite",
+      "defect": "HW06-B03",
+      "checks": [
+        {
+          "label": "B-H03 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B-H03 HTTP status",
+          "pass": false,
+          "actual": "expected 200 to be within 400..499"
+        },
+        {
+          "label": "B-H03 Response schema",
+          "pass": false,
+          "actual": "expected data to satisfy schema but found following errors: \ndata should have required property 'error'"
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Đơn mới trên tài khoản fixture",
+          "expected": 0,
+          "actual": 1,
+          "pass": false
+        }
+      ],
+      "pass": false
+    },
+    {
+      "id": "B-H04",
+      "pool": "B",
+      "title": "B-H04 Checkout với shipping_address chuỗi rỗng",
+      "http": 200,
+      "expected": "HTTP 400 error JSON và không tạo đơn mới trong SQLite",
+      "defect": "HW06-B04",
+      "checks": [
+        {
+          "label": "B-H04 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B-H04 HTTP status",
+          "pass": false,
+          "actual": "expected 200 to be within 400..499"
+        },
+        {
+          "label": "B-H04 Response schema",
+          "pass": false,
+          "actual": "expected data to satisfy schema but found following errors: \ndata should have required property 'error'"
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Đơn mới trên tài khoản fixture",
+          "expected": 0,
+          "actual": 1,
+          "pass": false
+        }
+      ],
+      "pass": false
+    },
+    {
+      "id": "B-H05",
+      "pool": "B",
+      "title": "B-H05 Payload SQL Injection trong shipping_address",
+      "http": 200,
+      "expected": "HTTP 2xx, bảng orders an toàn và chuỗi địa chỉ lưu nguyên vẹn qua parameterized query",
+      "defect": null,
+      "checks": [
+        {
+          "label": "B-H05 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B-H05 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B-H05 Response schema",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "B-H05 Order persists for member, pending",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [],
+      "pass": true
+    },
+    {
       "id": "C01",
       "pool": "C",
       "title": "C01 pending → pending",
@@ -6156,6 +6944,40 @@
           "label": "Trạng thái order trong SQLite",
           "expected": "delivered",
           "actual": "delivered",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C15",
+      "pool": "C",
+      "title": "C15 shipping → canceled",
+      "http": 400,
+      "expected": "4xx, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C15 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C15 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C15 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "shipping",
+          "actual": "shipping",
           "pass": true
         }
       ],
@@ -6840,13 +7662,218 @@
         }
       ],
       "pass": true
+    },
+    {
+      "id": "C-H01",
+      "pool": "C",
+      "title": "C-H01 Tài khoản user thường gọi API admin xác nhận đơn hàng",
+      "http": 200,
+      "expected": "HTTP 403 error JSON và trạng thái đơn trong SQLite giữ nguyên pending",
+      "defect": "HW06-C02",
+      "checks": [
+        {
+          "label": "C-H01 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C-H01 HTTP status",
+          "pass": false,
+          "actual": "expected 200 to equal 403"
+        },
+        {
+          "label": "C-H01 Response schema",
+          "pass": false,
+          "actual": "expected data to satisfy schema but found following errors: \ndata should have required property 'error'"
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "confirmed",
+          "pass": false
+        }
+      ],
+      "pass": false
+    },
+    {
+      "id": "C-H02",
+      "pool": "C",
+      "title": "C-H02 Tài khoản user khác gọi API admin hủy đơn không thuộc sở hữu",
+      "http": 200,
+      "expected": "HTTP 403 error JSON và trạng thái đơn giữ nguyên confirmed",
+      "defect": "HW06-C02",
+      "checks": [
+        {
+          "label": "C-H02 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C-H02 HTTP status",
+          "pass": false,
+          "actual": "expected 200 to equal 403"
+        },
+        {
+          "label": "C-H02 Response schema",
+          "pass": false,
+          "actual": "expected data to satisfy schema but found following errors: \ndata should have required property 'error'"
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "confirmed",
+          "actual": "canceled",
+          "pass": false
+        }
+      ],
+      "pass": false
+    },
+    {
+      "id": "C-H03",
+      "pool": "C",
+      "title": "C-H03 Request admin gửi header Bearer rỗng",
+      "http": 401,
+      "expected": "401 hoặc 403, trạng thái đơn giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C-H03 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C-H03 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C-H03 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C-H04",
+      "pool": "C",
+      "title": "C-H04 Order ID bằng 0 trên đường dẫn",
+      "http": 404,
+      "expected": "404, fixture gốc giữ nguyên",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C-H04 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C-H04 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C-H04 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C-H05",
+      "pool": "C",
+      "title": "C-H05 Payload SQL Injection trong tham số đường dẫn order ID",
+      "http": 404,
+      "expected": "HTTP 404, không thay đổi trạng thái đơn hàng nào",
+      "defect": null,
+      "checks": [
+        {
+          "label": "C-H05 Content-Type JSON",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C-H05 HTTP status",
+          "pass": true,
+          "actual": null
+        },
+        {
+          "label": "C-H05 Response schema",
+          "pass": true,
+          "actual": null
+        }
+      ],
+      "stateChecks": [
+        {
+          "label": "Trạng thái order trong SQLite",
+          "expected": "pending",
+          "actual": "pending",
+          "pass": true
+        }
+      ],
+      "pass": true
     }
   ],
   "runnerFailures": [
     {
+      "reason": "expected { id: 39, …(9) } to not have property 'password'",
+      "location": "assertion:4 in test-script",
+      "item": "A-H01 Response đăng nhập không lộ trường password và reset_token"
+    },
+    {
       "reason": "expected [ { id: 1, …(3) }, { id: 3, …(3) } ] to have a length of +0 but got 2",
       "location": "assertion:4 in test-script",
       "item": "B34 Giỏ hàng rỗng sau checkout thành công"
+    },
+    {
+      "reason": "expected 1 to equal 30000000",
+      "location": "assertion:3 in test-script",
+      "item": "B-H01 Giả mạo total_amount = 1 nhỏ hơn giá trị giỏ hàng"
+    },
+    {
+      "reason": "expected -50000 to equal 28000000",
+      "location": "assertion:3 in test-script",
+      "item": "B-H02 Giả mạo total_amount là số âm (-50000)"
+    },
+    {
+      "reason": "expected 200 to be within 400..499",
+      "location": "assertion:1 in test-script",
+      "item": "B-H03 Checkout khi giỏ hàng rỗng"
+    },
+    {
+      "reason": "expected data to satisfy schema but found following errors: \ndata should have required property 'error'",
+      "location": "assertion:2 in test-script",
+      "item": "B-H03 Checkout khi giỏ hàng rỗng"
+    },
+    {
+      "reason": "expected 200 to be within 400..499",
+      "location": "assertion:1 in test-script",
+      "item": "B-H04 Checkout với shipping_address chuỗi rỗng"
+    },
+    {
+      "reason": "expected data to satisfy schema but found following errors: \ndata should have required property 'error'",
+      "location": "assertion:2 in test-script",
+      "item": "B-H04 Checkout với shipping_address chuỗi rỗng"
     },
     {
       "reason": "expected 200 to be within 400..499",
@@ -6857,6 +7884,26 @@
       "reason": "expected data to satisfy schema but found following errors: \ndata should have required property 'error'",
       "location": "assertion:2 in test-script",
       "item": "C24 canceled → delivered"
+    },
+    {
+      "reason": "expected 200 to equal 403",
+      "location": "assertion:1 in test-script",
+      "item": "C-H01 Tài khoản user thường gọi API admin xác nhận đơn hàng"
+    },
+    {
+      "reason": "expected data to satisfy schema but found following errors: \ndata should have required property 'error'",
+      "location": "assertion:2 in test-script",
+      "item": "C-H01 Tài khoản user thường gọi API admin xác nhận đơn hàng"
+    },
+    {
+      "reason": "expected 200 to equal 403",
+      "location": "assertion:1 in test-script",
+      "item": "C-H02 Tài khoản user khác gọi API admin hủy đơn không thuộc sở hữu"
+    },
+    {
+      "reason": "expected data to satisfy schema but found following errors: \ndata should have required property 'error'",
+      "location": "assertion:2 in test-script",
+      "item": "C-H02 Tài khoản user khác gọi API admin hủy đơn không thuộc sở hữu"
     }
   ]
 }

@@ -1,5 +1,3 @@
-(node:27908) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
-(Use `node --trace-deprecation ...` to show where the warning was created)
 HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
 HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
 HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
@@ -35,6 +33,16 @@ HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
 HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
 HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
 HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/login X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/checkout X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/checkout X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/checkout X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/checkout X-Student-Id: 23120262
+HW06 PRE POST http://127.0.0.1:3000/api/checkout X-Student-Id: 23120262
 HW06 PRE POST http://127.0.0.1:3000/api/checkout X-Student-Id: 23120262
 HW06 PRE POST http://127.0.0.1:3000/api/checkout X-Student-Id: 23120262
 HW06 PRE POST http://127.0.0.1:3000/api/checkout X-Student-Id: 23120262
@@ -101,7 +109,13 @@ HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/27/status X-Student-Id: 2312
 HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/28/status X-Student-Id: 23120262
 HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/29/status X-Student-Id: 23120262
 HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/30/status X-Student-Id: 23120262
+HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/31/status X-Student-Id: 23120262
 HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/999999/status X-Student-Id: 23120262
 HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/unknown-order/status X-Student-Id: 23120262
-HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/33/status X-Student-Id: 23120262
-{"mode":"upstream","expected":104,"executed":104,"passed":99,"failed":5,"blocked":1,"newmanFailures":3,"wrongHeader":0,"networkErrors":0,"wireRequests":247,"failedIds":["A31","A32","A33","B34","C24"]}
+HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/34/status X-Student-Id: 23120262
+HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/35/status X-Student-Id: 23120262
+HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/36/status X-Student-Id: 23120262
+HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/37/status X-Student-Id: 23120262
+HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/38/status X-Student-Id: 23120262
+HW06 PRE PUT http://127.0.0.1:3000/api/admin/orders/0/status X-Student-Id: 23120262
+{"mode":"upstream","expected":120,"executed":120,"passed":108,"failed":12,"blocked":0,"newmanFailures":14,"wrongHeader":0,"networkErrors":0,"wireRequests":280,"failedIds":["A31","A32","A33","A-H01","B34","B-H01","B-H02","B-H03","B-H04","C24","C-H01","C-H02"]}

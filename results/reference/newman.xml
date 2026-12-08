@@ -1,573 +1,660 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites name="CSC13003 HW06 eShop" tests="104" time="0.582">
-  <testsuite name="Pool A - Login / A01 Tài khoản hợp lệ" id="f6c1e819-6274-4d0f-b702-ff6fafe918a9" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.047">
-    <testcase name="A01 Content-Type JSON" time="0.047" classname="PoolALoginA01TaiKhonHpL"/>
-    <testcase name="A01 HTTP status" time="0.047" classname="PoolALoginA01TaiKhonHpL"/>
-    <testcase name="A01 Response schema" time="0.047" classname="PoolALoginA01TaiKhonHpL"/>
-    <testcase name="A01 Account matches fixture" time="0.047" classname="PoolALoginA01TaiKhonHpL"/>
+<testsuites name="CSC13003 HW06 eShop" tests="120" time="0.663">
+  <testsuite name="Pool A - Login / A01 Tài khoản hợp lệ" id="fc2390a2-305b-41a3-b059-8eb24beb2af1" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.033">
+    <testcase name="A01 Content-Type JSON" time="0.033" classname="PoolALoginA01TaiKhonHpL"/>
+    <testcase name="A01 HTTP status" time="0.033" classname="PoolALoginA01TaiKhonHpL"/>
+    <testcase name="A01 Response schema" time="0.033" classname="PoolALoginA01TaiKhonHpL"/>
+    <testcase name="A01 Account matches fixture" time="0.033" classname="PoolALoginA01TaiKhonHpL"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A02 Email có plus tag" id="60d204cc-8d6e-420d-affb-073e407a9cee" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.005">
+  <testsuite name="Pool A - Login / A02 Email có plus tag" id="f3d5b651-2d81-489b-90fb-c995e7aa6a20" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.005">
     <testcase name="A02 Content-Type JSON" time="0.005" classname="PoolALoginA02EmailCoPlusTag"/>
     <testcase name="A02 HTTP status" time="0.005" classname="PoolALoginA02EmailCoPlusTag"/>
     <testcase name="A02 Response schema" time="0.005" classname="PoolALoginA02EmailCoPlusTag"/>
     <testcase name="A02 Account matches fixture" time="0.005" classname="PoolALoginA02EmailCoPlusTag"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A03 Email có dấu chấm" id="3558661a-01b6-42e8-97e0-e82f81d179e3" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.004">
-    <testcase name="A03 Content-Type JSON" time="0.004" classname="PoolALoginA03EmailCoDuChm"/>
-    <testcase name="A03 HTTP status" time="0.004" classname="PoolALoginA03EmailCoDuChm"/>
-    <testcase name="A03 Response schema" time="0.004" classname="PoolALoginA03EmailCoDuChm"/>
-    <testcase name="A03 Account matches fixture" time="0.004" classname="PoolALoginA03EmailCoDuChm"/>
+  <testsuite name="Pool A - Login / A03 Email có dấu chấm" id="d592f74d-8077-4231-b7ea-b12da1d0634e" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="A03 Content-Type JSON" time="0.003" classname="PoolALoginA03EmailCoDuChm"/>
+    <testcase name="A03 HTTP status" time="0.003" classname="PoolALoginA03EmailCoDuChm"/>
+    <testcase name="A03 Response schema" time="0.003" classname="PoolALoginA03EmailCoDuChm"/>
+    <testcase name="A03 Account matches fixture" time="0.003" classname="PoolALoginA03EmailCoDuChm"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A04 Email có dấu gạch" id="d120144d-b07a-403d-8924-e5470648bd0f" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.005">
-    <testcase name="A04 Content-Type JSON" time="0.005" classname="PoolALoginA04EmailCoDuGch"/>
-    <testcase name="A04 HTTP status" time="0.005" classname="PoolALoginA04EmailCoDuGch"/>
-    <testcase name="A04 Response schema" time="0.005" classname="PoolALoginA04EmailCoDuGch"/>
-    <testcase name="A04 Account matches fixture" time="0.005" classname="PoolALoginA04EmailCoDuGch"/>
+  <testsuite name="Pool A - Login / A04 Email có dấu gạch" id="06fd40ce-8231-44e2-ad82-25f4e8d975b8" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="A04 Content-Type JSON" time="0.003" classname="PoolALoginA04EmailCoDuGch"/>
+    <testcase name="A04 HTTP status" time="0.003" classname="PoolALoginA04EmailCoDuGch"/>
+    <testcase name="A04 Response schema" time="0.003" classname="PoolALoginA04EmailCoDuGch"/>
+    <testcase name="A04 Account matches fixture" time="0.003" classname="PoolALoginA04EmailCoDuGch"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A05 Email có subdomain" id="3a57183c-0cb9-495a-b6b1-b6ca227e6ab2" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.005">
-    <testcase name="A05 Content-Type JSON" time="0.005" classname="PoolALoginA05EmailCoSubdomain"/>
-    <testcase name="A05 HTTP status" time="0.005" classname="PoolALoginA05EmailCoSubdomain"/>
-    <testcase name="A05 Response schema" time="0.005" classname="PoolALoginA05EmailCoSubdomain"/>
-    <testcase name="A05 Account matches fixture" time="0.005" classname="PoolALoginA05EmailCoSubdomain"/>
+  <testsuite name="Pool A - Login / A05 Email có subdomain" id="9afd38db-f996-4f32-a353-a5ae58d4a838" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="A05 Content-Type JSON" time="0.004" classname="PoolALoginA05EmailCoSubdomain"/>
+    <testcase name="A05 HTTP status" time="0.004" classname="PoolALoginA05EmailCoSubdomain"/>
+    <testcase name="A05 Response schema" time="0.004" classname="PoolALoginA05EmailCoSubdomain"/>
+    <testcase name="A05 Account matches fixture" time="0.004" classname="PoolALoginA05EmailCoSubdomain"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A06 Password chứa Unicode" id="5011fae1-e71e-48ec-90a6-51135192be46" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.004">
+  <testsuite name="Pool A - Login / A06 Password chứa Unicode" id="40ea59a0-b4f6-438c-9018-381ce81a0716" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
     <testcase name="A06 Content-Type JSON" time="0.004" classname="PoolALoginA06PasswordChaUnicode"/>
     <testcase name="A06 HTTP status" time="0.004" classname="PoolALoginA06PasswordChaUnicode"/>
     <testcase name="A06 Response schema" time="0.004" classname="PoolALoginA06PasswordChaUnicode"/>
     <testcase name="A06 Account matches fixture" time="0.004" classname="PoolALoginA06PasswordChaUnicode"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A07 Password có dấu cách giữa chuỗi" id="68c064be-5945-46f3-8c4d-e0fcb476a065" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.004">
-    <testcase name="A07 Content-Type JSON" time="0.004" classname="PoolALoginA07PasswordCoDuCachGiaChui"/>
-    <testcase name="A07 HTTP status" time="0.004" classname="PoolALoginA07PasswordCoDuCachGiaChui"/>
-    <testcase name="A07 Response schema" time="0.004" classname="PoolALoginA07PasswordCoDuCachGiaChui"/>
-    <testcase name="A07 Account matches fixture" time="0.004" classname="PoolALoginA07PasswordCoDuCachGiaChui"/>
+  <testsuite name="Pool A - Login / A07 Password có dấu cách giữa chuỗi" id="df24772e-1c99-4d91-bc06-e95af9a4d685" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="A07 Content-Type JSON" time="0.003" classname="PoolALoginA07PasswordCoDuCachGiaChui"/>
+    <testcase name="A07 HTTP status" time="0.003" classname="PoolALoginA07PasswordCoDuCachGiaChui"/>
+    <testcase name="A07 Response schema" time="0.003" classname="PoolALoginA07PasswordCoDuCachGiaChui"/>
+    <testcase name="A07 Account matches fixture" time="0.003" classname="PoolALoginA07PasswordCoDuCachGiaChui"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A08 Password có ký tự dấu câu" id="daa5b6c1-0156-41ae-b702-aa5faece2980" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.005">
-    <testcase name="A08 Content-Type JSON" time="0.005" classname="PoolALoginA08PasswordCoKyTDuCau"/>
-    <testcase name="A08 HTTP status" time="0.005" classname="PoolALoginA08PasswordCoKyTDuCau"/>
-    <testcase name="A08 Response schema" time="0.005" classname="PoolALoginA08PasswordCoKyTDuCau"/>
-    <testcase name="A08 Account matches fixture" time="0.005" classname="PoolALoginA08PasswordCoKyTDuCau"/>
+  <testsuite name="Pool A - Login / A08 Password có ký tự dấu câu" id="d273fc65-8d08-471e-b669-f986c935317b" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="A08 Content-Type JSON" time="0.003" classname="PoolALoginA08PasswordCoKyTDuCau"/>
+    <testcase name="A08 HTTP status" time="0.003" classname="PoolALoginA08PasswordCoKyTDuCau"/>
+    <testcase name="A08 Response schema" time="0.003" classname="PoolALoginA08PasswordCoKyTDuCau"/>
+    <testcase name="A08 Account matches fixture" time="0.003" classname="PoolALoginA08PasswordCoKyTDuCau"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A09 Password dài hợp lệ" id="a7c0c1b2-f1ba-4abe-9306-29e21a8ae746" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.005">
+  <testsuite name="Pool A - Login / A09 Password dài hợp lệ" id="ba218878-03f1-4571-9886-adb4ec4b1c88" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.005">
     <testcase name="A09 Content-Type JSON" time="0.005" classname="PoolALoginA09PasswordDaiHpL"/>
     <testcase name="A09 HTTP status" time="0.005" classname="PoolALoginA09PasswordDaiHpL"/>
     <testcase name="A09 Response schema" time="0.005" classname="PoolALoginA09PasswordDaiHpL"/>
     <testcase name="A09 Account matches fixture" time="0.005" classname="PoolALoginA09PasswordDaiHpL"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A10 Không có email" id="a2910ce4-30b7-49df-ae62-6cda2e5b0818" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.005">
-    <testcase name="A10 Content-Type JSON" time="0.005" classname="PoolALoginA10KhongCoEmail"/>
-    <testcase name="A10 HTTP status" time="0.005" classname="PoolALoginA10KhongCoEmail"/>
-    <testcase name="A10 Response schema" time="0.005" classname="PoolALoginA10KhongCoEmail"/>
+  <testsuite name="Pool A - Login / A10 Không có email" id="eddef4e0-b4c4-4274-a3e6-348ce8b08dfd" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="A10 Content-Type JSON" time="0.003" classname="PoolALoginA10KhongCoEmail"/>
+    <testcase name="A10 HTTP status" time="0.003" classname="PoolALoginA10KhongCoEmail"/>
+    <testcase name="A10 Response schema" time="0.003" classname="PoolALoginA10KhongCoEmail"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A11 Email null" id="7534cc60-588c-4aa5-94a5-20b765d62751" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.005">
-    <testcase name="A11 Content-Type JSON" time="0.005" classname="PoolALoginA11EmailNull"/>
-    <testcase name="A11 HTTP status" time="0.005" classname="PoolALoginA11EmailNull"/>
-    <testcase name="A11 Response schema" time="0.005" classname="PoolALoginA11EmailNull"/>
+  <testsuite name="Pool A - Login / A11 Email null" id="0aaf08c3-8e6f-4abe-8c74-3bde51226f47" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="A11 Content-Type JSON" time="0.003" classname="PoolALoginA11EmailNull"/>
+    <testcase name="A11 HTTP status" time="0.003" classname="PoolALoginA11EmailNull"/>
+    <testcase name="A11 Response schema" time="0.003" classname="PoolALoginA11EmailNull"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A12 Email rỗng" id="fbdcfc79-db94-40c9-8a2b-a37ee069a2f3" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
-    <testcase name="A12 Content-Type JSON" time="0.003" classname="PoolALoginA12EmailRng"/>
-    <testcase name="A12 HTTP status" time="0.003" classname="PoolALoginA12EmailRng"/>
-    <testcase name="A12 Response schema" time="0.003" classname="PoolALoginA12EmailRng"/>
+  <testsuite name="Pool A - Login / A12 Email rỗng" id="77132070-c137-4fbf-bbc6-bdeafd9a3d5c" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
+    <testcase name="A12 Content-Type JSON" time="0.004" classname="PoolALoginA12EmailRng"/>
+    <testcase name="A12 HTTP status" time="0.004" classname="PoolALoginA12EmailRng"/>
+    <testcase name="A12 Response schema" time="0.004" classname="PoolALoginA12EmailRng"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A13 Email toàn khoảng trắng" id="c665e7cf-7b27-4235-9cf5-c2bef96f897b" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool A - Login / A13 Email toàn khoảng trắng" id="e7b776ec-575b-4013-8774-1cb1fddbfff5" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="A13 Content-Type JSON" time="0.003" classname="PoolALoginA13EmailToanKhongTrng"/>
     <testcase name="A13 HTTP status" time="0.003" classname="PoolALoginA13EmailToanKhongTrng"/>
     <testcase name="A13 Response schema" time="0.003" classname="PoolALoginA13EmailToanKhongTrng"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A14 Email kiểu số" id="1f1623d1-2f99-43ca-a448-7ce23963c04a" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool A - Login / A14 Email kiểu số" id="07f0464e-11e0-40f0-a307-f6102708f9a3" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="A14 Content-Type JSON" time="0.003" classname="PoolALoginA14EmailKiuS"/>
     <testcase name="A14 HTTP status" time="0.003" classname="PoolALoginA14EmailKiuS"/>
     <testcase name="A14 Response schema" time="0.003" classname="PoolALoginA14EmailKiuS"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A15 Email kiểu boolean" id="5e21ecf0-7960-4f40-a505-84cca6fbf97b" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
-    <testcase name="A15 Content-Type JSON" time="0.004" classname="PoolALoginA15EmailKiuBoolean"/>
-    <testcase name="A15 HTTP status" time="0.004" classname="PoolALoginA15EmailKiuBoolean"/>
-    <testcase name="A15 Response schema" time="0.004" classname="PoolALoginA15EmailKiuBoolean"/>
+  <testsuite name="Pool A - Login / A15 Email kiểu boolean" id="9f395ead-d020-4cc8-80e9-9017940c7332" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="A15 Content-Type JSON" time="0.003" classname="PoolALoginA15EmailKiuBoolean"/>
+    <testcase name="A15 HTTP status" time="0.003" classname="PoolALoginA15EmailKiuBoolean"/>
+    <testcase name="A15 Response schema" time="0.003" classname="PoolALoginA15EmailKiuBoolean"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A16 Email thiếu @" id="e6bd22b5-9e85-442d-a1f4-68f2085ee9f6" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool A - Login / A16 Email thiếu @" id="8efa3b30-a7d1-4236-aa6e-46ef9fad71e4" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="A16 Content-Type JSON" time="0.003" classname="PoolALoginA16EmailThiu"/>
     <testcase name="A16 HTTP status" time="0.003" classname="PoolALoginA16EmailThiu"/>
     <testcase name="A16 Response schema" time="0.003" classname="PoolALoginA16EmailThiu"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A17 Email thiếu local-part" id="f9d8d15e-5a9a-4da3-b9f8-54925d5fdba3" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
-    <testcase name="A17 Content-Type JSON" time="0.003" classname="PoolALoginA17EmailThiuLocalPart"/>
-    <testcase name="A17 HTTP status" time="0.003" classname="PoolALoginA17EmailThiuLocalPart"/>
-    <testcase name="A17 Response schema" time="0.003" classname="PoolALoginA17EmailThiuLocalPart"/>
+  <testsuite name="Pool A - Login / A17 Email thiếu local-part" id="b5cce949-6e9f-42cf-8209-ffe2dd3e08e8" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
+    <testcase name="A17 Content-Type JSON" time="0.004" classname="PoolALoginA17EmailThiuLocalPart"/>
+    <testcase name="A17 HTTP status" time="0.004" classname="PoolALoginA17EmailThiuLocalPart"/>
+    <testcase name="A17 Response schema" time="0.004" classname="PoolALoginA17EmailThiuLocalPart"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A18 Email thiếu domain" id="6ee36083-bd0d-408a-852d-10996258835e" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
+  <testsuite name="Pool A - Login / A18 Email thiếu domain" id="93aca9ae-e923-498b-bf7f-dc0803898325" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
     <testcase name="A18 Content-Type JSON" time="0.004" classname="PoolALoginA18EmailThiuDomain"/>
     <testcase name="A18 HTTP status" time="0.004" classname="PoolALoginA18EmailThiuDomain"/>
     <testcase name="A18 Response schema" time="0.004" classname="PoolALoginA18EmailThiuDomain"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A19 Email hợp lệ chưa đăng ký" id="28dae26a-804a-4486-88ba-ce11a9228ad8" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.002">
-    <testcase name="A19 Content-Type JSON" time="0.002" classname="PoolALoginA19EmailHpLChaDangKy"/>
-    <testcase name="A19 HTTP status" time="0.002" classname="PoolALoginA19EmailHpLChaDangKy"/>
-    <testcase name="A19 Response schema" time="0.002" classname="PoolALoginA19EmailHpLChaDangKy"/>
-    <testcase name="A19 Generic credential error" time="0.002" classname="PoolALoginA19EmailHpLChaDangKy"/>
+  <testsuite name="Pool A - Login / A19 Email hợp lệ chưa đăng ký" id="d742d067-0593-4776-8429-ab9d32243051" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="A19 Content-Type JSON" time="0.003" classname="PoolALoginA19EmailHpLChaDangKy"/>
+    <testcase name="A19 HTTP status" time="0.003" classname="PoolALoginA19EmailHpLChaDangKy"/>
+    <testcase name="A19 Response schema" time="0.003" classname="PoolALoginA19EmailHpLChaDangKy"/>
+    <testcase name="A19 Generic credential error" time="0.003" classname="PoolALoginA19EmailHpLChaDangKy"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A20 Không có password" id="07015748-95b1-47d0-9fac-b807f3db7f76" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.002">
-    <testcase name="A20 Content-Type JSON" time="0.002" classname="PoolALoginA20KhongCoPassword"/>
-    <testcase name="A20 HTTP status" time="0.002" classname="PoolALoginA20KhongCoPassword"/>
-    <testcase name="A20 Response schema" time="0.002" classname="PoolALoginA20KhongCoPassword"/>
+  <testsuite name="Pool A - Login / A20 Không có password" id="ac3e29da-6272-45f4-b41c-e638d7877a34" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="A20 Content-Type JSON" time="0.003" classname="PoolALoginA20KhongCoPassword"/>
+    <testcase name="A20 HTTP status" time="0.003" classname="PoolALoginA20KhongCoPassword"/>
+    <testcase name="A20 Response schema" time="0.003" classname="PoolALoginA20KhongCoPassword"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A21 Password null" id="03d8f76e-1e14-4dfe-b92b-aa53df3428e8" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
-    <testcase name="A21 Content-Type JSON" time="0.004" classname="PoolALoginA21PasswordNull"/>
-    <testcase name="A21 HTTP status" time="0.004" classname="PoolALoginA21PasswordNull"/>
-    <testcase name="A21 Response schema" time="0.004" classname="PoolALoginA21PasswordNull"/>
+  <testsuite name="Pool A - Login / A21 Password null" id="174623ba-b0bb-483f-aec5-b1a28c16199e" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="A21 Content-Type JSON" time="0.003" classname="PoolALoginA21PasswordNull"/>
+    <testcase name="A21 HTTP status" time="0.003" classname="PoolALoginA21PasswordNull"/>
+    <testcase name="A21 Response schema" time="0.003" classname="PoolALoginA21PasswordNull"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A22 Password rỗng" id="0cd98f55-4866-4bd2-a3ec-902677ec9dd6" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool A - Login / A22 Password rỗng" id="682f86bf-4d91-43b4-9a31-207a5cbcac95" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="A22 Content-Type JSON" time="0.003" classname="PoolALoginA22PasswordRng"/>
     <testcase name="A22 HTTP status" time="0.003" classname="PoolALoginA22PasswordRng"/>
     <testcase name="A22 Response schema" time="0.003" classname="PoolALoginA22PasswordRng"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A23 Password toàn khoảng trắng" id="1fe77b00-85e5-40b0-833e-a8e659c61fed" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
-    <testcase name="A23 Content-Type JSON" time="0.004" classname="PoolALoginA23PasswordToanKhongTrng"/>
-    <testcase name="A23 HTTP status" time="0.004" classname="PoolALoginA23PasswordToanKhongTrng"/>
-    <testcase name="A23 Response schema" time="0.004" classname="PoolALoginA23PasswordToanKhongTrng"/>
+  <testsuite name="Pool A - Login / A23 Password toàn khoảng trắng" id="3c657e10-00a9-414f-889a-a8c487af105e" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="A23 Content-Type JSON" time="0.003" classname="PoolALoginA23PasswordToanKhongTrng"/>
+    <testcase name="A23 HTTP status" time="0.003" classname="PoolALoginA23PasswordToanKhongTrng"/>
+    <testcase name="A23 Response schema" time="0.003" classname="PoolALoginA23PasswordToanKhongTrng"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A24 Password kiểu số" id="f4fb3f3e-3d1c-4cba-8505-bc2dea392336" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.005">
-    <testcase name="A24 Content-Type JSON" time="0.005" classname="PoolALoginA24PasswordKiuS"/>
-    <testcase name="A24 HTTP status" time="0.005" classname="PoolALoginA24PasswordKiuS"/>
-    <testcase name="A24 Response schema" time="0.005" classname="PoolALoginA24PasswordKiuS"/>
+  <testsuite name="Pool A - Login / A24 Password kiểu số" id="7625c212-6845-46f0-9233-1e443ab99140" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="A24 Content-Type JSON" time="0.003" classname="PoolALoginA24PasswordKiuS"/>
+    <testcase name="A24 HTTP status" time="0.003" classname="PoolALoginA24PasswordKiuS"/>
+    <testcase name="A24 Response schema" time="0.003" classname="PoolALoginA24PasswordKiuS"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A25 Password kiểu boolean" id="5e8a05bb-55b6-4767-9476-22d4577f55c3" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.005">
-    <testcase name="A25 Content-Type JSON" time="0.005" classname="PoolALoginA25PasswordKiuBoolean"/>
-    <testcase name="A25 HTTP status" time="0.005" classname="PoolALoginA25PasswordKiuBoolean"/>
-    <testcase name="A25 Response schema" time="0.005" classname="PoolALoginA25PasswordKiuBoolean"/>
+  <testsuite name="Pool A - Login / A25 Password kiểu boolean" id="e129e6e6-8e48-4f01-8191-d75c5c785efd" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
+    <testcase name="A25 Content-Type JSON" time="0.004" classname="PoolALoginA25PasswordKiuBoolean"/>
+    <testcase name="A25 HTTP status" time="0.004" classname="PoolALoginA25PasswordKiuBoolean"/>
+    <testcase name="A25 Response schema" time="0.004" classname="PoolALoginA25PasswordKiuBoolean"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A26 Password đúng format nhưng sai" id="e6b9f4f7-9490-4b18-9b59-3a926e4b4e45" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.008">
-    <testcase name="A26 Content-Type JSON" time="0.008" classname="PoolALoginA26PasswordDungFormatNhngSai"/>
-    <testcase name="A26 HTTP status" time="0.008" classname="PoolALoginA26PasswordDungFormatNhngSai"/>
-    <testcase name="A26 Response schema" time="0.008" classname="PoolALoginA26PasswordDungFormatNhngSai"/>
-    <testcase name="A26 Generic credential error" time="0.008" classname="PoolALoginA26PasswordDungFormatNhngSai"/>
+  <testsuite name="Pool A - Login / A26 Password đúng format nhưng sai" id="ccb3138e-2344-4a30-a3e9-6e57a1e60f83" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="A26 Content-Type JSON" time="0.003" classname="PoolALoginA26PasswordDungFormatNhngSai"/>
+    <testcase name="A26 HTTP status" time="0.003" classname="PoolALoginA26PasswordDungFormatNhngSai"/>
+    <testcase name="A26 Response schema" time="0.003" classname="PoolALoginA26PasswordDungFormatNhngSai"/>
+    <testcase name="A26 Generic credential error" time="0.003" classname="PoolALoginA26PasswordDungFormatNhngSai"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A27 Đăng nhập đúng sau một lần sai" id="872cf21f-1eff-407f-a97c-e4d4a6573d4c" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.007">
-    <testcase name="A27 Content-Type JSON" time="0.007" classname="PoolALoginA27DangNhpDungSauMtLnSai"/>
-    <testcase name="A27 HTTP status" time="0.007" classname="PoolALoginA27DangNhpDungSauMtLnSai"/>
-    <testcase name="A27 Response schema" time="0.007" classname="PoolALoginA27DangNhpDungSauMtLnSai"/>
-    <testcase name="A27 Account matches fixture" time="0.007" classname="PoolALoginA27DangNhpDungSauMtLnSai"/>
+  <testsuite name="Pool A - Login / A27 Đăng nhập đúng sau một lần sai" id="330d7b1b-1003-4fad-a6c6-12fda4661142" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="A27 Content-Type JSON" time="0.004" classname="PoolALoginA27DangNhpDungSauMtLnSai"/>
+    <testcase name="A27 HTTP status" time="0.004" classname="PoolALoginA27DangNhpDungSauMtLnSai"/>
+    <testcase name="A27 Response schema" time="0.004" classname="PoolALoginA27DangNhpDungSauMtLnSai"/>
+    <testcase name="A27 Account matches fixture" time="0.004" classname="PoolALoginA27DangNhpDungSauMtLnSai"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A28 Đăng nhập đúng sau hai lần sai" id="fdb287a4-03eb-44c2-bfdf-29f33548465d" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.005">
-    <testcase name="A28 Content-Type JSON" time="0.005" classname="PoolALoginA28DangNhpDungSauHaiLnSai"/>
-    <testcase name="A28 HTTP status" time="0.005" classname="PoolALoginA28DangNhpDungSauHaiLnSai"/>
-    <testcase name="A28 Response schema" time="0.005" classname="PoolALoginA28DangNhpDungSauHaiLnSai"/>
-    <testcase name="A28 Account matches fixture" time="0.005" classname="PoolALoginA28DangNhpDungSauHaiLnSai"/>
+  <testsuite name="Pool A - Login / A28 Đăng nhập đúng sau hai lần sai" id="cd5ddea1-a1ae-48f5-8886-a5683ca245aa" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="A28 Content-Type JSON" time="0.004" classname="PoolALoginA28DangNhpDungSauHaiLnSai"/>
+    <testcase name="A28 HTTP status" time="0.004" classname="PoolALoginA28DangNhpDungSauHaiLnSai"/>
+    <testcase name="A28 Response schema" time="0.004" classname="PoolALoginA28DangNhpDungSauHaiLnSai"/>
+    <testcase name="A28 Account matches fixture" time="0.004" classname="PoolALoginA28DangNhpDungSauHaiLnSai"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A29 Đăng nhập trong thời gian khóa" id="37b15b85-fa05-4cec-b752-af015b8a38d6" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
-    <testcase name="A29 Content-Type JSON" time="0.003" classname="PoolALoginA29DangNhpTrongThiGianKhoa"/>
-    <testcase name="A29 HTTP status" time="0.003" classname="PoolALoginA29DangNhpTrongThiGianKhoa"/>
-    <testcase name="A29 Response schema" time="0.003" classname="PoolALoginA29DangNhpTrongThiGianKhoa"/>
+  <testsuite name="Pool A - Login / A29 Đăng nhập trong thời gian khóa" id="96a9e6e9-4b88-48fc-a385-b7b8b85f35de" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
+    <testcase name="A29 Content-Type JSON" time="0.004" classname="PoolALoginA29DangNhpTrongThiGianKhoa"/>
+    <testcase name="A29 HTTP status" time="0.004" classname="PoolALoginA29DangNhpTrongThiGianKhoa"/>
+    <testcase name="A29 Response schema" time="0.004" classname="PoolALoginA29DangNhpTrongThiGianKhoa"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A30 Đăng nhập khi thời gian khóa đã qua" id="645b28e2-d37e-47b3-9bc6-25effa79e479" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="A30 Content-Type JSON" time="0.003" classname="PoolALoginA30DangNhpKhiThiGianKhoaDaQua"/>
-    <testcase name="A30 HTTP status" time="0.003" classname="PoolALoginA30DangNhpKhiThiGianKhoaDaQua"/>
-    <testcase name="A30 Response schema" time="0.003" classname="PoolALoginA30DangNhpKhiThiGianKhoaDaQua"/>
-    <testcase name="A30 Account matches fixture" time="0.003" classname="PoolALoginA30DangNhpKhiThiGianKhoaDaQua"/>
+  <testsuite name="Pool A - Login / A30 Đăng nhập khi thời gian khóa đã qua" id="d39bc9e1-1527-47a2-b82d-3c7d0c041a02" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.002">
+    <testcase name="A30 Content-Type JSON" time="0.002" classname="PoolALoginA30DangNhpKhiThiGianKhoaDaQua"/>
+    <testcase name="A30 HTTP status" time="0.002" classname="PoolALoginA30DangNhpKhiThiGianKhoaDaQua"/>
+    <testcase name="A30 Response schema" time="0.002" classname="PoolALoginA30DangNhpKhiThiGianKhoaDaQua"/>
+    <testcase name="A30 Account matches fixture" time="0.002" classname="PoolALoginA30DangNhpKhiThiGianKhoaDaQua"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A31 Lần sai đầu tiên tăng đúng một" id="cb67ac67-7666-4897-b376-c509dde95348" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
-    <testcase name="A31 Content-Type JSON" time="0.004" classname="PoolALoginA31LnSaiDuTienTangDungMt"/>
-    <testcase name="A31 HTTP status" time="0.004" classname="PoolALoginA31LnSaiDuTienTangDungMt"/>
-    <testcase name="A31 Response schema" time="0.004" classname="PoolALoginA31LnSaiDuTienTangDungMt"/>
+  <testsuite name="Pool A - Login / A31 Lần sai đầu tiên tăng đúng một" id="a76bdfa2-0e66-4486-b5f0-4897316844aa" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="A31 Content-Type JSON" time="0.003" classname="PoolALoginA31LnSaiDuTienTangDungMt"/>
+    <testcase name="A31 HTTP status" time="0.003" classname="PoolALoginA31LnSaiDuTienTangDungMt"/>
+    <testcase name="A31 Response schema" time="0.003" classname="PoolALoginA31LnSaiDuTienTangDungMt"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A32 Lần sai thứ hai chưa khóa" id="9b0a1c36-ef97-4d32-807b-879d5a218760" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
-    <testcase name="A32 Content-Type JSON" time="0.004" classname="PoolALoginA32LnSaiThHaiChaKhoa"/>
-    <testcase name="A32 HTTP status" time="0.004" classname="PoolALoginA32LnSaiThHaiChaKhoa"/>
-    <testcase name="A32 Response schema" time="0.004" classname="PoolALoginA32LnSaiThHaiChaKhoa"/>
+  <testsuite name="Pool A - Login / A32 Lần sai thứ hai chưa khóa" id="bb58f1d9-ea27-4618-9083-93a2ce895b18" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="A32 Content-Type JSON" time="0.003" classname="PoolALoginA32LnSaiThHaiChaKhoa"/>
+    <testcase name="A32 HTTP status" time="0.003" classname="PoolALoginA32LnSaiThHaiChaKhoa"/>
+    <testcase name="A32 Response schema" time="0.003" classname="PoolALoginA32LnSaiThHaiChaKhoa"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A33 Lần sai thứ ba bắt đầu khóa 30 giây" id="fff58661-5a0c-443f-84ff-ab307fc6e2e8" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.002">
+  <testsuite name="Pool A - Login / A33 Lần sai thứ ba bắt đầu khóa 30 giây" id="4667f7ab-aaef-4eb4-94ee-5dd425052fe1" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.002">
     <testcase name="A33 Content-Type JSON" time="0.002" classname="PoolALoginA33LnSaiThBaBtDuKhoa30Giay"/>
     <testcase name="A33 HTTP status" time="0.002" classname="PoolALoginA33LnSaiThBaBtDuKhoa30Giay"/>
     <testcase name="A33 Response schema" time="0.002" classname="PoolALoginA33LnSaiThBaBtDuKhoa30Giay"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A34 Đăng nhập đúng đặt lại bộ đếm" id="204e9f25-945d-4252-90eb-68ee8fcc91a5" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.004">
-    <testcase name="A34 Content-Type JSON" time="0.004" classname="PoolALoginA34DangNhpDungDtLiBDm"/>
-    <testcase name="A34 HTTP status" time="0.004" classname="PoolALoginA34DangNhpDungDtLiBDm"/>
-    <testcase name="A34 Response schema" time="0.004" classname="PoolALoginA34DangNhpDungDtLiBDm"/>
-    <testcase name="A34 Account matches fixture" time="0.004" classname="PoolALoginA34DangNhpDungDtLiBDm"/>
+  <testsuite name="Pool A - Login / A34 Đăng nhập đúng đặt lại bộ đếm" id="1e234d1d-d003-4ceb-8413-c28e89f5cec0" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="A34 Content-Type JSON" time="0.003" classname="PoolALoginA34DangNhpDungDtLiBDm"/>
+    <testcase name="A34 HTTP status" time="0.003" classname="PoolALoginA34DangNhpDungDtLiBDm"/>
+    <testcase name="A34 Response schema" time="0.003" classname="PoolALoginA34DangNhpDungDtLiBDm"/>
+    <testcase name="A34 Account matches fixture" time="0.003" classname="PoolALoginA34DangNhpDungDtLiBDm"/>
   </testsuite>
-  <testsuite name="Pool A - Login / A35 Đăng nhập đúng tài khoản có tên tiếng Việt" id="a8ffccf1-656d-48d4-a79f-59ccc71abe14" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.004">
-    <testcase name="A35 Content-Type JSON" time="0.004" classname="PoolALoginA35DangNhpDungTaiKhonCoTenTingVit"/>
-    <testcase name="A35 HTTP status" time="0.004" classname="PoolALoginA35DangNhpDungTaiKhonCoTenTingVit"/>
-    <testcase name="A35 Response schema" time="0.004" classname="PoolALoginA35DangNhpDungTaiKhonCoTenTingVit"/>
-    <testcase name="A35 Account matches fixture" time="0.004" classname="PoolALoginA35DangNhpDungTaiKhonCoTenTingVit"/>
+  <testsuite name="Pool A - Login / A35 Đăng nhập đúng tài khoản có tên tiếng Việt" id="ba7c0493-8641-46d7-8c70-c6234a3bf530" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="A35 Content-Type JSON" time="0.003" classname="PoolALoginA35DangNhpDungTaiKhonCoTenTingVit"/>
+    <testcase name="A35 HTTP status" time="0.003" classname="PoolALoginA35DangNhpDungTaiKhonCoTenTingVit"/>
+    <testcase name="A35 Response schema" time="0.003" classname="PoolALoginA35DangNhpDungTaiKhonCoTenTingVit"/>
+    <testcase name="A35 Account matches fixture" time="0.003" classname="PoolALoginA35DangNhpDungTaiKhonCoTenTingVit"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B01 Địa chỉ ASCII" id="b77506ad-5023-45d8-84ba-368d8f554831" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.004">
-    <testcase name="B01 Content-Type JSON" time="0.004" classname="PoolBCheckoutB01DaChAscii"/>
-    <testcase name="B01 HTTP status" time="0.004" classname="PoolBCheckoutB01DaChAscii"/>
-    <testcase name="B01 Response schema" time="0.004" classname="PoolBCheckoutB01DaChAscii"/>
-    <testcase name="B01 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB01DaChAscii"/>
+  <testsuite name="Pool A - Login / A-H01 Response đăng nhập không lộ trường password và reset_token" id="dd09688b-38b2-46e6-baf1-6981b147e565" timestamp="2026-12-08T09:45:14.226Z" tests="5" failures="0" errors="0" time="0.004">
+    <testcase name="A-H01 Content-Type JSON" time="0.004" classname="PoolALoginAH01ResponseDangNhpKhongLTrngPasswordVaResetToken"/>
+    <testcase name="A-H01 HTTP status" time="0.004" classname="PoolALoginAH01ResponseDangNhpKhongLTrngPasswordVaResetToken"/>
+    <testcase name="A-H01 Response schema" time="0.004" classname="PoolALoginAH01ResponseDangNhpKhongLTrngPasswordVaResetToken"/>
+    <testcase name="A-H01 Account matches fixture" time="0.004" classname="PoolALoginAH01ResponseDangNhpKhongLTrngPasswordVaResetToken"/>
+    <testcase name="A-H01 No sensitive user fields exposed" time="0.004" classname="PoolALoginAH01ResponseDangNhpKhongLTrngPasswordVaResetToken"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B02 Địa chỉ tiếng Việt" id="a0e86b44-8b93-4e0a-b85a-38c4c469c3b9" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B02 Content-Type JSON" time="0.003" classname="PoolBCheckoutB02DaChTingVit"/>
-    <testcase name="B02 HTTP status" time="0.003" classname="PoolBCheckoutB02DaChTingVit"/>
-    <testcase name="B02 Response schema" time="0.003" classname="PoolBCheckoutB02DaChTingVit"/>
-    <testcase name="B02 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB02DaChTingVit"/>
+  <testsuite name="Pool A - Login / A-H02 Payload SQL Injection ở trường email" id="4be66bb9-9427-45f4-af00-6f10fcdfc66e" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="A-H02 Content-Type JSON" time="0.003" classname="PoolALoginAH02PayloadSqlInjectionTrngEmail"/>
+    <testcase name="A-H02 HTTP status" time="0.003" classname="PoolALoginAH02PayloadSqlInjectionTrngEmail"/>
+    <testcase name="A-H02 Response schema" time="0.003" classname="PoolALoginAH02PayloadSqlInjectionTrngEmail"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B03 Địa chỉ có số nhà lẻ" id="f29bdfeb-fe69-4dcb-befa-7a339eb916a7" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.002">
-    <testcase name="B03 Content-Type JSON" time="0.002" classname="PoolBCheckoutB03DaChCoSNhaL"/>
-    <testcase name="B03 HTTP status" time="0.002" classname="PoolBCheckoutB03DaChCoSNhaL"/>
-    <testcase name="B03 Response schema" time="0.002" classname="PoolBCheckoutB03DaChCoSNhaL"/>
-    <testcase name="B03 Order persists for member, pending" time="0.002" classname="PoolBCheckoutB03DaChCoSNhaL"/>
+  <testsuite name="Pool A - Login / A-H03 Payload SQL Injection ở trường password với email hợp lệ" id="d67c3cb1-79e6-428e-bc01-ab3c39d516b6" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="A-H03 Content-Type JSON" time="0.003" classname="PoolALoginAH03PayloadSqlInjectionTrngPasswordViEmailHpL"/>
+    <testcase name="A-H03 HTTP status" time="0.003" classname="PoolALoginAH03PayloadSqlInjectionTrngPasswordViEmailHpL"/>
+    <testcase name="A-H03 Response schema" time="0.003" classname="PoolALoginAH03PayloadSqlInjectionTrngPasswordViEmailHpL"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B04 Địa chỉ có hẻm" id="6ab69af5-9419-46c7-83c3-54ebd17c5355" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B04 Content-Type JSON" time="0.003" classname="PoolBCheckoutB04DaChCoHm"/>
-    <testcase name="B04 HTTP status" time="0.003" classname="PoolBCheckoutB04DaChCoHm"/>
-    <testcase name="B04 Response schema" time="0.003" classname="PoolBCheckoutB04DaChCoHm"/>
-    <testcase name="B04 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB04DaChCoHm"/>
+  <testsuite name="Pool A - Login / A-H04 Sai mật khẩu khi tài khoản đang khóa không tăng thêm bộ đếm" id="d0e2b449-e8b5-4e89-abbd-b700961ea7ad" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
+    <testcase name="A-H04 Content-Type JSON" time="0.004" classname="PoolALoginAH04SaiMtKhuKhiTaiKhonDangKhoaKhongTangThemBDm"/>
+    <testcase name="A-H04 HTTP status" time="0.004" classname="PoolALoginAH04SaiMtKhuKhiTaiKhonDangKhoaKhongTangThemBDm"/>
+    <testcase name="A-H04 Response schema" time="0.004" classname="PoolALoginAH04SaiMtKhuKhiTaiKhonDangKhoaKhongTangThemBDm"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B05 Địa chỉ có tầng và căn hộ" id="6d1f385a-3ae2-486c-bb79-4ddc88283244" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.002">
-    <testcase name="B05 Content-Type JSON" time="0.002" classname="PoolBCheckoutB05DaChCoTngVaCanH"/>
-    <testcase name="B05 HTTP status" time="0.002" classname="PoolBCheckoutB05DaChCoTngVaCanH"/>
-    <testcase name="B05 Response schema" time="0.002" classname="PoolBCheckoutB05DaChCoTngVaCanH"/>
-    <testcase name="B05 Order persists for member, pending" time="0.002" classname="PoolBCheckoutB05DaChCoTngVaCanH"/>
+  <testsuite name="Pool A - Login / A-H05 JWT trả về đúng cấu trúc 3 phần và khớp claims id, role" id="4f11aafc-393a-46dd-bafc-42c1a9aff3d7" timestamp="2026-12-08T09:45:14.226Z" tests="5" failures="0" errors="0" time="0.006">
+    <testcase name="A-H05 Content-Type JSON" time="0.006" classname="PoolALoginAH05JwtTrVDungCuTruc3PhnVaKhpClaimsIdRole"/>
+    <testcase name="A-H05 HTTP status" time="0.006" classname="PoolALoginAH05JwtTrVDungCuTruc3PhnVaKhpClaimsIdRole"/>
+    <testcase name="A-H05 Response schema" time="0.006" classname="PoolALoginAH05JwtTrVDungCuTruc3PhnVaKhpClaimsIdRole"/>
+    <testcase name="A-H05 Account matches fixture" time="0.006" classname="PoolALoginAH05JwtTrVDungCuTruc3PhnVaKhpClaimsIdRole"/>
+    <testcase name="A-H05 JWT 3-part format and claims" time="0.006" classname="PoolALoginAH05JwtTrVDungCuTruc3PhnVaKhpClaimsIdRole"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B06 Địa chỉ có nhiều thành phần" id="34353071-c90a-45f6-b551-c3ba5da5e0a6" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B06 Content-Type JSON" time="0.003" classname="PoolBCheckoutB06DaChCoNhiuThanhPhn"/>
-    <testcase name="B06 HTTP status" time="0.003" classname="PoolBCheckoutB06DaChCoNhiuThanhPhn"/>
-    <testcase name="B06 Response schema" time="0.003" classname="PoolBCheckoutB06DaChCoNhiuThanhPhn"/>
-    <testcase name="B06 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB06DaChCoNhiuThanhPhn"/>
+  <testsuite name="Pool B - Checkout / B01 Địa chỉ ASCII" id="48acc369-f734-4647-85fa-eb88d4c7e0db" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="B01 Content-Type JSON" time="0.003" classname="PoolBCheckoutB01DaChAscii"/>
+    <testcase name="B01 HTTP status" time="0.003" classname="PoolBCheckoutB01DaChAscii"/>
+    <testcase name="B01 Response schema" time="0.003" classname="PoolBCheckoutB01DaChAscii"/>
+    <testcase name="B01 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB01DaChAscii"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B07 Địa chỉ có ký tự ghép Unicode" id="460bf254-a080-45ad-8e82-cb30d7f442b3" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B07 Content-Type JSON" time="0.003" classname="PoolBCheckoutB07DaChCoKyTGhepUnicode"/>
-    <testcase name="B07 HTTP status" time="0.003" classname="PoolBCheckoutB07DaChCoKyTGhepUnicode"/>
-    <testcase name="B07 Response schema" time="0.003" classname="PoolBCheckoutB07DaChCoKyTGhepUnicode"/>
-    <testcase name="B07 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB07DaChCoKyTGhepUnicode"/>
+  <testsuite name="Pool B - Checkout / B02 Địa chỉ tiếng Việt" id="478f4da1-27ca-40f9-9c60-f300337d8d64" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="B02 Content-Type JSON" time="0.004" classname="PoolBCheckoutB02DaChTingVit"/>
+    <testcase name="B02 HTTP status" time="0.004" classname="PoolBCheckoutB02DaChTingVit"/>
+    <testcase name="B02 Response schema" time="0.004" classname="PoolBCheckoutB02DaChTingVit"/>
+    <testcase name="B02 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB02DaChTingVit"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B08 Địa chỉ có dấu nháy trong tên đường" id="16633ea3-2b03-4f46-811e-c7f19ff57c3f" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.004">
+  <testsuite name="Pool B - Checkout / B03 Địa chỉ có số nhà lẻ" id="e0591670-a4f0-4bd6-93e4-62dc0e37d118" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="B03 Content-Type JSON" time="0.004" classname="PoolBCheckoutB03DaChCoSNhaL"/>
+    <testcase name="B03 HTTP status" time="0.004" classname="PoolBCheckoutB03DaChCoSNhaL"/>
+    <testcase name="B03 Response schema" time="0.004" classname="PoolBCheckoutB03DaChCoSNhaL"/>
+    <testcase name="B03 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB03DaChCoSNhaL"/>
+  </testsuite>
+  <testsuite name="Pool B - Checkout / B04 Địa chỉ có hẻm" id="7506f4c7-9087-4c10-934f-158c748fdf2c" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="B04 Content-Type JSON" time="0.004" classname="PoolBCheckoutB04DaChCoHm"/>
+    <testcase name="B04 HTTP status" time="0.004" classname="PoolBCheckoutB04DaChCoHm"/>
+    <testcase name="B04 Response schema" time="0.004" classname="PoolBCheckoutB04DaChCoHm"/>
+    <testcase name="B04 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB04DaChCoHm"/>
+  </testsuite>
+  <testsuite name="Pool B - Checkout / B05 Địa chỉ có tầng và căn hộ" id="95d5ffe6-b1ed-43bf-9bb6-e9f1333e4140" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.005">
+    <testcase name="B05 Content-Type JSON" time="0.005" classname="PoolBCheckoutB05DaChCoTngVaCanH"/>
+    <testcase name="B05 HTTP status" time="0.005" classname="PoolBCheckoutB05DaChCoTngVaCanH"/>
+    <testcase name="B05 Response schema" time="0.005" classname="PoolBCheckoutB05DaChCoTngVaCanH"/>
+    <testcase name="B05 Order persists for member, pending" time="0.005" classname="PoolBCheckoutB05DaChCoTngVaCanH"/>
+  </testsuite>
+  <testsuite name="Pool B - Checkout / B06 Địa chỉ có nhiều thành phần" id="f751ed14-8d04-46f4-832c-73e20ad685cd" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="B06 Content-Type JSON" time="0.004" classname="PoolBCheckoutB06DaChCoNhiuThanhPhn"/>
+    <testcase name="B06 HTTP status" time="0.004" classname="PoolBCheckoutB06DaChCoNhiuThanhPhn"/>
+    <testcase name="B06 Response schema" time="0.004" classname="PoolBCheckoutB06DaChCoNhiuThanhPhn"/>
+    <testcase name="B06 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB06DaChCoNhiuThanhPhn"/>
+  </testsuite>
+  <testsuite name="Pool B - Checkout / B07 Địa chỉ có ký tự ghép Unicode" id="c326e558-e127-459d-81be-c89c3deba1ed" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="B07 Content-Type JSON" time="0.004" classname="PoolBCheckoutB07DaChCoKyTGhepUnicode"/>
+    <testcase name="B07 HTTP status" time="0.004" classname="PoolBCheckoutB07DaChCoKyTGhepUnicode"/>
+    <testcase name="B07 Response schema" time="0.004" classname="PoolBCheckoutB07DaChCoKyTGhepUnicode"/>
+    <testcase name="B07 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB07DaChCoKyTGhepUnicode"/>
+  </testsuite>
+  <testsuite name="Pool B - Checkout / B08 Địa chỉ có dấu nháy trong tên đường" id="8e1ebc52-2ea7-4aae-bb05-752251e84644" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
     <testcase name="B08 Content-Type JSON" time="0.004" classname="PoolBCheckoutB08DaChCoDuNhayTrongTenDng"/>
     <testcase name="B08 HTTP status" time="0.004" classname="PoolBCheckoutB08DaChCoDuNhayTrongTenDng"/>
     <testcase name="B08 Response schema" time="0.004" classname="PoolBCheckoutB08DaChCoDuNhayTrongTenDng"/>
     <testcase name="B08 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB08DaChCoDuNhayTrongTenDng"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B09 Địa chỉ có dấu gạch ngang" id="bb167b48-a8ba-4972-8609-30691ffd0152" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B09 Content-Type JSON" time="0.003" classname="PoolBCheckoutB09DaChCoDuGchNgang"/>
-    <testcase name="B09 HTTP status" time="0.003" classname="PoolBCheckoutB09DaChCoDuGchNgang"/>
-    <testcase name="B09 Response schema" time="0.003" classname="PoolBCheckoutB09DaChCoDuGchNgang"/>
-    <testcase name="B09 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB09DaChCoDuGchNgang"/>
+  <testsuite name="Pool B - Checkout / B09 Địa chỉ có dấu gạch ngang" id="5096a178-7fae-4ce1-b301-65badecb3805" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="B09 Content-Type JSON" time="0.004" classname="PoolBCheckoutB09DaChCoDuGchNgang"/>
+    <testcase name="B09 HTTP status" time="0.004" classname="PoolBCheckoutB09DaChCoDuGchNgang"/>
+    <testcase name="B09 Response schema" time="0.004" classname="PoolBCheckoutB09DaChCoDuGchNgang"/>
+    <testcase name="B09 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB09DaChCoDuGchNgang"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B10 Địa chỉ có ký hiệu căn hộ" id="e4dc415e-42ed-4d6e-bc59-46e515e1e988" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.002">
-    <testcase name="B10 Content-Type JSON" time="0.002" classname="PoolBCheckoutB10DaChCoKyHiuCanH"/>
-    <testcase name="B10 HTTP status" time="0.002" classname="PoolBCheckoutB10DaChCoKyHiuCanH"/>
-    <testcase name="B10 Response schema" time="0.002" classname="PoolBCheckoutB10DaChCoKyHiuCanH"/>
-    <testcase name="B10 Order persists for member, pending" time="0.002" classname="PoolBCheckoutB10DaChCoKyHiuCanH"/>
+  <testsuite name="Pool B - Checkout / B10 Địa chỉ có ký hiệu căn hộ" id="d1495ec9-2c91-4ba3-a09d-1a6761312c79" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.008">
+    <testcase name="B10 Content-Type JSON" time="0.008" classname="PoolBCheckoutB10DaChCoKyHiuCanH"/>
+    <testcase name="B10 HTTP status" time="0.008" classname="PoolBCheckoutB10DaChCoKyHiuCanH"/>
+    <testcase name="B10 Response schema" time="0.008" classname="PoolBCheckoutB10DaChCoKyHiuCanH"/>
+    <testcase name="B10 Order persists for member, pending" time="0.008" classname="PoolBCheckoutB10DaChCoKyHiuCanH"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B11 Địa chỉ quốc tế viết Latin" id="37bef641-8154-4aac-8cc8-f17713a133af" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.002">
+  <testsuite name="Pool B - Checkout / B11 Địa chỉ quốc tế viết Latin" id="18162be4-b7f3-4fc7-9783-619d3feef10d" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.002">
     <testcase name="B11 Content-Type JSON" time="0.002" classname="PoolBCheckoutB11DaChQucTVitLatin"/>
     <testcase name="B11 HTTP status" time="0.002" classname="PoolBCheckoutB11DaChQucTVitLatin"/>
     <testcase name="B11 Response schema" time="0.002" classname="PoolBCheckoutB11DaChQucTVitLatin"/>
     <testcase name="B11 Order persists for member, pending" time="0.002" classname="PoolBCheckoutB11DaChQucTVitLatin"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B12 Địa chỉ quốc tế nhiều bảng chữ" id="acfa9576-3664-4ef3-a5f7-6842f51501ac" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B12 Content-Type JSON" time="0.003" classname="PoolBCheckoutB12DaChQucTNhiuBngCh"/>
-    <testcase name="B12 HTTP status" time="0.003" classname="PoolBCheckoutB12DaChQucTNhiuBngCh"/>
-    <testcase name="B12 Response schema" time="0.003" classname="PoolBCheckoutB12DaChQucTNhiuBngCh"/>
-    <testcase name="B12 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB12DaChQucTNhiuBngCh"/>
+  <testsuite name="Pool B - Checkout / B12 Địa chỉ quốc tế nhiều bảng chữ" id="6028e5cc-f53d-4218-9f66-2efaed8f3c4e" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="B12 Content-Type JSON" time="0.004" classname="PoolBCheckoutB12DaChQucTNhiuBngCh"/>
+    <testcase name="B12 HTTP status" time="0.004" classname="PoolBCheckoutB12DaChQucTNhiuBngCh"/>
+    <testcase name="B12 Response schema" time="0.004" classname="PoolBCheckoutB12DaChQucTNhiuBngCh"/>
+    <testcase name="B12 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB12DaChQucTNhiuBngCh"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B13 Địa chỉ chỉ gồm tên điểm nhận và số" id="995d2483-f3fd-4adf-9619-be187f32e81d" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool B - Checkout / B13 Địa chỉ chỉ gồm tên điểm nhận và số" id="3e985ca3-d26a-4da3-b0bc-f37c6181d45c" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
     <testcase name="B13 Content-Type JSON" time="0.003" classname="PoolBCheckoutB13DaChChGmTenDimNhnVaS"/>
     <testcase name="B13 HTTP status" time="0.003" classname="PoolBCheckoutB13DaChChGmTenDimNhnVaS"/>
     <testcase name="B13 Response schema" time="0.003" classname="PoolBCheckoutB13DaChChGmTenDimNhnVaS"/>
     <testcase name="B13 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB13DaChChGmTenDimNhnVaS"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B14 Địa chỉ dài nhiều thành phần" id="fabbba5a-0636-4571-85ba-3ecfa95af07b" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B14 Content-Type JSON" time="0.003" classname="PoolBCheckoutB14DaChDaiNhiuThanhPhn"/>
-    <testcase name="B14 HTTP status" time="0.003" classname="PoolBCheckoutB14DaChDaiNhiuThanhPhn"/>
-    <testcase name="B14 Response schema" time="0.003" classname="PoolBCheckoutB14DaChDaiNhiuThanhPhn"/>
-    <testcase name="B14 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB14DaChDaiNhiuThanhPhn"/>
+  <testsuite name="Pool B - Checkout / B14 Địa chỉ dài nhiều thành phần" id="95b4d412-7939-48fd-aae3-9d65a822f10c" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.005">
+    <testcase name="B14 Content-Type JSON" time="0.005" classname="PoolBCheckoutB14DaChDaiNhiuThanhPhn"/>
+    <testcase name="B14 HTTP status" time="0.005" classname="PoolBCheckoutB14DaChDaiNhiuThanhPhn"/>
+    <testcase name="B14 Response schema" time="0.005" classname="PoolBCheckoutB14DaChDaiNhiuThanhPhn"/>
+    <testcase name="B14 Order persists for member, pending" time="0.005" classname="PoolBCheckoutB14DaChDaiNhiuThanhPhn"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B15 Số nhà có khoảng trắng nội bộ" id="3050df74-1f82-4f40-9be3-0939a510a734" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.002">
-    <testcase name="B15 Content-Type JSON" time="0.002" classname="PoolBCheckoutB15SNhaCoKhongTrngNiB"/>
-    <testcase name="B15 HTTP status" time="0.002" classname="PoolBCheckoutB15SNhaCoKhongTrngNiB"/>
-    <testcase name="B15 Response schema" time="0.002" classname="PoolBCheckoutB15SNhaCoKhongTrngNiB"/>
-    <testcase name="B15 Order persists for member, pending" time="0.002" classname="PoolBCheckoutB15SNhaCoKhongTrngNiB"/>
+  <testsuite name="Pool B - Checkout / B15 Số nhà có khoảng trắng nội bộ" id="70fcdfd4-7236-4231-9453-ac8a288db053" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="B15 Content-Type JSON" time="0.003" classname="PoolBCheckoutB15SNhaCoKhongTrngNiB"/>
+    <testcase name="B15 HTTP status" time="0.003" classname="PoolBCheckoutB15SNhaCoKhongTrngNiB"/>
+    <testcase name="B15 Response schema" time="0.003" classname="PoolBCheckoutB15SNhaCoKhongTrngNiB"/>
+    <testcase name="B15 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB15SNhaCoKhongTrngNiB"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B16 Một sản phẩm giá thấp" id="4a493d39-126f-430d-b1a5-25d2d2074119" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool B - Checkout / B16 Một sản phẩm giá thấp" id="d686fc74-8848-4278-90c8-e72558240eb2" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
     <testcase name="B16 Content-Type JSON" time="0.003" classname="PoolBCheckoutB16MtSnPhmGiaThp"/>
     <testcase name="B16 HTTP status" time="0.003" classname="PoolBCheckoutB16MtSnPhmGiaThp"/>
     <testcase name="B16 Response schema" time="0.003" classname="PoolBCheckoutB16MtSnPhmGiaThp"/>
     <testcase name="B16 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB16MtSnPhmGiaThp"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B17 Một sản phẩm giá cao" id="afbffdad-90a8-4aa5-9d23-0e4734d75e25" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.002">
-    <testcase name="B17 Content-Type JSON" time="0.002" classname="PoolBCheckoutB17MtSnPhmGiaCao"/>
-    <testcase name="B17 HTTP status" time="0.002" classname="PoolBCheckoutB17MtSnPhmGiaCao"/>
-    <testcase name="B17 Response schema" time="0.002" classname="PoolBCheckoutB17MtSnPhmGiaCao"/>
-    <testcase name="B17 Order persists for member, pending" time="0.002" classname="PoolBCheckoutB17MtSnPhmGiaCao"/>
+  <testsuite name="Pool B - Checkout / B17 Một sản phẩm giá cao" id="280092ba-371a-458b-8a7b-84c6de617799" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="B17 Content-Type JSON" time="0.003" classname="PoolBCheckoutB17MtSnPhmGiaCao"/>
+    <testcase name="B17 HTTP status" time="0.003" classname="PoolBCheckoutB17MtSnPhmGiaCao"/>
+    <testcase name="B17 Response schema" time="0.003" classname="PoolBCheckoutB17MtSnPhmGiaCao"/>
+    <testcase name="B17 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB17MtSnPhmGiaCao"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B18 Số lượng hai của một sản phẩm" id="707f2ece-7207-4b8c-8f02-1617ba97a3e8" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.002">
-    <testcase name="B18 Content-Type JSON" time="0.002" classname="PoolBCheckoutB18SLngHaiCaMtSnPhm"/>
-    <testcase name="B18 HTTP status" time="0.002" classname="PoolBCheckoutB18SLngHaiCaMtSnPhm"/>
-    <testcase name="B18 Response schema" time="0.002" classname="PoolBCheckoutB18SLngHaiCaMtSnPhm"/>
-    <testcase name="B18 Order persists for member, pending" time="0.002" classname="PoolBCheckoutB18SLngHaiCaMtSnPhm"/>
+  <testsuite name="Pool B - Checkout / B18 Số lượng hai của một sản phẩm" id="6f1785a7-09b3-495d-98f3-52c8bf3129ac" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="B18 Content-Type JSON" time="0.004" classname="PoolBCheckoutB18SLngHaiCaMtSnPhm"/>
+    <testcase name="B18 HTTP status" time="0.004" classname="PoolBCheckoutB18SLngHaiCaMtSnPhm"/>
+    <testcase name="B18 Response schema" time="0.004" classname="PoolBCheckoutB18SLngHaiCaMtSnPhm"/>
+    <testcase name="B18 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB18SLngHaiCaMtSnPhm"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B19 Số lượng năm của một sản phẩm" id="8e3ca04d-7542-4dfb-ab3b-50c6c4cb4eb7" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.002">
-    <testcase name="B19 Content-Type JSON" time="0.002" classname="PoolBCheckoutB19SLngNamCaMtSnPhm"/>
-    <testcase name="B19 HTTP status" time="0.002" classname="PoolBCheckoutB19SLngNamCaMtSnPhm"/>
-    <testcase name="B19 Response schema" time="0.002" classname="PoolBCheckoutB19SLngNamCaMtSnPhm"/>
-    <testcase name="B19 Order persists for member, pending" time="0.002" classname="PoolBCheckoutB19SLngNamCaMtSnPhm"/>
+  <testsuite name="Pool B - Checkout / B19 Số lượng năm của một sản phẩm" id="3ad7686a-b506-4a25-a294-a9267d7ce3e2" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="B19 Content-Type JSON" time="0.003" classname="PoolBCheckoutB19SLngNamCaMtSnPhm"/>
+    <testcase name="B19 HTTP status" time="0.003" classname="PoolBCheckoutB19SLngNamCaMtSnPhm"/>
+    <testcase name="B19 Response schema" time="0.003" classname="PoolBCheckoutB19SLngNamCaMtSnPhm"/>
+    <testcase name="B19 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB19SLngNamCaMtSnPhm"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B20 Hai SKU, mỗi SKU một đơn vị" id="31dcd76a-27a4-41fe-a17f-bc8d17af51c6" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.004">
+  <testsuite name="Pool B - Checkout / B20 Hai SKU, mỗi SKU một đơn vị" id="f677da97-69ab-40cf-86ad-b417f884282c" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
     <testcase name="B20 Content-Type JSON" time="0.004" classname="PoolBCheckoutB20HaiSkuMiSkuMtDnV"/>
     <testcase name="B20 HTTP status" time="0.004" classname="PoolBCheckoutB20HaiSkuMiSkuMtDnV"/>
     <testcase name="B20 Response schema" time="0.004" classname="PoolBCheckoutB20HaiSkuMiSkuMtDnV"/>
     <testcase name="B20 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB20HaiSkuMiSkuMtDnV"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B21 Hai SKU có số lượng khác nhau" id="6de59be2-21c2-4f23-ae05-b2edd4bc55be" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.002">
-    <testcase name="B21 Content-Type JSON" time="0.002" classname="PoolBCheckoutB21HaiSkuCoSLngKhacNhau"/>
-    <testcase name="B21 HTTP status" time="0.002" classname="PoolBCheckoutB21HaiSkuCoSLngKhacNhau"/>
-    <testcase name="B21 Response schema" time="0.002" classname="PoolBCheckoutB21HaiSkuCoSLngKhacNhau"/>
-    <testcase name="B21 Order persists for member, pending" time="0.002" classname="PoolBCheckoutB21HaiSkuCoSLngKhacNhau"/>
+  <testsuite name="Pool B - Checkout / B21 Hai SKU có số lượng khác nhau" id="079b8599-34e7-4dfb-acf4-269478937b6b" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="B21 Content-Type JSON" time="0.004" classname="PoolBCheckoutB21HaiSkuCoSLngKhacNhau"/>
+    <testcase name="B21 HTTP status" time="0.004" classname="PoolBCheckoutB21HaiSkuCoSLngKhacNhau"/>
+    <testcase name="B21 Response schema" time="0.004" classname="PoolBCheckoutB21HaiSkuCoSLngKhacNhau"/>
+    <testcase name="B21 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB21HaiSkuCoSLngKhacNhau"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B22 Ba SKU, mỗi SKU một đơn vị" id="086daec2-d290-46ad-abee-8b3cd595fe61" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B22 Content-Type JSON" time="0.003" classname="PoolBCheckoutB22BaSkuMiSkuMtDnV"/>
-    <testcase name="B22 HTTP status" time="0.003" classname="PoolBCheckoutB22BaSkuMiSkuMtDnV"/>
-    <testcase name="B22 Response schema" time="0.003" classname="PoolBCheckoutB22BaSkuMiSkuMtDnV"/>
-    <testcase name="B22 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB22BaSkuMiSkuMtDnV"/>
+  <testsuite name="Pool B - Checkout / B22 Ba SKU, mỗi SKU một đơn vị" id="73c5f086-53ae-469c-b5b6-47b7b2f2f46a" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.006">
+    <testcase name="B22 Content-Type JSON" time="0.006" classname="PoolBCheckoutB22BaSkuMiSkuMtDnV"/>
+    <testcase name="B22 HTTP status" time="0.006" classname="PoolBCheckoutB22BaSkuMiSkuMtDnV"/>
+    <testcase name="B22 Response schema" time="0.006" classname="PoolBCheckoutB22BaSkuMiSkuMtDnV"/>
+    <testcase name="B22 Order persists for member, pending" time="0.006" classname="PoolBCheckoutB22BaSkuMiSkuMtDnV"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B23 Ba SKU có số lượng khác nhau" id="4f315b0c-3a5b-4df6-97c6-d332338610c2" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.004">
+  <testsuite name="Pool B - Checkout / B23 Ba SKU có số lượng khác nhau" id="139b0178-23e9-4e1a-b01c-ac8efb5a5128" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
     <testcase name="B23 Content-Type JSON" time="0.004" classname="PoolBCheckoutB23BaSkuCoSLngKhacNhau"/>
     <testcase name="B23 HTTP status" time="0.004" classname="PoolBCheckoutB23BaSkuCoSLngKhacNhau"/>
     <testcase name="B23 Response schema" time="0.004" classname="PoolBCheckoutB23BaSkuCoSLngKhacNhau"/>
     <testcase name="B23 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB23BaSkuCoSLngKhacNhau"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B24 Hai dòng giỏ cùng SKU" id="692238ff-9e6d-4b3c-b02c-336173f355d5" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.004">
-    <testcase name="B24 Content-Type JSON" time="0.004" classname="PoolBCheckoutB24HaiDongGiCungSku"/>
-    <testcase name="B24 HTTP status" time="0.004" classname="PoolBCheckoutB24HaiDongGiCungSku"/>
-    <testcase name="B24 Response schema" time="0.004" classname="PoolBCheckoutB24HaiDongGiCungSku"/>
-    <testcase name="B24 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB24HaiDongGiCungSku"/>
+  <testsuite name="Pool B - Checkout / B24 Hai dòng giỏ cùng SKU" id="64354422-5f27-4198-9314-6d62d865c530" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.005">
+    <testcase name="B24 Content-Type JSON" time="0.005" classname="PoolBCheckoutB24HaiDongGiCungSku"/>
+    <testcase name="B24 HTTP status" time="0.005" classname="PoolBCheckoutB24HaiDongGiCungSku"/>
+    <testcase name="B24 Response schema" time="0.005" classname="PoolBCheckoutB24HaiDongGiCungSku"/>
+    <testcase name="B24 Order persists for member, pending" time="0.005" classname="PoolBCheckoutB24HaiDongGiCungSku"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B25 Thứ tự SKU trong giỏ đảo ngược" id="9a6b8b80-1295-41ed-a68c-94fc27c41422" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B25 Content-Type JSON" time="0.003" classname="PoolBCheckoutB25ThTSkuTrongGiDoNgc"/>
-    <testcase name="B25 HTTP status" time="0.003" classname="PoolBCheckoutB25ThTSkuTrongGiDoNgc"/>
-    <testcase name="B25 Response schema" time="0.003" classname="PoolBCheckoutB25ThTSkuTrongGiDoNgc"/>
-    <testcase name="B25 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB25ThTSkuTrongGiDoNgc"/>
+  <testsuite name="Pool B - Checkout / B25 Thứ tự SKU trong giỏ đảo ngược" id="312d5161-22e7-4c40-ba53-3f08c55442da" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.006">
+    <testcase name="B25 Content-Type JSON" time="0.006" classname="PoolBCheckoutB25ThTSkuTrongGiDoNgc"/>
+    <testcase name="B25 HTTP status" time="0.006" classname="PoolBCheckoutB25ThTSkuTrongGiDoNgc"/>
+    <testcase name="B25 Response schema" time="0.006" classname="PoolBCheckoutB25ThTSkuTrongGiDoNgc"/>
+    <testcase name="B25 Order persists for member, pending" time="0.006" classname="PoolBCheckoutB25ThTSkuTrongGiDoNgc"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B26 Giỏ hỗn hợp gồm SKU thứ tư" id="151293b5-ab9e-4d6c-b423-1f14ca900840" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B26 Content-Type JSON" time="0.003" classname="PoolBCheckoutB26GiHnHpGmSkuThT"/>
-    <testcase name="B26 HTTP status" time="0.003" classname="PoolBCheckoutB26GiHnHpGmSkuThT"/>
-    <testcase name="B26 Response schema" time="0.003" classname="PoolBCheckoutB26GiHnHpGmSkuThT"/>
-    <testcase name="B26 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB26GiHnHpGmSkuThT"/>
+  <testsuite name="Pool B - Checkout / B26 Giỏ hỗn hợp gồm SKU thứ tư" id="cdc88561-3f1b-422d-9984-2a2cc1d26687" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.006">
+    <testcase name="B26 Content-Type JSON" time="0.006" classname="PoolBCheckoutB26GiHnHpGmSkuThT"/>
+    <testcase name="B26 HTTP status" time="0.006" classname="PoolBCheckoutB26GiHnHpGmSkuThT"/>
+    <testcase name="B26 Response schema" time="0.006" classname="PoolBCheckoutB26GiHnHpGmSkuThT"/>
+    <testcase name="B26 Order persists for member, pending" time="0.006" classname="PoolBCheckoutB26GiHnHpGmSkuThT"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B27 Một SKU khác danh mục đầu tiên" id="7f04e7bb-83db-48d0-8792-ed43516a8f38" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B27 Content-Type JSON" time="0.003" classname="PoolBCheckoutB27MtSkuKhacDanhMcDuTien"/>
-    <testcase name="B27 HTTP status" time="0.003" classname="PoolBCheckoutB27MtSkuKhacDanhMcDuTien"/>
-    <testcase name="B27 Response schema" time="0.003" classname="PoolBCheckoutB27MtSkuKhacDanhMcDuTien"/>
-    <testcase name="B27 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB27MtSkuKhacDanhMcDuTien"/>
+  <testsuite name="Pool B - Checkout / B27 Một SKU khác danh mục đầu tiên" id="b1d5731d-0dc4-4cee-bed7-997dedf041c7" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.006">
+    <testcase name="B27 Content-Type JSON" time="0.006" classname="PoolBCheckoutB27MtSkuKhacDanhMcDuTien"/>
+    <testcase name="B27 HTTP status" time="0.006" classname="PoolBCheckoutB27MtSkuKhacDanhMcDuTien"/>
+    <testcase name="B27 Response schema" time="0.006" classname="PoolBCheckoutB27MtSkuKhacDanhMcDuTien"/>
+    <testcase name="B27 Order persists for member, pending" time="0.006" classname="PoolBCheckoutB27MtSkuKhacDanhMcDuTien"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B28 Checkout thiếu Authorization" id="7b63d5ab-262a-4c54-8a2c-1256d4208cc5" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool B - Checkout / B28 Checkout thiếu Authorization" id="02db253c-abdb-460d-bb95-e1f7b7c8a56c" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="B28 Content-Type JSON" time="0.003" classname="PoolBCheckoutB28CheckoutThiuAuthorization"/>
     <testcase name="B28 HTTP status" time="0.003" classname="PoolBCheckoutB28CheckoutThiuAuthorization"/>
     <testcase name="B28 Response schema" time="0.003" classname="PoolBCheckoutB28CheckoutThiuAuthorization"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B29 Checkout gửi Bearer rỗng" id="6d73238c-0599-4f1f-b7fa-bb78590fb240" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.002">
-    <testcase name="B29 Content-Type JSON" time="0.002" classname="PoolBCheckoutB29CheckoutGiBearerRng"/>
-    <testcase name="B29 HTTP status" time="0.002" classname="PoolBCheckoutB29CheckoutGiBearerRng"/>
-    <testcase name="B29 Response schema" time="0.002" classname="PoolBCheckoutB29CheckoutGiBearerRng"/>
+  <testsuite name="Pool B - Checkout / B29 Checkout gửi Bearer rỗng" id="e60a58b1-d267-46bc-b86d-8fb087da450b" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="B29 Content-Type JSON" time="0.003" classname="PoolBCheckoutB29CheckoutGiBearerRng"/>
+    <testcase name="B29 HTTP status" time="0.003" classname="PoolBCheckoutB29CheckoutGiBearerRng"/>
+    <testcase name="B29 Response schema" time="0.003" classname="PoolBCheckoutB29CheckoutGiBearerRng"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B30 Checkout gửi token không hợp lệ" id="97e9f0db-9f04-4c29-9492-ef3c1d09cdb5" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool B - Checkout / B30 Checkout gửi token không hợp lệ" id="0b806810-a47e-4a27-a912-2a0c621dc0dc" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="B30 Content-Type JSON" time="0.003" classname="PoolBCheckoutB30CheckoutGiTokenKhongHpL"/>
     <testcase name="B30 HTTP status" time="0.003" classname="PoolBCheckoutB30CheckoutGiTokenKhongHpL"/>
     <testcase name="B30 Response schema" time="0.003" classname="PoolBCheckoutB30CheckoutGiTokenKhongHpL"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B31 Checkout mang credential thông thường" id="f3c11417-8b07-4829-a314-8f3019c73e4b" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.004">
+  <testsuite name="Pool B - Checkout / B31 Checkout mang credential thông thường" id="66bf4e2e-41ef-4ca5-8229-e7c41859fe12" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
     <testcase name="B31 Content-Type JSON" time="0.004" classname="PoolBCheckoutB31CheckoutMangCredentialThongThng"/>
     <testcase name="B31 HTTP status" time="0.004" classname="PoolBCheckoutB31CheckoutMangCredentialThongThng"/>
     <testcase name="B31 Response schema" time="0.004" classname="PoolBCheckoutB31CheckoutMangCredentialThongThng"/>
     <testcase name="B31 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB31CheckoutMangCredentialThongThng"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B32 Lịch sử có đúng một order sau checkout" id="ffba7267-81d1-4481-bbbe-84482261a576" timestamp="2026-11-30T05:58:06.256Z" tests="5" failures="0" errors="0" time="0.003">
-    <testcase name="B32 Content-Type JSON" time="0.003" classname="PoolBCheckoutB32LchSCoDungMtOrderSauCheckout"/>
-    <testcase name="B32 HTTP status" time="0.003" classname="PoolBCheckoutB32LchSCoDungMtOrderSauCheckout"/>
-    <testcase name="B32 Response schema" time="0.003" classname="PoolBCheckoutB32LchSCoDungMtOrderSauCheckout"/>
-    <testcase name="B32 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB32LchSCoDungMtOrderSauCheckout"/>
-    <testcase name="B32 Exactly one order" time="0.003" classname="PoolBCheckoutB32LchSCoDungMtOrderSauCheckout"/>
+  <testsuite name="Pool B - Checkout / B32 Lịch sử có đúng một order sau checkout" id="8127a6aa-cd55-4c99-bef0-199320498ccd" timestamp="2026-12-08T09:45:14.226Z" tests="5" failures="0" errors="0" time="0.004">
+    <testcase name="B32 Content-Type JSON" time="0.004" classname="PoolBCheckoutB32LchSCoDungMtOrderSauCheckout"/>
+    <testcase name="B32 HTTP status" time="0.004" classname="PoolBCheckoutB32LchSCoDungMtOrderSauCheckout"/>
+    <testcase name="B32 Response schema" time="0.004" classname="PoolBCheckoutB32LchSCoDungMtOrderSauCheckout"/>
+    <testcase name="B32 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB32LchSCoDungMtOrderSauCheckout"/>
+    <testcase name="B32 Exactly one order" time="0.004" classname="PoolBCheckoutB32LchSCoDungMtOrderSauCheckout"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B33 Phản hồi checkout có orderId JSON" id="8ee333b5-8c6a-440f-a449-ded40bfb9ac2" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool B - Checkout / B33 Phản hồi checkout có orderId JSON" id="22c3f73a-75ce-4e37-8ea5-e0f88ec9c33f" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
     <testcase name="B33 Content-Type JSON" time="0.003" classname="PoolBCheckoutB33PhnHiCheckoutCoOrderIdJson"/>
     <testcase name="B33 HTTP status" time="0.003" classname="PoolBCheckoutB33PhnHiCheckoutCoOrderIdJson"/>
     <testcase name="B33 Response schema" time="0.003" classname="PoolBCheckoutB33PhnHiCheckoutCoOrderIdJson"/>
     <testcase name="B33 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB33PhnHiCheckoutCoOrderIdJson"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B34 Giỏ hàng rỗng sau checkout thành công" id="fe526bb0-effa-46fe-a982-48830d817f24" timestamp="2026-11-30T05:58:06.256Z" tests="5" failures="0" errors="0" time="0.003">
-    <testcase name="B34 Content-Type JSON" time="0.003" classname="PoolBCheckoutB34GiHangRngSauCheckoutThanhCong"/>
-    <testcase name="B34 HTTP status" time="0.003" classname="PoolBCheckoutB34GiHangRngSauCheckoutThanhCong"/>
-    <testcase name="B34 Response schema" time="0.003" classname="PoolBCheckoutB34GiHangRngSauCheckoutThanhCong"/>
-    <testcase name="B34 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB34GiHangRngSauCheckoutThanhCong"/>
-    <testcase name="B34 Cart emptied" time="0.003" classname="PoolBCheckoutB34GiHangRngSauCheckoutThanhCong"/>
+  <testsuite name="Pool B - Checkout / B34 Giỏ hàng rỗng sau checkout thành công" id="9c9cf41d-f60b-4717-9e0b-c4e953dd0dbc" timestamp="2026-12-08T09:45:14.226Z" tests="5" failures="0" errors="0" time="0.004">
+    <testcase name="B34 Content-Type JSON" time="0.004" classname="PoolBCheckoutB34GiHangRngSauCheckoutThanhCong"/>
+    <testcase name="B34 HTTP status" time="0.004" classname="PoolBCheckoutB34GiHangRngSauCheckoutThanhCong"/>
+    <testcase name="B34 Response schema" time="0.004" classname="PoolBCheckoutB34GiHangRngSauCheckoutThanhCong"/>
+    <testcase name="B34 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB34GiHangRngSauCheckoutThanhCong"/>
+    <testcase name="B34 Cart emptied" time="0.004" classname="PoolBCheckoutB34GiHangRngSauCheckoutThanhCong"/>
   </testsuite>
-  <testsuite name="Pool B - Checkout / B35 Mỗi đơn liên kết đúng tài khoản đặt hàng" id="06a3f256-6c0b-4971-8fbf-facd2ecbc9ff" timestamp="2026-11-30T05:58:06.256Z" tests="4" failures="0" errors="0" time="0.003">
-    <testcase name="B35 Content-Type JSON" time="0.003" classname="PoolBCheckoutB35MiDnLienKtDungTaiKhonDtHang"/>
-    <testcase name="B35 HTTP status" time="0.003" classname="PoolBCheckoutB35MiDnLienKtDungTaiKhonDtHang"/>
-    <testcase name="B35 Response schema" time="0.003" classname="PoolBCheckoutB35MiDnLienKtDungTaiKhonDtHang"/>
-    <testcase name="B35 Order persists for member, pending" time="0.003" classname="PoolBCheckoutB35MiDnLienKtDungTaiKhonDtHang"/>
+  <testsuite name="Pool B - Checkout / B35 Mỗi đơn liên kết đúng tài khoản đặt hàng" id="36c6185e-98a4-4866-84ab-7591515bfba9" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="B35 Content-Type JSON" time="0.004" classname="PoolBCheckoutB35MiDnLienKtDungTaiKhonDtHang"/>
+    <testcase name="B35 HTTP status" time="0.004" classname="PoolBCheckoutB35MiDnLienKtDungTaiKhonDtHang"/>
+    <testcase name="B35 Response schema" time="0.004" classname="PoolBCheckoutB35MiDnLienKtDungTaiKhonDtHang"/>
+    <testcase name="B35 Order persists for member, pending" time="0.004" classname="PoolBCheckoutB35MiDnLienKtDungTaiKhonDtHang"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C01 pending → pending" id="7d3d36d1-b470-4d44-bcd4-e08715d8e699" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
-    <testcase name="C01 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC01PendingPending"/>
-    <testcase name="C01 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC01PendingPending"/>
-    <testcase name="C01 Response schema" time="0.004" classname="PoolCAdminOrderStatusC01PendingPending"/>
+  <testsuite name="Pool B - Checkout / B-H01 Giả mạo total_amount = 1 nhỏ hơn giá trị giỏ hàng" id="d0f3dc94-7aa7-4017-9cb7-003bbc548464" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="B-H01 Content-Type JSON" time="0.003" classname="PoolBCheckoutBH01GiMoTotalAmount1NhHnGiaTrGiHang"/>
+    <testcase name="B-H01 HTTP status" time="0.003" classname="PoolBCheckoutBH01GiMoTotalAmount1NhHnGiaTrGiHang"/>
+    <testcase name="B-H01 Response schema" time="0.003" classname="PoolBCheckoutBH01GiMoTotalAmount1NhHnGiaTrGiHang"/>
+    <testcase name="B-H01 Order persists for member, pending" time="0.003" classname="PoolBCheckoutBH01GiMoTotalAmount1NhHnGiaTrGiHang"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C02 pending → confirmed" id="aa20eb27-1548-48ff-9e06-5ebc68f4f173" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.014">
-    <testcase name="C02 Content-Type JSON" time="0.014" classname="PoolCAdminOrderStatusC02PendingConfirmed"/>
-    <testcase name="C02 HTTP status" time="0.014" classname="PoolCAdminOrderStatusC02PendingConfirmed"/>
-    <testcase name="C02 Response schema" time="0.014" classname="PoolCAdminOrderStatusC02PendingConfirmed"/>
+  <testsuite name="Pool B - Checkout / B-H02 Giả mạo total_amount là số âm (-50000)" id="6deaf09f-2ec1-43c4-88cb-f4e3e0fdcc5c" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="B-H02 Content-Type JSON" time="0.004" classname="PoolBCheckoutBH02GiMoTotalAmountLaSAm50000"/>
+    <testcase name="B-H02 HTTP status" time="0.004" classname="PoolBCheckoutBH02GiMoTotalAmountLaSAm50000"/>
+    <testcase name="B-H02 Response schema" time="0.004" classname="PoolBCheckoutBH02GiMoTotalAmountLaSAm50000"/>
+    <testcase name="B-H02 Order persists for member, pending" time="0.004" classname="PoolBCheckoutBH02GiMoTotalAmountLaSAm50000"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C03 pending → shipping" id="718ebea6-7162-44e5-bc50-ad8ed611f19a" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
-    <testcase name="C03 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC03PendingShipping"/>
-    <testcase name="C03 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC03PendingShipping"/>
-    <testcase name="C03 Response schema" time="0.003" classname="PoolCAdminOrderStatusC03PendingShipping"/>
+  <testsuite name="Pool B - Checkout / B-H03 Checkout khi giỏ hàng rỗng" id="0c1e0328-6ecb-4da9-9bf0-4142a029383e" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.002">
+    <testcase name="B-H03 Content-Type JSON" time="0.002" classname="PoolBCheckoutBH03CheckoutKhiGiHangRng"/>
+    <testcase name="B-H03 HTTP status" time="0.002" classname="PoolBCheckoutBH03CheckoutKhiGiHangRng"/>
+    <testcase name="B-H03 Response schema" time="0.002" classname="PoolBCheckoutBH03CheckoutKhiGiHangRng"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C04 pending → delivered" id="d7ab01b1-0bae-4914-babe-e7fcd46764eb" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
-    <testcase name="C04 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC04PendingDelivered"/>
-    <testcase name="C04 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC04PendingDelivered"/>
-    <testcase name="C04 Response schema" time="0.003" classname="PoolCAdminOrderStatusC04PendingDelivered"/>
+  <testsuite name="Pool B - Checkout / B-H04 Checkout với shipping_address chuỗi rỗng" id="eb4aea55-8cfd-4abb-a042-868d1853ce7b" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.002">
+    <testcase name="B-H04 Content-Type JSON" time="0.002" classname="PoolBCheckoutBH04CheckoutViShippingAddressChuiRng"/>
+    <testcase name="B-H04 HTTP status" time="0.002" classname="PoolBCheckoutBH04CheckoutViShippingAddressChuiRng"/>
+    <testcase name="B-H04 Response schema" time="0.002" classname="PoolBCheckoutBH04CheckoutViShippingAddressChuiRng"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C05 pending → canceled" id="3223472d-3d3f-44f1-9e1d-d9802abf08b8" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.006">
-    <testcase name="C05 Content-Type JSON" time="0.006" classname="PoolCAdminOrderStatusC05PendingCanceled"/>
-    <testcase name="C05 HTTP status" time="0.006" classname="PoolCAdminOrderStatusC05PendingCanceled"/>
-    <testcase name="C05 Response schema" time="0.006" classname="PoolCAdminOrderStatusC05PendingCanceled"/>
+  <testsuite name="Pool B - Checkout / B-H05 Payload SQL Injection trong shipping_address" id="84d2d991-5146-4d55-81e1-89e80d4bbebc" timestamp="2026-12-08T09:45:14.226Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="B-H05 Content-Type JSON" time="0.003" classname="PoolBCheckoutBH05PayloadSqlInjectionTrongShippingAddress"/>
+    <testcase name="B-H05 HTTP status" time="0.003" classname="PoolBCheckoutBH05PayloadSqlInjectionTrongShippingAddress"/>
+    <testcase name="B-H05 Response schema" time="0.003" classname="PoolBCheckoutBH05PayloadSqlInjectionTrongShippingAddress"/>
+    <testcase name="B-H05 Order persists for member, pending" time="0.003" classname="PoolBCheckoutBH05PayloadSqlInjectionTrongShippingAddress"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C06 confirmed → pending" id="6d6f2bac-8bfe-48b8-9e63-38e6555102cd" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
-    <testcase name="C06 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC06ConfirmedPending"/>
-    <testcase name="C06 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC06ConfirmedPending"/>
-    <testcase name="C06 Response schema" time="0.004" classname="PoolCAdminOrderStatusC06ConfirmedPending"/>
+  <testsuite name="Pool C - Admin order status / C01 pending → pending" id="8d30c7d9-a7a8-438c-9821-f145001c7c0b" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C01 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC01PendingPending"/>
+    <testcase name="C01 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC01PendingPending"/>
+    <testcase name="C01 Response schema" time="0.003" classname="PoolCAdminOrderStatusC01PendingPending"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C07 confirmed → confirmed" id="510a65f0-473c-41e9-bd91-2333e02077d8" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
-    <testcase name="C07 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC07ConfirmedConfirmed"/>
-    <testcase name="C07 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC07ConfirmedConfirmed"/>
-    <testcase name="C07 Response schema" time="0.004" classname="PoolCAdminOrderStatusC07ConfirmedConfirmed"/>
+  <testsuite name="Pool C - Admin order status / C02 pending → confirmed" id="e5916b91-b8b1-4f8b-bfae-8402be1d13eb" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.010">
+    <testcase name="C02 Content-Type JSON" time="0.010" classname="PoolCAdminOrderStatusC02PendingConfirmed"/>
+    <testcase name="C02 HTTP status" time="0.010" classname="PoolCAdminOrderStatusC02PendingConfirmed"/>
+    <testcase name="C02 Response schema" time="0.010" classname="PoolCAdminOrderStatusC02PendingConfirmed"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C08 confirmed → shipping" id="3112829a-2b40-4578-8124-fb8be18aed87" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.008">
-    <testcase name="C08 Content-Type JSON" time="0.008" classname="PoolCAdminOrderStatusC08ConfirmedShipping"/>
-    <testcase name="C08 HTTP status" time="0.008" classname="PoolCAdminOrderStatusC08ConfirmedShipping"/>
-    <testcase name="C08 Response schema" time="0.008" classname="PoolCAdminOrderStatusC08ConfirmedShipping"/>
+  <testsuite name="Pool C - Admin order status / C03 pending → shipping" id="5b7dca1e-0334-46f4-90f8-388074e516ee" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
+    <testcase name="C03 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC03PendingShipping"/>
+    <testcase name="C03 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC03PendingShipping"/>
+    <testcase name="C03 Response schema" time="0.004" classname="PoolCAdminOrderStatusC03PendingShipping"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C09 confirmed → delivered" id="6d61ec25-ba62-4c65-a43b-db279673ba25" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool C - Admin order status / C04 pending → delivered" id="c2471d89-7c17-4a3d-acf6-829d9187c61f" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.005">
+    <testcase name="C04 Content-Type JSON" time="0.005" classname="PoolCAdminOrderStatusC04PendingDelivered"/>
+    <testcase name="C04 HTTP status" time="0.005" classname="PoolCAdminOrderStatusC04PendingDelivered"/>
+    <testcase name="C04 Response schema" time="0.005" classname="PoolCAdminOrderStatusC04PendingDelivered"/>
+  </testsuite>
+  <testsuite name="Pool C - Admin order status / C05 pending → canceled" id="d10102a6-a5fd-43b9-aa51-0abf0d1b42cd" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.010">
+    <testcase name="C05 Content-Type JSON" time="0.010" classname="PoolCAdminOrderStatusC05PendingCanceled"/>
+    <testcase name="C05 HTTP status" time="0.010" classname="PoolCAdminOrderStatusC05PendingCanceled"/>
+    <testcase name="C05 Response schema" time="0.010" classname="PoolCAdminOrderStatusC05PendingCanceled"/>
+  </testsuite>
+  <testsuite name="Pool C - Admin order status / C06 confirmed → pending" id="ae7e233f-d8db-4e87-8694-6868ff6a1ed1" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C06 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC06ConfirmedPending"/>
+    <testcase name="C06 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC06ConfirmedPending"/>
+    <testcase name="C06 Response schema" time="0.003" classname="PoolCAdminOrderStatusC06ConfirmedPending"/>
+  </testsuite>
+  <testsuite name="Pool C - Admin order status / C07 confirmed → confirmed" id="8dff211a-7ebd-4b85-aabb-3cdb0c1f40e9" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C07 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC07ConfirmedConfirmed"/>
+    <testcase name="C07 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC07ConfirmedConfirmed"/>
+    <testcase name="C07 Response schema" time="0.003" classname="PoolCAdminOrderStatusC07ConfirmedConfirmed"/>
+  </testsuite>
+  <testsuite name="Pool C - Admin order status / C08 confirmed → shipping" id="81fb1635-e736-4937-a978-e4ed8a6152d2" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.011">
+    <testcase name="C08 Content-Type JSON" time="0.011" classname="PoolCAdminOrderStatusC08ConfirmedShipping"/>
+    <testcase name="C08 HTTP status" time="0.011" classname="PoolCAdminOrderStatusC08ConfirmedShipping"/>
+    <testcase name="C08 Response schema" time="0.011" classname="PoolCAdminOrderStatusC08ConfirmedShipping"/>
+  </testsuite>
+  <testsuite name="Pool C - Admin order status / C09 confirmed → delivered" id="ccc9a637-e1fc-44f9-b114-40140058de2d" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="C09 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC09ConfirmedDelivered"/>
     <testcase name="C09 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC09ConfirmedDelivered"/>
     <testcase name="C09 Response schema" time="0.003" classname="PoolCAdminOrderStatusC09ConfirmedDelivered"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C10 confirmed → canceled" id="b679a8c6-175e-4d41-ad8f-fb39ba58699c" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.008">
-    <testcase name="C10 Content-Type JSON" time="0.008" classname="PoolCAdminOrderStatusC10ConfirmedCanceled"/>
-    <testcase name="C10 HTTP status" time="0.008" classname="PoolCAdminOrderStatusC10ConfirmedCanceled"/>
-    <testcase name="C10 Response schema" time="0.008" classname="PoolCAdminOrderStatusC10ConfirmedCanceled"/>
+  <testsuite name="Pool C - Admin order status / C10 confirmed → canceled" id="740b87ff-4220-4b06-a990-cf9f430f1be3" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.010">
+    <testcase name="C10 Content-Type JSON" time="0.010" classname="PoolCAdminOrderStatusC10ConfirmedCanceled"/>
+    <testcase name="C10 HTTP status" time="0.010" classname="PoolCAdminOrderStatusC10ConfirmedCanceled"/>
+    <testcase name="C10 Response schema" time="0.010" classname="PoolCAdminOrderStatusC10ConfirmedCanceled"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C11 shipping → pending" id="4a298527-d93b-4403-a08d-dc4fdbfa2b1e" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
+  <testsuite name="Pool C - Admin order status / C11 shipping → pending" id="be9238be-7964-434e-b396-987c463b826d" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
     <testcase name="C11 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC11ShippingPending"/>
     <testcase name="C11 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC11ShippingPending"/>
     <testcase name="C11 Response schema" time="0.004" classname="PoolCAdminOrderStatusC11ShippingPending"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C12 shipping → confirmed" id="e3447717-6458-4cc8-a582-b9cb1b6723e2" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool C - Admin order status / C12 shipping → confirmed" id="d5009956-3906-4cd1-b248-f908a9410e5a" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="C12 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC12ShippingConfirmed"/>
     <testcase name="C12 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC12ShippingConfirmed"/>
     <testcase name="C12 Response schema" time="0.003" classname="PoolCAdminOrderStatusC12ShippingConfirmed"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C13 shipping → shipping" id="fd92d88c-fa24-40fb-b5af-ee29f4007b63" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
+  <testsuite name="Pool C - Admin order status / C13 shipping → shipping" id="a24d5e36-f356-4533-baa2-93141bc2348f" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
     <testcase name="C13 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC13ShippingShipping"/>
     <testcase name="C13 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC13ShippingShipping"/>
     <testcase name="C13 Response schema" time="0.004" classname="PoolCAdminOrderStatusC13ShippingShipping"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C14 shipping → delivered" id="62f17b50-414e-4971-8977-63d071292abe" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.014">
-    <testcase name="C14 Content-Type JSON" time="0.014" classname="PoolCAdminOrderStatusC14ShippingDelivered"/>
-    <testcase name="C14 HTTP status" time="0.014" classname="PoolCAdminOrderStatusC14ShippingDelivered"/>
-    <testcase name="C14 Response schema" time="0.014" classname="PoolCAdminOrderStatusC14ShippingDelivered"/>
+  <testsuite name="Pool C - Admin order status / C14 shipping → delivered" id="e64fc049-e910-4d24-9ddd-414b6fff586f" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.012">
+    <testcase name="C14 Content-Type JSON" time="0.012" classname="PoolCAdminOrderStatusC14ShippingDelivered"/>
+    <testcase name="C14 HTTP status" time="0.012" classname="PoolCAdminOrderStatusC14ShippingDelivered"/>
+    <testcase name="C14 Response schema" time="0.012" classname="PoolCAdminOrderStatusC14ShippingDelivered"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C16 delivered → pending" id="10620390-4b70-4584-82fa-cf45c8448977" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
-    <testcase name="C16 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC16DeliveredPending"/>
-    <testcase name="C16 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC16DeliveredPending"/>
-    <testcase name="C16 Response schema" time="0.004" classname="PoolCAdminOrderStatusC16DeliveredPending"/>
+  <testsuite name="Pool C - Admin order status / C15 shipping → canceled" id="8a822afa-e045-4ad1-828b-9a89e213fc9a" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C15 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC15ShippingCanceled"/>
+    <testcase name="C15 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC15ShippingCanceled"/>
+    <testcase name="C15 Response schema" time="0.003" classname="PoolCAdminOrderStatusC15ShippingCanceled"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C17 delivered → confirmed" id="79dda722-bc1f-40c6-9c68-00f6ee0a665c" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
-    <testcase name="C17 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC17DeliveredConfirmed"/>
-    <testcase name="C17 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC17DeliveredConfirmed"/>
-    <testcase name="C17 Response schema" time="0.004" classname="PoolCAdminOrderStatusC17DeliveredConfirmed"/>
+  <testsuite name="Pool C - Admin order status / C16 delivered → pending" id="53effae5-49d4-421e-a208-3f84a28375d1" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.005">
+    <testcase name="C16 Content-Type JSON" time="0.005" classname="PoolCAdminOrderStatusC16DeliveredPending"/>
+    <testcase name="C16 HTTP status" time="0.005" classname="PoolCAdminOrderStatusC16DeliveredPending"/>
+    <testcase name="C16 Response schema" time="0.005" classname="PoolCAdminOrderStatusC16DeliveredPending"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C18 delivered → shipping" id="8427c843-8f52-4e8a-b04c-831fd132fa42" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool C - Admin order status / C17 delivered → confirmed" id="e471bd66-0c69-420e-b063-5a00602a0b68" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C17 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC17DeliveredConfirmed"/>
+    <testcase name="C17 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC17DeliveredConfirmed"/>
+    <testcase name="C17 Response schema" time="0.003" classname="PoolCAdminOrderStatusC17DeliveredConfirmed"/>
+  </testsuite>
+  <testsuite name="Pool C - Admin order status / C18 delivered → shipping" id="65300e03-eacf-434e-b20e-1dd24ea98ffb" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="C18 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC18DeliveredShipping"/>
     <testcase name="C18 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC18DeliveredShipping"/>
     <testcase name="C18 Response schema" time="0.003" classname="PoolCAdminOrderStatusC18DeliveredShipping"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C19 delivered → delivered" id="6216e8f8-67bd-469a-824b-1d17cb56c3dd" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool C - Admin order status / C19 delivered → delivered" id="dda301dc-160c-4927-8563-b7150a216a82" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="C19 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC19DeliveredDelivered"/>
     <testcase name="C19 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC19DeliveredDelivered"/>
     <testcase name="C19 Response schema" time="0.003" classname="PoolCAdminOrderStatusC19DeliveredDelivered"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C20 delivered → canceled" id="2d5abb15-8976-484a-be27-715267a6927f" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
-    <testcase name="C20 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC20DeliveredCanceled"/>
-    <testcase name="C20 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC20DeliveredCanceled"/>
-    <testcase name="C20 Response schema" time="0.003" classname="PoolCAdminOrderStatusC20DeliveredCanceled"/>
+  <testsuite name="Pool C - Admin order status / C20 delivered → canceled" id="a07c6205-2557-4342-8115-0ed8058e0725" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.006">
+    <testcase name="C20 Content-Type JSON" time="0.006" classname="PoolCAdminOrderStatusC20DeliveredCanceled"/>
+    <testcase name="C20 HTTP status" time="0.006" classname="PoolCAdminOrderStatusC20DeliveredCanceled"/>
+    <testcase name="C20 Response schema" time="0.006" classname="PoolCAdminOrderStatusC20DeliveredCanceled"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C21 canceled → pending" id="50185747-0cf3-4a77-8c0f-a7f9432d39a2" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.005">
-    <testcase name="C21 Content-Type JSON" time="0.005" classname="PoolCAdminOrderStatusC21CanceledPending"/>
-    <testcase name="C21 HTTP status" time="0.005" classname="PoolCAdminOrderStatusC21CanceledPending"/>
-    <testcase name="C21 Response schema" time="0.005" classname="PoolCAdminOrderStatusC21CanceledPending"/>
+  <testsuite name="Pool C - Admin order status / C21 canceled → pending" id="ded7b64f-f0d2-44a2-ac45-002ea6951dce" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C21 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC21CanceledPending"/>
+    <testcase name="C21 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC21CanceledPending"/>
+    <testcase name="C21 Response schema" time="0.003" classname="PoolCAdminOrderStatusC21CanceledPending"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C22 canceled → confirmed" id="fc95201d-b01e-44b5-8871-eb56b8d14718" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.005">
-    <testcase name="C22 Content-Type JSON" time="0.005" classname="PoolCAdminOrderStatusC22CanceledConfirmed"/>
-    <testcase name="C22 HTTP status" time="0.005" classname="PoolCAdminOrderStatusC22CanceledConfirmed"/>
-    <testcase name="C22 Response schema" time="0.005" classname="PoolCAdminOrderStatusC22CanceledConfirmed"/>
+  <testsuite name="Pool C - Admin order status / C22 canceled → confirmed" id="61dbf93b-355a-4671-b1cd-9cd0db96ae07" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C22 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC22CanceledConfirmed"/>
+    <testcase name="C22 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC22CanceledConfirmed"/>
+    <testcase name="C22 Response schema" time="0.003" classname="PoolCAdminOrderStatusC22CanceledConfirmed"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C23 canceled → shipping" id="5907dbd1-6d85-4710-9c25-1b4924cbb18a" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.005">
-    <testcase name="C23 Content-Type JSON" time="0.005" classname="PoolCAdminOrderStatusC23CanceledShipping"/>
-    <testcase name="C23 HTTP status" time="0.005" classname="PoolCAdminOrderStatusC23CanceledShipping"/>
-    <testcase name="C23 Response schema" time="0.005" classname="PoolCAdminOrderStatusC23CanceledShipping"/>
+  <testsuite name="Pool C - Admin order status / C23 canceled → shipping" id="125de280-0191-4836-8a3b-35349eb61439" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
+    <testcase name="C23 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC23CanceledShipping"/>
+    <testcase name="C23 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC23CanceledShipping"/>
+    <testcase name="C23 Response schema" time="0.004" classname="PoolCAdminOrderStatusC23CanceledShipping"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C24 canceled → delivered" id="97640e25-f09f-48f1-b0cf-4833a09434f6" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool C - Admin order status / C24 canceled → delivered" id="8abcef82-477d-4c95-b21e-332353334c88" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="C24 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC24CanceledDelivered"/>
     <testcase name="C24 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC24CanceledDelivered"/>
     <testcase name="C24 Response schema" time="0.003" classname="PoolCAdminOrderStatusC24CanceledDelivered"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C25 canceled → canceled" id="d2160ee4-c518-41ae-aee3-8b9c56caed40" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
+  <testsuite name="Pool C - Admin order status / C25 canceled → canceled" id="ff10037a-28ea-4a9a-a14d-03c7f96fc456" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
     <testcase name="C25 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC25CanceledCanceled"/>
     <testcase name="C25 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC25CanceledCanceled"/>
     <testcase name="C25 Response schema" time="0.004" classname="PoolCAdminOrderStatusC25CanceledCanceled"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C26 Status không thuộc enum" id="87a0ef0e-6ad2-44c2-84a2-ae1dbca5492b" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool C - Admin order status / C26 Status không thuộc enum" id="54bf64d3-3555-456c-be08-ca73718bc919" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="C26 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC26StatusKhongThucEnum"/>
     <testcase name="C26 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC26StatusKhongThucEnum"/>
     <testcase name="C26 Response schema" time="0.003" classname="PoolCAdminOrderStatusC26StatusKhongThucEnum"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C27 Status sai kiểu chữ" id="ef728d27-dc0e-460d-a93a-8623edbf0f1f" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool C - Admin order status / C27 Status sai kiểu chữ" id="720c5f7a-61a0-4120-a781-ab3bae3ee8e4" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="C27 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC27StatusSaiKiuCh"/>
     <testcase name="C27 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC27StatusSaiKiuCh"/>
     <testcase name="C27 Response schema" time="0.003" classname="PoolCAdminOrderStatusC27StatusSaiKiuCh"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C28 Status chuỗi rỗng" id="5dfc1b97-6a6b-477d-bd17-e6e892dc42f9" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.002">
-    <testcase name="C28 Content-Type JSON" time="0.002" classname="PoolCAdminOrderStatusC28StatusChuiRng"/>
-    <testcase name="C28 HTTP status" time="0.002" classname="PoolCAdminOrderStatusC28StatusChuiRng"/>
-    <testcase name="C28 Response schema" time="0.002" classname="PoolCAdminOrderStatusC28StatusChuiRng"/>
+  <testsuite name="Pool C - Admin order status / C28 Status chuỗi rỗng" id="5d8da34a-1b12-4567-bf60-0f2803790e0e" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C28 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC28StatusChuiRng"/>
+    <testcase name="C28 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC28StatusChuiRng"/>
+    <testcase name="C28 Response schema" time="0.003" classname="PoolCAdminOrderStatusC28StatusChuiRng"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C29 Status null" id="5e711b40-1531-4b8d-877e-4ce63775e684" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
+  <testsuite name="Pool C - Admin order status / C29 Status null" id="bc96fe45-363c-4a63-944b-d992d08bc0a1" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
     <testcase name="C29 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC29StatusNull"/>
     <testcase name="C29 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC29StatusNull"/>
     <testcase name="C29 Response schema" time="0.003" classname="PoolCAdminOrderStatusC29StatusNull"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C30 Status kiểu số" id="81f72ff5-43a7-438f-87d4-05ed6a0db3c7" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
-    <testcase name="C30 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC30StatusKiuS"/>
-    <testcase name="C30 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC30StatusKiuS"/>
-    <testcase name="C30 Response schema" time="0.003" classname="PoolCAdminOrderStatusC30StatusKiuS"/>
+  <testsuite name="Pool C - Admin order status / C30 Status kiểu số" id="97dafd5b-b88c-4f69-93c6-0b5c9f97ff0c" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.002">
+    <testcase name="C30 Content-Type JSON" time="0.002" classname="PoolCAdminOrderStatusC30StatusKiuS"/>
+    <testcase name="C30 HTTP status" time="0.002" classname="PoolCAdminOrderStatusC30StatusKiuS"/>
+    <testcase name="C30 Response schema" time="0.002" classname="PoolCAdminOrderStatusC30StatusKiuS"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C31 Status vắng mặt" id="bc47d74e-2bb5-4028-8191-1b4ef02fb093" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
+  <testsuite name="Pool C - Admin order status / C31 Status vắng mặt" id="6821c1ce-81ef-4fbe-a9ea-b4e3e3914366" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
     <testcase name="C31 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC31StatusVngMt"/>
     <testcase name="C31 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC31StatusVngMt"/>
     <testcase name="C31 Response schema" time="0.004" classname="PoolCAdminOrderStatusC31StatusVngMt"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C32 Order ID không tồn tại" id="4a17865b-d367-4125-b6af-61967f21b917" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
-    <testcase name="C32 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC32OrderIdKhongTnTi"/>
-    <testcase name="C32 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC32OrderIdKhongTnTi"/>
-    <testcase name="C32 Response schema" time="0.003" classname="PoolCAdminOrderStatusC32OrderIdKhongTnTi"/>
+  <testsuite name="Pool C - Admin order status / C32 Order ID không tồn tại" id="5d9c2121-ce12-4441-b958-584065cd803a" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
+    <testcase name="C32 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC32OrderIdKhongTnTi"/>
+    <testcase name="C32 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC32OrderIdKhongTnTi"/>
+    <testcase name="C32 Response schema" time="0.004" classname="PoolCAdminOrderStatusC32OrderIdKhongTnTi"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C33 Order ID không phải số" id="3a12b94f-0e29-4330-87d8-5be35549f27b" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.002">
-    <testcase name="C33 Content-Type JSON" time="0.002" classname="PoolCAdminOrderStatusC33OrderIdKhongPhiS"/>
-    <testcase name="C33 HTTP status" time="0.002" classname="PoolCAdminOrderStatusC33OrderIdKhongPhiS"/>
-    <testcase name="C33 Response schema" time="0.002" classname="PoolCAdminOrderStatusC33OrderIdKhongPhiS"/>
+  <testsuite name="Pool C - Admin order status / C33 Order ID không phải số" id="e75c6a31-7f3a-4773-8b73-ab81fedb2fa3" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.004">
+    <testcase name="C33 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC33OrderIdKhongPhiS"/>
+    <testcase name="C33 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC33OrderIdKhongPhiS"/>
+    <testcase name="C33 Response schema" time="0.004" classname="PoolCAdminOrderStatusC33OrderIdKhongPhiS"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C34 Request admin thiếu Authorization" id="aab78fc4-b2cc-4730-a12e-7bb890bff1d4" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.003">
-    <testcase name="C34 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC34RequestAdminThiuAuthorization"/>
-    <testcase name="C34 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC34RequestAdminThiuAuthorization"/>
-    <testcase name="C34 Response schema" time="0.003" classname="PoolCAdminOrderStatusC34RequestAdminThiuAuthorization"/>
+  <testsuite name="Pool C - Admin order status / C34 Request admin thiếu Authorization" id="85089613-5a4f-4e48-ba4b-fd4664754a5f" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.002">
+    <testcase name="C34 Content-Type JSON" time="0.002" classname="PoolCAdminOrderStatusC34RequestAdminThiuAuthorization"/>
+    <testcase name="C34 HTTP status" time="0.002" classname="PoolCAdminOrderStatusC34RequestAdminThiuAuthorization"/>
+    <testcase name="C34 Response schema" time="0.002" classname="PoolCAdminOrderStatusC34RequestAdminThiuAuthorization"/>
   </testsuite>
-  <testsuite name="Pool C - Admin order status / C35 Request admin có bearer không hợp lệ" id="7939f3c5-f6f2-4a07-9b69-b32587a4d883" timestamp="2026-11-30T05:58:06.256Z" tests="3" failures="0" errors="0" time="0.004">
-    <testcase name="C35 Content-Type JSON" time="0.004" classname="PoolCAdminOrderStatusC35RequestAdminCoBearerKhongHpL"/>
-    <testcase name="C35 HTTP status" time="0.004" classname="PoolCAdminOrderStatusC35RequestAdminCoBearerKhongHpL"/>
-    <testcase name="C35 Response schema" time="0.004" classname="PoolCAdminOrderStatusC35RequestAdminCoBearerKhongHpL"/>
+  <testsuite name="Pool C - Admin order status / C35 Request admin có bearer không hợp lệ" id="082d45b5-5f6f-4cb8-a476-21652869f8be" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C35 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusC35RequestAdminCoBearerKhongHpL"/>
+    <testcase name="C35 HTTP status" time="0.003" classname="PoolCAdminOrderStatusC35RequestAdminCoBearerKhongHpL"/>
+    <testcase name="C35 Response schema" time="0.003" classname="PoolCAdminOrderStatusC35RequestAdminCoBearerKhongHpL"/>
+  </testsuite>
+  <testsuite name="Pool C - Admin order status / C-H01 Tài khoản user thường gọi API admin xác nhận đơn hàng" id="4794eff5-098f-4f3e-ad63-972e71a497a3" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C-H01 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusCH01TaiKhonUserThngGiApiAdminXacNhnDnHang"/>
+    <testcase name="C-H01 HTTP status" time="0.003" classname="PoolCAdminOrderStatusCH01TaiKhonUserThngGiApiAdminXacNhnDnHang"/>
+    <testcase name="C-H01 Response schema" time="0.003" classname="PoolCAdminOrderStatusCH01TaiKhonUserThngGiApiAdminXacNhnDnHang"/>
+  </testsuite>
+  <testsuite name="Pool C - Admin order status / C-H02 Tài khoản user khác gọi API admin hủy đơn không thuộc sở hữu" id="1d3bcf57-04ac-48c4-8a09-935fc57651ca" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C-H02 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusCH02TaiKhonUserKhacGiApiAdminHyDnKhongThucSHu"/>
+    <testcase name="C-H02 HTTP status" time="0.003" classname="PoolCAdminOrderStatusCH02TaiKhonUserKhacGiApiAdminHyDnKhongThucSHu"/>
+    <testcase name="C-H02 Response schema" time="0.003" classname="PoolCAdminOrderStatusCH02TaiKhonUserKhacGiApiAdminHyDnKhongThucSHu"/>
+  </testsuite>
+  <testsuite name="Pool C - Admin order status / C-H03 Request admin gửi header Bearer rỗng" id="2799f50c-7cc3-4db7-a93c-a65093ad1b9d" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C-H03 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusCH03RequestAdminGiHeaderBearerRng"/>
+    <testcase name="C-H03 HTTP status" time="0.003" classname="PoolCAdminOrderStatusCH03RequestAdminGiHeaderBearerRng"/>
+    <testcase name="C-H03 Response schema" time="0.003" classname="PoolCAdminOrderStatusCH03RequestAdminGiHeaderBearerRng"/>
+  </testsuite>
+  <testsuite name="Pool C - Admin order status / C-H04 Order ID bằng 0 trên đường dẫn" id="9ae0cfbe-4334-4569-ad9c-d72e6c0ed273" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C-H04 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusCH04OrderIdBng0TrenDngDn"/>
+    <testcase name="C-H04 HTTP status" time="0.003" classname="PoolCAdminOrderStatusCH04OrderIdBng0TrenDngDn"/>
+    <testcase name="C-H04 Response schema" time="0.003" classname="PoolCAdminOrderStatusCH04OrderIdBng0TrenDngDn"/>
+  </testsuite>
+  <testsuite name="Pool C - Admin order status / C-H05 Payload SQL Injection trong tham số đường dẫn order ID" id="442acd95-9c87-4a41-80b4-fe69dcc2e231" timestamp="2026-12-08T09:45:14.226Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="C-H05 Content-Type JSON" time="0.003" classname="PoolCAdminOrderStatusCH05PayloadSqlInjectionTrongThamSDngDnOrderId"/>
+    <testcase name="C-H05 HTTP status" time="0.003" classname="PoolCAdminOrderStatusCH05PayloadSqlInjectionTrongThamSDngDnOrderId"/>
+    <testcase name="C-H05 Response schema" time="0.003" classname="PoolCAdminOrderStatusCH05PayloadSqlInjectionTrongThamSDngDnOrderId"/>
   </testsuite>
 </testsuites>
