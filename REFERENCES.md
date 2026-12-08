@@ -21,4 +21,4 @@
 
 - HW04 liên kết case ID, hồ sơ lỗi, issue và ảnh trang GitHub. Áp dụng mô hình này để mỗi bug HW06 truy về đúng lần chạy và bằng chứng.
 - HW05 ghi lại SHA SUT, fixture, runtime và raw outputs, rồi đối chiếu report trước khi export PDF/ZIP. Áp dụng cách đó cho Newman, CI run và workbook HW06.
-- Giữ pipeline từng bước, file log và lịch sử Git đủ để phân biệt đầu ra AI, phần sinh viên review, phần sinh viên viết và kết quả thực thi.
+- Giữ pipeline từng bước, file log và lịch sử Git đủ để phân biệt đầu ra AI, phần kiểm định (audit), phần sinh viên bổ sung và kết quả thực thi.

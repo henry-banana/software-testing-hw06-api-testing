@@ -35,5 +35,5 @@
 
 ## Đóng gói nộp bài
 
-- [ ] Xuất PDF cho báo cáo chính, AI Audit Report, AI Critique và các biểu mẫu.
-- [ ] Kiểm tra gói ZIP cuối `23120262_HW06_AI_API_100.zip` và nộp lên Moodle.
+- [x] Xuất PDF cho báo cáo chính, AI Audit Report, AI Critique và các biểu mẫu.
+- [x] Kiểm tra gói ZIP cuối `23120262_HW06_AI_API_100.zip` và chuẩn bị nộp Moodle.

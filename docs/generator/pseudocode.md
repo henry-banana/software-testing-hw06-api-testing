@@ -30,7 +30,7 @@ generate(spec, requirements, selected_api, supported_fixtures):
     compare_semantic_duplicates(candidates)
     export_candidates_for_audit(candidates)
 
-review(candidates, audit_decisions, extended_cases):
+audit_and_merge(candidates, audit_decisions, extended_cases):
     record_original_and_corrected_cases(candidates, audit_decisions)
     merged = merge_extended_cases(candidates, extended_cases)
     for approved_case in executable_cases(merged):

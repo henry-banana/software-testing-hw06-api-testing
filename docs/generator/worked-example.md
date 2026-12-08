@@ -9,4 +9,4 @@
 | A32 | State có một lần sai, thực hiện một lần sai, xác minh counter bằng 2 và chưa khóa | FR-02 |
 | A33 | State có hai lần sai, sau lần sai tiếp theo kiểm mốc khóa quanh 30 giây | FR-02 |
 
-Review cần kiểm scope của email format, thời điểm đọc đồng hồ server và cách chuẩn bị state độc lập. Newman kiểm status/schema. Trạng thái khóa dùng kiểm SQLite riêng. [Catalog A](../../data/cases/a-login.mjs), [audit A](../../ai-audit/case-review/pool-a.md)
+Bước audit kiểm tra phạm vi email format, thời điểm đọc đồng hồ server và cách chuẩn bị state độc lập. Newman kiểm status/schema. Trạng thái khóa dùng kiểm SQLite riêng. [Catalog A](../../data/cases/a-login.mjs), [audit A](../../ai-audit/case-review/pool-a.md)

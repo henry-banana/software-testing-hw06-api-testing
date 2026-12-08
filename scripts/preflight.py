@@ -90,6 +90,16 @@ def check_files():
     ]
     for f in required_audit:
         assert f.exists(), f"Missing {f}"
+    required_pdfs = [
+        ROOT / "23120262_Report.pdf",
+        ROOT / "ai-audit/AI-Audit-Report.pdf",
+        ROOT / "ai-audit/AI-Critique.pdf",
+        ROOT / "ai-audit/[AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.pdf",
+        ROOT / "ai-audit/[AI-04] - FIT@HCMUS - AI Reflective Statement_Vn.pdf",
+        ROOT / "ai-audit/[AI-05] - FIT@HCMUS - AI Privacy Checklist_Vn.pdf",
+    ]
+    for pdf in required_pdfs:
+        assert pdf.exists() and pdf.read_bytes()[:5] == b"%PDF-", f"Missing or invalid PDF {pdf}"
     assert not (ROOT / "ai-audit/student-review.md").exists(), "student-review.md must be removed"
     images = [
         *sorted((ROOT / "evidence/bugs").glob("*.png")),
@@ -107,7 +117,7 @@ def check_files():
     with zipfile.ZipFile(workbook) as book:
         assert book.testzip() is None
         assert b"Test Cases" in book.read("xl/workbook.xml")
-    print(len(images), "PNG files (including generator diagram), 7 ai-audit files, and workbook archive validated")
+    print(len(images), "PNG files, 6 PDFs, 7 ai-audit MD/PNG files, and workbook archive validated")
 
 
 if __name__ == "__main__":
